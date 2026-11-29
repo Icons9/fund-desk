@@ -1,5 +1,5 @@
 {
- "asof": "27 November 2026",
+ "asof": "29 November 2026",
  "sources": [
   {
    "id": "credit",
@@ -8,47 +8,44 @@
    "url": "https://www.pei-privatecredit.com/news-analysis/",
    "items": [
     {
+     "t": "Partners Capital eyes climate-related stress, sees credit GPs diverging on ESG",
+     "u": "https://www.pei-privatecredit.com/partners-capital-eyes-climate-related-stress-sees-credit-gps-diverging-on-esg/",
+     "d": "27 Nov 2026"
+    },
+    {
+     "t": "Private credit's latest deals: 27 November 2026",
+     "u": "https://www.pei-privatecredit.com/private-credits-latest-deals-27-november-2026/",
+     "d": "27 Nov 2026"
+    },
+    {
+     "t": "Ninety One: Emerging markets turn the tables",
+     "u": "https://www.pei-privatecredit.com/ninety-one-emerging-markets-turn-the-tables/",
+     "d": "26 Nov 2026"
+    },
+    {
+     "t": "Appetite Signal: Better Society Capital CIO sees further housing, care lending",
+     "u": "https://www.pei-privatecredit.com/secured-lending-better-society-capital/",
+     "d": "26 Nov 2026"
+    },
+    {
+     "t": "Investment-grade could be the biggest disruption yet",
+     "u": "https://www.pei-privatecredit.com/investment-grade-could-be-the-biggest-disruption-yet/",
+     "d": "26 Nov 2026"
+    },
+    {
+     "t": "Loan Note: Investor survey highlights AI concerns; emerging markets private credit may double by 2030",
+     "u": "https://www.pei-privatecredit.com/loan-note-investor-survey-highlights-ai-concerns-emerging-markets-private-credit-may-double-by-2030/",
+     "d": "26 Nov 2026"
+    },
+    {
+     "t": "Centre Lane eyes $1bn Fund VI for complex mid-market situations",
+     "u": "https://www.pei-privatecredit.com/centre-lane-eyes-1bn-fund-vi-for-complex-mid-market-situations/",
+     "d": "25 Nov 2026"
+    },
+    {
      "t": "LCM CEO Burdell warns of leverage build-up",
      "u": "https://www.pei-privatecredit.com/lcm-ceo-burdell-warns-of-leverage-build-up/",
      "d": "25 Nov 2026"
-    },
-    {
-     "t": "Future Standard, Liberty Mutual target over $1bn for digital infra strategy",
-     "u": "https://www.pei-privatecredit.com/future-standard-liberty-mutual-target-over-1bn-for-digital-infra-strategy/",
-     "d": "25 Nov 2026"
-    },
-    {
-     "t": "No 'magic' liquidity, says Julius Baer's Demaria-Bengochéa",
-     "u": "https://www.pei-privatecredit.com/no-magic-liquidity-says-julius-baers-demaria-bengochea/",
-     "d": "23 Nov 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Loan Note: Financial stability concerns raised over private credit; LPs biggest driver of sustainable loans",
-     "u": "https://www.pei-privatecredit.com/loan-note-financial-stability-concerns-raised-over-private-credit-lps-biggest-driver-of-sustainable-loans/",
-     "d": "23 Nov 2026"
-    },
-    {
-     "t": "Defaults nearly double, smaller borrowers hit hardest – report",
-     "u": "https://www.pei-privatecredit.com/defaults-nearly-double-smaller-borrowers-hit-hardest-report-2/",
-     "d": "20 Nov 2026"
-    },
-    {
-     "t": "Harrison Street targets €500m for European debt strategy",
-     "u": "https://www.pei-privatecredit.com/harrison-street-targets-e500m-for-european-debt-strategy/",
-     "d": "20 Nov 2026",
-     "r": "eu"
-    },
-    {
-     "t": "How PE LPs seek to avoid CV pitfalls and 'rip-off' scenarios",
-     "u": "https://www.pei-privatecredit.com/how-pe-lps-seek-to-avoid-cv-pitfalls-and-rip-off-scenarios/",
-     "d": "19 Nov 2026"
-    },
-    {
-     "t": "Loan Note: Growing appetite for Asia credit; Placement agents target insurance solutions",
-     "u": "https://www.pei-privatecredit.com/loan-note-growing-appetite-for-asia-credit-placement-agents-target-insurance-solutions/",
-     "d": "19 Nov 2026",
-     "r": "asia"
     }
    ]
   },
@@ -58,6 +55,31 @@
    "tag": "Secondaries",
    "url": "https://www.pei-secondariesinvestor.com/",
    "items": [
+    {
+     "t": "How sustainability is shaping secondaries deals, from diligence to exit",
+     "u": "https://www.pei-secondariesinvestor.com/how-sustainability-is-shaping-secondaries-deals-from-diligence-to-exit/",
+     "d": "26 Nov 2026"
+    },
+    {
+     "t": "CV-on-CVs vs LP due diligence",
+     "u": "https://www.pei-secondariesinvestor.com/cv-on-cvs-vs-lp-due-diligence/",
+     "d": "26 Nov 2026"
+    },
+    {
+     "t": "IDR raises over $1bn for core and core-plus secondaries",
+     "u": "https://www.pei-secondariesinvestor.com/idr-raises-over-1bn-for-core-and-core-plus-secondaries/",
+     "d": "25 Nov 2026"
+    },
+    {
+     "t": "Keebeck sells into VC secondaries market to home in on mid-market",
+     "u": "https://www.pei-secondariesinvestor.com/keebeck-sells-into-vc-secondaries-market-to-home-in-on-mid-market/",
+     "d": "24 Nov 2026"
+    },
+    {
+     "t": "Hamilton Lane's Bell: Secondaries is not just about discounts",
+     "u": "https://www.pei-secondariesinvestor.com/hamilton-lanes-bell-secondaries-is-not-just-about-discounts/",
+     "d": "23 Nov 2026"
+    },
     {
      "t": "Secondaries supports Flexstone's AUM growth plans following Glouston acquisition",
      "u": "https://www.pei-secondariesinvestor.com/secondaries-supports-flexstones-aum-growth-plans-following-glouston-acquisition/",
@@ -72,33 +94,6 @@
      "t": "How PE LPs seek to avoid CV pitfalls and 'rip-off' scenarios",
      "u": "https://www.pei-secondariesinvestor.com/how-pe-lps-seek-to-avoid-cv-pitfalls-and-rip-off-scenarios/",
      "d": "18 Nov 2026"
-    },
-    {
-     "t": "Lexington Partners reaches $3bn target for CV-focused fund, surpassing its initial expectations",
-     "u": "https://www.pei-secondariesinvestor.com/lexington-partners-reaches-3bn-target-for-cv-focused-fund-surpassing-its-initial-expectations/",
-     "d": "17 Nov 2026"
-    },
-    {
-     "t": "Asia's newest secondaries firm looks beyond NAV discounts",
-     "u": "https://www.pei-secondariesinvestor.com/asias-newest-secondaries-firm-looks-beyond-nav-discounts/",
-     "d": "15 Nov 2026",
-     "r": "asia"
-    },
-    {
-     "t": "Neuberger and CVC back PAI's €1.6bn CV for two assets",
-     "u": "https://www.pei-secondariesinvestor.com/neuberger-and-cvc-back-pais-e1-6bn-cv-for-two-assets/",
-     "d": "13 Nov 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Changing sentiment towards CVs is leading to step change for infra GP-leds",
-     "u": "https://www.pei-secondariesinvestor.com/pantheons-barr-infrastructure-secondaries-on-the-precipice-of-a-step-change-towards-gp-leds/",
-     "d": "12 Nov 2026"
-    },
-    {
-     "t": "Adams Street, BlackRock and HarbourVest co-led Madison Dearborn's CV for retirement services provider",
-     "u": "https://www.pei-secondariesinvestor.com/harbourvest-and-adams-street-co-led-madison-dearborns-cv-for-retirement-services-provider/",
-     "d": "12 Nov 2026"
     }
    ]
   },
@@ -144,8 +139,8 @@
      "d": "18 Nov 2026"
     },
     {
-     "t": "Aus performance test to include first alts benchmark",
-     "u": "https://www.privateequityinternational.com/aus-performance-test-to-include-first-alts-benchmark/",
+     "t": "Spark Capital poised to see about 12x return on $777m Anthropic bet",
+     "u": "https://www.privateequityinternational.com/spark-capital-poised-to-see-about-12x-return-on-777m-anthropic-bet/",
      "d": "18 Nov 2026"
     }
    ]
@@ -157,45 +152,44 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
-     "t": "Sheridan's Jonathan Lewis: 2027 to be 'a really productive year' for healthcare M&A; Sentinel to buy GSI Group from L Squared",
-     "u": "https://www.privateequityinternational.com/sheridans-jonathan-lewis-2027-to-be-a-really-productive-year-for-healthcare-m-sentinel-to-buy-gsi-group-from-l-squared/",
-     "d": "24 Nov 2026"
+     "t": "Godspeed Capital targets $1bn for Fund IV, its fourth in five years",
+     "u": "https://www.privateequityinternational.com/godspeed-capital-targets-1bn-for-fund-iv-its-fourth-in-five-years/",
+     "d": "26 Nov 2026"
     },
     {
-     "t": "Tikehau eyes UK expansion for Sigma Components; Peak Rock completes pre-Fund IV software exits with Seagull sale",
-     "u": "https://www.privateequityinternational.com/tikehau-eyes-uk-expansion-for-sigma-components-peak-rock-completes-pre-fund-iv-software-exits-with-seagull-sale/",
-     "d": "23 Nov 2026"
+     "t": "Federated Hermes sees higher PE returns from fee-paying co-invests",
+     "u": "https://www.privateequityinternational.com/federated-hermes-sees-higher-pe-returns-from-fee-paying-co-invests/",
+     "d": "26 Nov 2026"
     },
     {
-     "t": "Nordic's re-hold of a smashing asset bucks the CV trend",
-     "u": "https://www.privateequityinternational.com/nordics-re-hold-of-a-smashing-asset-bucks-the-cv-trend/",
-     "d": "20 Nov 2026",
-     "r": "eu"
+     "t": "Side Letter: CalPERS' Cashion on climate",
+     "u": "https://www.privateequityinternational.com/side-letter-calpers-cashion-on-climate/",
+     "d": "26 Nov 2026"
     },
     {
-     "t": "Asset servicing AI opportunity appeals despite normalizing growth levels; 65 Equity invests in hypercar biz Koenigsegg Automotive",
-     "u": "https://www.privateequityinternational.com/asset-servicing-ai-opportunity-appeals-despite-normalizing-growth-levels-65-equity-invests-in-hypercar-biz-koenigsegg-automotive/",
-     "d": "19 Nov 2026"
+     "t": "The LPs setting the pace in private equity",
+     "u": "https://www.privateequityinternational.com/the-lps-setting-the-pace-in-private-equity/",
+     "d": "26 Nov 2026"
     },
     {
-     "t": "Side Letter: CV red flags",
-     "u": "https://www.privateequityinternational.com/side-letter-cv-red-flags/",
-     "d": "19 Nov 2026"
+     "t": "The value-add in employee ownership",
+     "u": "https://www.privateequityinternational.com/the-value-add-in-employee-ownership/",
+     "d": "26 Nov 2026"
     },
     {
-     "t": "EnCap Flatrock targets $1.5bn for sixth midstream fund",
-     "u": "https://www.privateequityinternational.com/encap-flatrock-targets-1-5bn-for-sixth-midstream-fund/",
-     "d": "19 Nov 2026"
+     "t": "Independent sponsors come of age: What's driving the next phase of growth?",
+     "u": "https://www.privateequityinternational.com/independent-sponsors-come-of-age-whats-driving-the-next-phase-of-growth-2/",
+     "d": "26 Nov 2026"
     },
     {
-     "t": "Soundcore preps for Q1 launch of Fund IV with $500m target",
-     "u": "https://www.privateequityinternational.com/soundcore-preps-for-q1-launch-of-fund-iv-with-500m-target/",
-     "d": "19 Nov 2026"
+     "t": "Siris' Frank Baker sees tech-enabled services opportunity with new firm October",
+     "u": "https://www.privateequityinternational.com/octobers-frank-baker-leads-new-firm-focused-on-services-businesses-that-help/",
+     "d": "25 Nov 2026"
     },
     {
-     "t": "Charlesbank's former CEO, current managing partner emeritus, resigns",
-     "u": "https://www.privateequityinternational.com/charlesbanks-former-ceo-current-managing-partner-emeritus-resigns/",
-     "d": "18 Nov 2026"
+     "t": "Vance Street targets $1.25bn for Fund V as co-founder steps back",
+     "u": "https://www.privateequityinternational.com/vance-street-targets-1-25bn-for-fund-v-as-co-founder-steps-back/",
+     "d": "25 Nov 2026"
     }
    ]
   },
@@ -206,47 +200,44 @@
    "url": "https://www.newprivatemarkets.com/",
    "items": [
     {
+     "t": "Appetite Signal: Better Society Capital CIO sees further housing, care lending",
+     "u": "https://www.newprivatemarkets.com/secured-lending-better-society-capital/",
+     "d": "25 Nov 2026"
+    },
+    {
+     "t": "Appetite Signal: Stafford seeks low-impact data centre opportunities after Norway investment",
+     "u": "https://www.newprivatemarkets.com/low-impact-data-centres-stafford-capital/",
+     "d": "25 Nov 2026"
+    },
+    {
      "t": "How sustainability is shaping secondaries deals, from diligence to exit",
      "u": "https://www.newprivatemarkets.com/how-sustainability-is-shaping-secondaries-deals-from-diligence-to-exit/",
      "d": "25 Nov 2026"
     },
     {
-     "t": "Actionable intelligence from Responsible Investment Forum: Europe",
-     "u": "https://www.newprivatemarkets.com/actionable-intelligence-from-responsible-investment-forum-europe/",
-     "d": "23 Nov 2026",
-     "r": "eu"
+     "t": "CalPERS 'marginally ahead' on climate goal as private markets lead new investment",
+     "u": "https://www.newprivatemarkets.com/calpers-marginally-ahead-on-climate-goal-as-private-markets-lead-new-investment/",
+     "d": "24 Nov 2026"
     },
     {
-     "t": "How LPPI and PPF are growing their sustainable infra allocations",
-     "u": "https://www.newprivatemarkets.com/how-lppi-and-ppf-are-growing-their-sustainable-infra-allocations/",
-     "d": "23 Nov 2026",
-     "r": "eu"
+     "t": "'Lower-quality' sustainable infra funds emerge amid rising demand",
+     "u": "https://www.newprivatemarkets.com/lower-quality-sustainable-infra-funds-emerge-amid-rising-demand/",
+     "d": "24 Nov 2026"
     },
     {
-     "t": "New voices enter the value creation conversation",
-     "u": "https://www.newprivatemarkets.com/new-voices-enter-the-value-creation-conversation/",
-     "d": "19 Nov 2026"
+     "t": "Allocators maintain consistent scrutiny amid fragmented sustainability landscape",
+     "u": "https://www.newprivatemarkets.com/allocators-maintain-consistent-scrutiny-amid-fragmented-sustainability-landscape/",
+     "d": "24 Nov 2026"
     },
     {
-     "t": "In brief: Ownership Works makes first European hire",
-     "u": "https://www.newprivatemarkets.com/in-brief-ownership-works-makes-first-european-hire/",
-     "d": "18 Nov 2026",
-     "r": "eu"
+     "t": "How Apollo uses EDCI benchmarking to deliver workplace safety improvements",
+     "u": "https://www.newprivatemarkets.com/how-apollo-uses-edci-benchmarking-to-deliver-workplace-safety-improvements/",
+     "d": "24 Nov 2026"
     },
     {
-     "t": "Sustainability pros say they are satisfied, but paid less than deal teams",
-     "u": "https://www.newprivatemarkets.com/sustainability-pros-say-they-are-satisfied-but-paid-less-than-deal-teams/",
-     "d": "18 Nov 2026"
-    },
-    {
-     "t": "GPs identify physical climate risk, people and localisation as overlooked areas",
-     "u": "https://www.newprivatemarkets.com/gps-identify-physical-climate-risk-people-and-localisation-as-overlooked-areas/",
-     "d": "18 Nov 2026"
-    },
-    {
-     "t": "How forced labour has become a deals issue and how due diligence misses it",
-     "u": "https://www.newprivatemarkets.com/how-forced-labour-has-become-a-deals-issue-and-how-due-diligence-misses-it/",
-     "d": "18 Nov 2026"
+     "t": "In brief: Ardian passes €200m for nature-based solutions fund",
+     "u": "https://www.newprivatemarkets.com/in-brief-ardian-passes-e200m-for-nature-based-solutions-fund/",
+     "d": "24 Nov 2026"
     }
    ]
   },
@@ -276,6 +267,12 @@
    "tag": "Regulation",
    "url": "https://www.cssf.lu/en/news/",
    "items": [
+    {
+     "t": "CSSF Newsletter No 310 – November 2026",
+     "u": "https://www.cssf.lu/en/Document/cssf-newsletter-no-310-november-2026/",
+     "d": "25 Nov 2026",
+     "r": "eu"
+    },
     {
      "t": "Access to eDesk restored",
      "u": "https://www.cssf.lu/en/2026/11/access-to-edesk-restored/",
@@ -316,12 +313,6 @@
      "t": "Issuers of securities whose home Member State is Luxembourg pursuant to the Law of 11 January 2008",
      "u": "https://www.cssf.lu/en/2026/11/issuers-of-securities-whose-home-member-state-is-luxembourg-pursuant-to-the-law-of-11-january-2008/",
      "d": "16 Nov 2026",
-     "r": "eu"
-    },
-    {
-     "t": "FAQ concerning SIFs and SICARs that do not qualify as AIFs",
-     "u": "https://www.cssf.lu/en/Document/faq-concerning-sifs-and-sicars-that-do-not-qualify-as-aifs/",
-     "d": "9 Nov 2026",
      "r": "eu"
     }
    ]

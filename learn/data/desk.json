@@ -1,5 +1,5 @@
 {
- "asof": "21 November 2026",
+ "asof": "29 November 2026",
  "global": [
   {
    "name": "Blackstone",
@@ -46,7 +46,7 @@
   {
    "name": "EQT",
    "hq": "Stockholm",
-   "aum": "~€270bn",
+   "aum": "~€354bn",
    "focus": "PE, infra (Europe/Asia)",
    "site": "https://eqtgroup.com"
   },
