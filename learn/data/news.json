@@ -1,5 +1,5 @@
 {
- "asof": "29 November 2026",
+ "asof": "2 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -7,6 +7,21 @@
    "tag": "Private credit",
    "url": "https://www.pei-privatecredit.com/news-analysis/",
    "items": [
+    {
+     "t": "Blackstone on private credit's $40trn investment-grade opportunity",
+     "u": "https://www.pei-privatecredit.com/blackstone-on-private-credits-40trn-investment-grade-opportunity/",
+     "d": "1 Dec 2026"
+    },
+    {
+     "t": "Loan Note: IMCO's new head of credit; BC Partners Credit in sports marketing deal",
+     "u": "https://www.pei-privatecredit.com/loan-note-imcos-new-head-of-credit-bc-partners-credit-in-sports-marketing-deal/",
+     "d": "30 Nov 2026"
+    },
+    {
+     "t": "Australian Ethical targets infra with impact as unlisted portfolio grows",
+     "u": "https://www.pei-privatecredit.com/australian-ethical-targets-infra-with-impact-as-unlisted-portfolio-grows/",
+     "d": "30 Nov 2026"
+    },
     {
      "t": "Partners Capital eyes climate-related stress, sees credit GPs diverging on ESG",
      "u": "https://www.pei-privatecredit.com/partners-capital-eyes-climate-related-stress-sees-credit-gps-diverging-on-esg/",
@@ -31,21 +46,6 @@
      "t": "Investment-grade could be the biggest disruption yet",
      "u": "https://www.pei-privatecredit.com/investment-grade-could-be-the-biggest-disruption-yet/",
      "d": "26 Nov 2026"
-    },
-    {
-     "t": "Loan Note: Investor survey highlights AI concerns; emerging markets private credit may double by 2030",
-     "u": "https://www.pei-privatecredit.com/loan-note-investor-survey-highlights-ai-concerns-emerging-markets-private-credit-may-double-by-2030/",
-     "d": "26 Nov 2026"
-    },
-    {
-     "t": "Centre Lane eyes $1bn Fund VI for complex mid-market situations",
-     "u": "https://www.pei-privatecredit.com/centre-lane-eyes-1bn-fund-vi-for-complex-mid-market-situations/",
-     "d": "25 Nov 2026"
-    },
-    {
-     "t": "LCM CEO Burdell warns of leverage build-up",
-     "u": "https://www.pei-privatecredit.com/lcm-ceo-burdell-warns-of-leverage-build-up/",
-     "d": "25 Nov 2026"
     }
    ]
   },
@@ -55,6 +55,26 @@
    "tag": "Secondaries",
    "url": "https://www.pei-secondariesinvestor.com/",
    "items": [
+    {
+     "t": "TPG leads Apax's ~€1bn CV for Dutch telecoms company Odido",
+     "u": "https://www.pei-secondariesinvestor.com/tpg-leads-apaxs-e1bn-cv-for-dutch-telecoms-company-odido/",
+     "d": "30 Nov 2026"
+    },
+    {
+     "t": "New Hampshire identifies zombie fund amid growing ecosystem",
+     "u": "https://www.pei-secondariesinvestor.com/new-hampshire-identifies-zombie-fund-amid-growing-ecosystem/",
+     "d": "30 Nov 2026"
+    },
+    {
+     "t": "CIP clinches €1.7bn for pathfinder collateralized fund obligation",
+     "u": "https://www.pei-secondariesinvestor.com/cip-clinches-e1-7bn-for-pathfinder-collateralized-fund-obligation/",
+     "d": "30 Nov 2026"
+    },
+    {
+     "t": "Politics and sustainability converge in secondaries' risk assessments",
+     "u": "https://www.pei-secondariesinvestor.com/politics-and-sustainability-converge-in-secondaries-risk-assessments/",
+     "d": "30 Nov 2026"
+    },
     {
      "t": "How sustainability is shaping secondaries deals, from diligence to exit",
      "u": "https://www.pei-secondariesinvestor.com/how-sustainability-is-shaping-secondaries-deals-from-diligence-to-exit/",
@@ -74,26 +94,6 @@
      "t": "Keebeck sells into VC secondaries market to home in on mid-market",
      "u": "https://www.pei-secondariesinvestor.com/keebeck-sells-into-vc-secondaries-market-to-home-in-on-mid-market/",
      "d": "24 Nov 2026"
-    },
-    {
-     "t": "Hamilton Lane's Bell: Secondaries is not just about discounts",
-     "u": "https://www.pei-secondariesinvestor.com/hamilton-lanes-bell-secondaries-is-not-just-about-discounts/",
-     "d": "23 Nov 2026"
-    },
-    {
-     "t": "Secondaries supports Flexstone's AUM growth plans following Glouston acquisition",
-     "u": "https://www.pei-secondariesinvestor.com/secondaries-supports-flexstones-aum-growth-plans-following-glouston-acquisition/",
-     "d": "19 Nov 2026"
-    },
-    {
-     "t": "CPP Investments commits to Accel-KKR's latest secondaries strategy",
-     "u": "https://www.pei-secondariesinvestor.com/cpp-investments-commits-to-accel-kkrs-latest-secondaries-strategy/",
-     "d": "18 Nov 2026"
-    },
-    {
-     "t": "How PE LPs seek to avoid CV pitfalls and 'rip-off' scenarios",
-     "u": "https://www.pei-secondariesinvestor.com/how-pe-lps-seek-to-avoid-cv-pitfalls-and-rip-off-scenarios/",
-     "d": "18 Nov 2026"
     }
    ]
   },
@@ -103,6 +103,11 @@
    "tag": "Venture",
    "url": "https://www.privateequityinternational.com/venture-capital/news-analysis/",
    "items": [
+    {
+     "t": "LPs grow more polarized on venture",
+     "u": "https://privateequityinternational.com/lps-grow-more-polarized-on-venture",
+     "d": "1 Dec 2026"
+    },
     {
      "t": "Former Felicis general partner launches Sofeon, targets $40m for debut fund",
      "u": "https://www.privateequityinternational.com/former-felicis-general-partner-launches-sofeon-targets-40m-for-debut-fund/",
@@ -137,11 +142,6 @@
      "t": "SAMCERA's commitment to PSL Ventures is its third VC bet this year",
      "u": "https://www.privateequityinternational.com/samceras-commitment-to-psl-ventures-is-its-third-vc-bet-this-year/",
      "d": "18 Nov 2026"
-    },
-    {
-     "t": "Spark Capital poised to see about 12x return on $777m Anthropic bet",
-     "u": "https://www.privateequityinternational.com/spark-capital-poised-to-see-about-12x-return-on-777m-anthropic-bet/",
-     "d": "18 Nov 2026"
     }
    ]
   },
@@ -152,6 +152,36 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
+     "t": "How Chubb Life is breaking from the PE pack",
+     "u": "https://privateequityinternational.com/how-chubb-life-is-breaking-from-the-pe-pack",
+     "d": "1 Dec 2026"
+    },
+    {
+     "t": "Side Letter: Dead tired",
+     "u": "https://www.privateequityinternational.com/side-letter-dead-tired/",
+     "d": "30 Nov 2026"
+    },
+    {
+     "t": "Private equity deal count slumps to lowest Q3 level of the decade",
+     "u": "https://www.privateequityinternational.com/private-equity-deal-count-slumps-to-lowest-q3-level-of-the-decade/",
+     "d": "30 Nov 2026"
+    },
+    {
+     "t": "Mixed picture as private equity deal count drops while value rises; Bridgepoint and UK government in defense tie-up",
+     "u": "https://www.privateequityinternational.com/mixed-picture-as-private-equity-deal-count-drops-while-value-rises-bridgepoint-and-uk-government-in-defense-tie-up/",
+     "d": "30 Nov 2026"
+    },
+    {
+     "t": "OpenGate splits Maersk Training and Safety businesses after carve-out",
+     "u": "https://www.privateequityinternational.com/opengate-splits-maersk-training-and-safety-businesses-after-carve-out/",
+     "d": "30 Nov 2026"
+    },
+    {
+     "t": "EQT Healthcare Growth to acquire Kelso Pharma from Apposite Capital; Ardian's Fermax looks to expand in France with Noralsy deal",
+     "u": "https://www.privateequityinternational.com/eqt-healthcare-growth-to-acquire-kelso-pharma-from-apposite-capital-ardians-fermax-looks-to-expand-in-france-with-noralsy-deal/",
+     "d": "27 Nov 2026"
+    },
+    {
      "t": "Godspeed Capital targets $1bn for Fund IV, its fourth in five years",
      "u": "https://www.privateequityinternational.com/godspeed-capital-targets-1bn-for-fund-iv-its-fourth-in-five-years/",
      "d": "26 Nov 2026"
@@ -160,36 +190,6 @@
      "t": "Federated Hermes sees higher PE returns from fee-paying co-invests",
      "u": "https://www.privateequityinternational.com/federated-hermes-sees-higher-pe-returns-from-fee-paying-co-invests/",
      "d": "26 Nov 2026"
-    },
-    {
-     "t": "Side Letter: CalPERS' Cashion on climate",
-     "u": "https://www.privateequityinternational.com/side-letter-calpers-cashion-on-climate/",
-     "d": "26 Nov 2026"
-    },
-    {
-     "t": "The LPs setting the pace in private equity",
-     "u": "https://www.privateequityinternational.com/the-lps-setting-the-pace-in-private-equity/",
-     "d": "26 Nov 2026"
-    },
-    {
-     "t": "The value-add in employee ownership",
-     "u": "https://www.privateequityinternational.com/the-value-add-in-employee-ownership/",
-     "d": "26 Nov 2026"
-    },
-    {
-     "t": "Independent sponsors come of age: What's driving the next phase of growth?",
-     "u": "https://www.privateequityinternational.com/independent-sponsors-come-of-age-whats-driving-the-next-phase-of-growth-2/",
-     "d": "26 Nov 2026"
-    },
-    {
-     "t": "Siris' Frank Baker sees tech-enabled services opportunity with new firm October",
-     "u": "https://www.privateequityinternational.com/octobers-frank-baker-leads-new-firm-focused-on-services-businesses-that-help/",
-     "d": "25 Nov 2026"
-    },
-    {
-     "t": "Vance Street targets $1.25bn for Fund V as co-founder steps back",
-     "u": "https://www.privateequityinternational.com/vance-street-targets-1-25bn-for-fund-v-as-co-founder-steps-back/",
-     "d": "25 Nov 2026"
     }
    ]
   },
@@ -200,44 +200,44 @@
    "url": "https://www.newprivatemarkets.com/",
    "items": [
     {
-     "t": "Appetite Signal: Better Society Capital CIO sees further housing, care lending",
-     "u": "https://www.newprivatemarkets.com/secured-lending-better-society-capital/",
-     "d": "25 Nov 2026"
+     "t": "'Trillions of dollars in value and no losers'",
+     "u": "https://www.newprivatemarkets.com/trillions-of-dollars-in-value-and-no-losers/",
+     "d": "1 Dec 2026"
     },
     {
-     "t": "Appetite Signal: Stafford seeks low-impact data centre opportunities after Norway investment",
-     "u": "https://www.newprivatemarkets.com/low-impact-data-centres-stafford-capital/",
-     "d": "25 Nov 2026"
+     "t": "North American acquisition is a 'game changer', says Eiffel's Panié",
+     "u": "https://www.newprivatemarkets.com/north-american-acquisition-is-a-game-changer-says-eiffels-panie/",
+     "d": "1 Dec 2026"
     },
     {
-     "t": "How sustainability is shaping secondaries deals, from diligence to exit",
-     "u": "https://www.newprivatemarkets.com/how-sustainability-is-shaping-secondaries-deals-from-diligence-to-exit/",
-     "d": "25 Nov 2026"
+     "t": "Colesco makes progress on record-breaking impact credit fundraise",
+     "u": "https://www.newprivatemarkets.com/colesco-makes-progress-on-record-breaking-impact-credit-fundraise/",
+     "d": "1 Dec 2026"
     },
     {
-     "t": "CalPERS 'marginally ahead' on climate goal as private markets lead new investment",
-     "u": "https://www.newprivatemarkets.com/calpers-marginally-ahead-on-climate-goal-as-private-markets-lead-new-investment/",
-     "d": "24 Nov 2026"
+     "t": "Physical climate risk takes centre stage in BCI's new transition plan",
+     "u": "https://www.newprivatemarkets.com/physical-climate-risk-takes-centre-stage-in-bcis-new-transition-plan/",
+     "d": "1 Dec 2026"
     },
     {
-     "t": "'Lower-quality' sustainable infra funds emerge amid rising demand",
-     "u": "https://www.newprivatemarkets.com/lower-quality-sustainable-infra-funds-emerge-amid-rising-demand/",
-     "d": "24 Nov 2026"
+     "t": "Alecta, Schroders weigh defence funds and risks",
+     "u": "https://www.newprivatemarkets.com/alecta-schroders-weigh-defense-funds-and-risks/",
+     "d": "1 Dec 2026"
     },
     {
-     "t": "Allocators maintain consistent scrutiny amid fragmented sustainability landscape",
-     "u": "https://www.newprivatemarkets.com/allocators-maintain-consistent-scrutiny-amid-fragmented-sustainability-landscape/",
-     "d": "24 Nov 2026"
+     "t": "In brief: Nest puts a number on climate solutions",
+     "u": "https://www.newprivatemarkets.com/in-brief-nest-puts-a-number-on-climate-solutions/",
+     "d": "1 Dec 2026"
     },
     {
-     "t": "How Apollo uses EDCI benchmarking to deliver workplace safety improvements",
-     "u": "https://www.newprivatemarkets.com/how-apollo-uses-edci-benchmarking-to-deliver-workplace-safety-improvements/",
-     "d": "24 Nov 2026"
+     "t": "ACERA's private equity managers trail other asset classes on ESG basics",
+     "u": "https://www.newprivatemarkets.com/aceras-private-equity-managers-trail-other-asset-classes-on-esg-basics/",
+     "d": "1 Dec 2026"
     },
     {
-     "t": "In brief: Ardian passes €200m for nature-based solutions fund",
-     "u": "https://www.newprivatemarkets.com/in-brief-ardian-passes-e200m-for-nature-based-solutions-fund/",
-     "d": "24 Nov 2026"
+     "t": "Australian Ethical targets infra with impact as unlisted portfolio grows",
+     "u": "https://www.newprivatemarkets.com/australian-ethical-targets-infra-with-impact-as-unlisted-portfolio-grows/",
+     "d": "30 Nov 2026"
     }
    ]
   },
@@ -252,12 +252,6 @@
      "u": "https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment",
      "d": "18 Nov 2026",
      "r": "eu"
-    },
-    {
-     "t": "EU seeks nominations for stakeholder group on tokenisation standards in finance",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance",
-     "d": "9 Nov 2026",
-     "r": "eu"
     }
    ]
   },
@@ -267,6 +261,12 @@
    "tag": "Regulation",
    "url": "https://www.cssf.lu/en/news/",
    "items": [
+    {
+     "t": "Enforcement of the 2026 annual reports published by issuers subject to the Transparency Law",
+     "u": "https://www.cssf.lu/en/Document/enforcement-of-the-2026-annual-reports-published-by-issuers-subject-to-the-transparency-law/",
+     "d": "1 Dec 2026",
+     "r": "eu"
+    },
     {
      "t": "CSSF Newsletter No 310 – November 2026",
      "u": "https://www.cssf.lu/en/Document/cssf-newsletter-no-310-november-2026/",
@@ -307,12 +307,6 @@
      "t": "New eDesk procedure – Questionnaire on Artificial Intelligence",
      "u": "https://www.cssf.lu/en/2026/11/new-edesk-procedure-questionnaire-on-artificial-intelligence/",
      "d": "17 Nov 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Issuers of securities whose home Member State is Luxembourg pursuant to the Law of 11 January 2008",
-     "u": "https://www.cssf.lu/en/2026/11/issuers-of-securities-whose-home-member-state-is-luxembourg-pursuant-to-the-law-of-11-january-2008/",
-     "d": "16 Nov 2026",
      "r": "eu"
     }
    ]
