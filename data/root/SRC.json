@@ -5,6 +5,24 @@
   "url": "https://www.privateequityinternational.com/news-analysis/",
   "items": [
    {
+    "t": "Side Letter: Deplatformed?",
+    "u": "https://www.privateequityinternational.com/side-letter-deplatformed/",
+    "d": "2 Dec 2026",
+    "s": "Newsletter column warning managers that expanding into new strategies is no easy escape from a tough fundraising market."
+   },
+   {
+    "t": "Employee ownership starts to pay off",
+    "u": "https://privateequityinternational.com/employee-ownership-starts-to-pay-off",
+    "d": "2 Dec 2026",
+    "s": "With returns under pressure, more buyout firms are turning to staff equity schemes as a lever for value creation."
+   },
+   {
+    "t": "Side Letter: In the trenches",
+    "u": "https://www.privateequityinternational.com/side-letter-in-the-trenches/",
+    "d": "1 Dec 2026",
+    "s": "Newsletter column arguing that improving aggregate fundraising figures hide how hard most GPs still find it to land LP commitments."
+   },
+   {
     "t": "How Chubb Life is breaking from the PE pack",
     "u": "https://privateequityinternational.com/how-chubb-life-is-breaking-from-the-pe-pack",
     "d": "1 Dec 2026",
@@ -33,24 +51,6 @@
     "u": "https://www.privateequityinternational.com/opengate-splits-maersk-training-and-safety-businesses-after-carve-out/",
     "d": "30 Nov 2026",
     "s": "Following its carve-out, OpenGate Capital is retaining the safety arm while selling the training business on to RelyOn."
-   },
-   {
-    "t": "EQT Healthcare Growth to acquire Kelso Pharma from Apposite Capital; Ardian's Fermax looks to expand in France with Noralsy deal",
-    "u": "https://www.privateequityinternational.com/eqt-healthcare-growth-to-acquire-kelso-pharma-from-apposite-capital-ardians-fermax-looks-to-expand-in-france-with-noralsy-deal/",
-    "d": "27 Nov 2026",
-    "s": "European deals roundup: EQT Healthcare Growth buys Kelso Pharma, Ardian-backed Fermax adds Noralsy in France, and Argos completes its Etoile Secours purchase."
-   },
-   {
-    "t": "Godspeed Capital targets $1bn for Fund IV, its fourth in five years",
-    "u": "https://www.privateequityinternational.com/godspeed-capital-targets-1bn-for-fund-iv-its-fourth-in-five-years/",
-    "d": "26 Nov 2026",
-    "s": "Godspeed Capital is raising a $1bn fourth flagship, continuing a rapid cadence of roughly one new fund launch per year since 2021."
-   },
-   {
-    "t": "Federated Hermes sees higher PE returns from fee-paying co-invests",
-    "u": "https://www.privateequityinternational.com/federated-hermes-sees-higher-pe-returns-from-fee-paying-co-invests/",
-    "d": "26 Nov 2026",
-    "s": "Federated Hermes reports that co-investments carrying fees have outperformed in its private equity book, challenging the fee-free co-invest orthodoxy."
    }
   ]
  },
@@ -59,6 +59,42 @@
   "tag": "Private credit",
   "url": "https://www.privatedebtinvestor.com/news-analysis/",
   "items": [
+   {
+    "t": "Alaska Retirement Management Board commits $50m to Almanac debt fund",
+    "u": "https://www.pei-privatecredit.com/alaska-retirement-management-board-commits-50m-to-almanac-debt-fund/",
+    "d": "2 Dec 2026",
+    "s": "Alaska's pension board backs Almanac Realty Securities X with $50m as part of a push toward a higher real estate allocation."
+   },
+   {
+    "t": "Apollo's Grewal on daily pricing of assets, opportunities in ABF and upper middle market",
+    "u": "https://www.pei-privatecredit.com/apollos-bet-on-transparency-liquidity-abf-and-ai-driven-growth/",
+    "d": "2 Dec 2026",
+    "s": "Podcast in which Apollo's Akila Grewal links surging credit inflows to AI infrastructure debt, ABF and larger mid-market loans, and calls for better data standards."
+   },
+   {
+    "t": "Private credit's latest deals: 02 December 2026",
+    "u": "https://www.pei-privatecredit.com/private-credits-latest-deals-02-december-2026/",
+    "d": "2 Dec 2026",
+    "s": "Deals roundup including Crescent's backing of the Alfavet acquisition and a Future Growth loan for a Cambridge logistics development."
+   },
+   {
+    "t": "Ardian closes sixth private credit fund at €8bn",
+    "u": "https://www.pei-privatecredit.com/ardian-closes-sixth-private-credit-fund-at-e8bn/",
+    "d": "2 Dec 2026",
+    "s": "Ardian wraps up its sixth credit vehicle at €8bn from more than 170 LPs to lend to Western European mid-sized companies."
+   },
+   {
+    "t": "EnTrust Global's Svein Engh on how to navigate maritime's choppy waters",
+    "u": "https://www.pei-privatecredit.com/entrust-globals-svein-engh-on-how-to-navigate-maritimes-choppy-waters/",
+    "d": "2 Dec 2026",
+    "s": "EnTrust Global's Svein Engh contends that shocks such as pandemics or Strait of Hormuz tensions tend to lift shipping markets rather than sink them."
+   },
+   {
+    "t": "Can regulators keep pace with insurers' push into private credit?",
+    "u": "https://www.pei-privatecredit.com/can-regulators-keep-pace-with-insurers-push-into-private-credit/",
+    "d": "2 Dec 2026",
+    "s": "Analysis of mounting scrutiny over how insurers value and disclose private credit holdings, and whether supervisors are keeping up."
+   },
    {
     "t": "Blackstone on private credit's $40trn investment-grade opportunity",
     "u": "https://www.pei-privatecredit.com/blackstone-on-private-credits-40trn-investment-grade-opportunity/",
@@ -70,42 +106,6 @@
     "u": "https://www.pei-privatecredit.com/loan-note-imcos-new-head-of-credit-bc-partners-credit-in-sports-marketing-deal/",
     "d": "30 Nov 2026",
     "s": "News roundup covering a new credit chief at Canadian pension IMCO, a BC Partners Credit sports marketing financing, and senior hires at Nuveen and Gramercy."
-   },
-   {
-    "t": "Australian Ethical targets infra with impact as unlisted portfolio grows",
-    "u": "https://www.pei-privatecredit.com/australian-ethical-targets-infra-with-impact-as-unlisted-portfolio-grows/",
-    "d": "30 Nov 2026",
-    "s": "The listed Australian manager and super fund operator is expanding its private markets book, prioritising infrastructure and impact, including its infrastructure debt fund."
-   },
-   {
-    "t": "Partners Capital eyes climate-related stress, sees credit GPs diverging on ESG",
-    "u": "https://www.pei-privatecredit.com/partners-capital-eyes-climate-related-stress-sees-credit-gps-diverging-on-esg/",
-    "d": "27 Nov 2026",
-    "s": "Partners Capital is watching for climate-driven strain in credit portfolios and notes lenders are taking increasingly different approaches to ESG integration."
-   },
-   {
-    "t": "Private credit's latest deals: 27 November 2026",
-    "u": "https://www.pei-privatecredit.com/private-credits-latest-deals-27-november-2026/",
-    "d": "27 Nov 2026",
-    "s": "Weekly roundup of the newest private credit financings, fund launches and transactions tracked by the desk for the week to 27 November."
-   },
-   {
-    "t": "Ninety One: Emerging markets turn the tables",
-    "u": "https://www.pei-privatecredit.com/ninety-one-emerging-markets-turn-the-tables/",
-    "d": "26 Nov 2026",
-    "s": "Ninety One argues emerging-market private credit has shifted from a niche risk play to an increasingly competitive alternative to developed-market lending."
-   },
-   {
-    "t": "Appetite Signal: Better Society Capital CIO sees further housing, care lending",
-    "u": "https://www.pei-privatecredit.com/secured-lending-better-society-capital/",
-    "d": "26 Nov 2026",
-    "s": "Better Society Capital's investment chief expects to keep expanding secured lending into social housing and care-sector borrowers in the UK."
-   },
-   {
-    "t": "Investment-grade could be the biggest disruption yet",
-    "u": "https://www.pei-privatecredit.com/investment-grade-could-be-the-biggest-disruption-yet/",
-    "d": "26 Nov 2026",
-    "s": "Opinion piece contending that the push into private investment-grade lending may reshape the asset class more than any earlier wave of growth."
    }
   ]
  },
@@ -114,6 +114,24 @@
   "tag": "Secondaries",
   "url": "https://www.secondariesinvestor.com/",
   "items": [
+   {
+    "t": "PEI Secondaries Investor Q1-Q3 2026 CV Deal Log",
+    "u": "https://www.pei-secondariesinvestor.com/pei-secondaries-investor-q1-q3-2026-cv-deal-log/",
+    "d": "2 Dec 2026",
+    "s": "Deal log showing more than 100 continuation vehicles closed in the first nine months of 2026, close to 80% more than a year earlier."
+   },
+   {
+    "t": "Meet the LP: Al Muhaidib Investment Office",
+    "u": "https://www.pei-secondariesinvestor.com/meet-the-lp-al-muhaidib-investment-office/",
+    "d": "2 Dec 2026",
+    "s": "Profile of Al Muhaidib Group's private investment arm, whose CIO says a dedicated co-investment programme is planned for next year."
+   },
+   {
+    "t": "While best practice is emerging for PE secondaries, there's room for improvement",
+    "u": "https://www.pei-secondariesinvestor.com/lps-see-room-for-improvement-in-secondaries/",
+    "d": "2 Dec 2026",
+    "s": "PEI survey data show most LPs saw more continuation vehicles over the past year, and many still see gaps in how GP-led deals are run."
+   },
    {
     "t": "TPG leads Apax's ~€1bn CV for Dutch telecoms company Odido",
     "u": "https://www.pei-secondariesinvestor.com/tpg-leads-apaxs-e1bn-cv-for-dutch-telecoms-company-odido/",
@@ -143,24 +161,6 @@
     "u": "https://www.pei-secondariesinvestor.com/how-sustainability-is-shaping-secondaries-deals-from-diligence-to-exit/",
     "d": "26 Nov 2026",
     "s": "Secondaries buyers explain how ESG considerations now feature across the deal cycle, from early due diligence through to eventual exits."
-   },
-   {
-    "t": "CV-on-CVs vs LP due diligence",
-    "u": "https://www.pei-secondariesinvestor.com/cv-on-cvs-vs-lp-due-diligence/",
-    "d": "26 Nov 2026",
-    "s": "Editor's view on whether continuation vehicles rolling into further CVs leave limited partners enough time and information for proper diligence."
-   },
-   {
-    "t": "IDR raises over $1bn for core and core-plus secondaries",
-    "u": "https://www.pei-secondariesinvestor.com/idr-raises-over-1bn-for-core-and-core-plus-secondaries/",
-    "d": "25 Nov 2026",
-    "s": "IDR Investment Management has gathered more than $1bn for a strategy buying lower-risk core and core-plus secondary interests, likely in real assets."
-   },
-   {
-    "t": "Keebeck sells into VC secondaries market to home in on mid-market",
-    "u": "https://www.pei-secondariesinvestor.com/keebeck-sells-into-vc-secondaries-market-to-home-in-on-mid-market/",
-    "d": "24 Nov 2026",
-    "s": "Keebeck Wealth Management is offloading venture fund stakes on the secondary market so it can concentrate its programme on mid-market managers."
    }
   ]
  },
@@ -169,6 +169,18 @@
   "tag": "Impact & wealth",
   "url": "https://www.newprivatemarkets.com/",
   "items": [
+   {
+    "t": "Nuveen eyes at least $1bn for nature fund",
+    "u": "https://www.newprivatemarkets.com/nuveen-eyes-at-least-1bn-for-nature-fund/",
+    "d": "2 Dec 2026",
+    "s": "Nuveen is aiming for $1bn-plus for an open-ended natural capital vehicle mixing assets such as farmland and mitigation banks."
+   },
+   {
+    "t": "In brief: Deep tech climate firm welcomes EIF into second fund",
+    "u": "https://www.newprivatemarkets.com/in-brief-deep-tech-climate-firm-welcomes-eif-into-second-fund/",
+    "d": "2 Dec 2026",
+    "s": "Planet A has about €200m for its second climate deep tech fund, now including the European Investment Fund, with a final close due next year."
+   },
    {
     "t": "'Trillions of dollars in value and no losers'",
     "u": "https://www.newprivatemarkets.com/trillions-of-dollars-in-value-and-no-losers/",
@@ -204,18 +216,6 @@
     "u": "https://www.newprivatemarkets.com/in-brief-nest-puts-a-number-on-climate-solutions/",
     "d": "1 Dec 2026",
     "s": "UK pension Nest, with Schroders, has set a baseline for its climate solutions exposure and intends to repeat the exercise with other private markets managers."
-   },
-   {
-    "t": "ACERA's private equity managers trail other asset classes on ESG basics",
-    "u": "https://www.newprivatemarkets.com/aceras-private-equity-managers-trail-other-asset-classes-on-esg-basics/",
-    "d": "1 Dec 2026",
-    "s": "An Alameda County pension report finds its PE managers lag other asset classes on ESG oversight, PRI signatory status and diversity in hiring."
-   },
-   {
-    "t": "Australian Ethical targets infra with impact as unlisted portfolio grows",
-    "u": "https://www.newprivatemarkets.com/australian-ethical-targets-infra-with-impact-as-unlisted-portfolio-grows/",
-    "d": "30 Nov 2026",
-    "s": "The listed Australian manager is scaling its private markets portfolio with infrastructure and impact investing as its core themes."
    }
   ]
  },
@@ -224,6 +224,24 @@
   "tag": "Venture",
   "url": "https://www.venturecapitaljournal.com/",
   "items": [
+   {
+    "t": "As institutional investors pull back from emerging venture managers, family offices fill gaps",
+    "u": "https://www.privateequityinternational.com/as-institutional-investors-pull-back-from-emerging-venture-managers-family-offices-fill-gaps/",
+    "d": "2 Dec 2026",
+    "s": "Slow distributions are making institutions wary of new VC relationships, leaving family offices to back emerging managers for their networks and deal access."
+   },
+   {
+    "t": "Khosla seeks $6.2bn for three new funds, including $4bn for 10th flagship",
+    "u": "https://www.privateequityinternational.com/khosla-seeks-6-2bn-for-three-new-funds-including-4bn-for-10th-flagship/",
+    "d": "2 Dec 2026",
+    "s": "Early OpenAI backer Khosla Ventures is back raising just 16 months after its last round, with a $4bn tenth flagship among three funds."
+   },
+   {
+    "t": "Sitara Capital holds first close on fund targeting Southeast Asia",
+    "u": "https://www.privateequityinternational.com/sitara-capital-holds-first-close-as-more-lps-warm-to-southeast-asia/",
+    "d": "1 Dec 2026",
+    "s": "Sitara's $100m Southeast Asia fund reaches a first close anchored by Malaysia's fund of funds, Jelawang Capital and Prosus."
+   },
    {
     "t": "LPs grow more polarized on venture",
     "u": "https://privateequityinternational.com/lps-grow-more-polarized-on-venture",
@@ -253,24 +271,6 @@
     "u": "https://www.privateequityinternational.com/meet-the-lp-keebeck-wealth-management/",
     "d": "23 Nov 2026",
     "s": "Investor profile of Keebeck Wealth Management and its private markets approach."
-   },
-   {
-    "t": "New gaming fund beats target as VC interest cools on sector",
-    "u": "https://www.privateequityinternational.com/new-gaming-fund-beats-target-as-vc-interest-cools-on-sector/",
-    "d": "23 Nov 2026",
-    "s": "A gaming-focused venture fund closed above target even though wider VC appetite for gaming has weakened."
-   },
-   {
-    "t": "Fundraising time on the road: The strategies and regions leading the pack",
-    "u": "https://www.privateequityinternational.com/fundraising-time-on-the-road-the-strategies-and-regions-leading-the-pack/",
-    "d": "19 Nov 2026",
-    "s": "Data look at which strategies and geographies are closing funds fastest."
-   },
-   {
-    "t": "SAMCERA's commitment to PSL Ventures is its third VC bet this year",
-    "u": "https://www.privateequityinternational.com/samceras-commitment-to-psl-ventures-is-its-third-vc-bet-this-year/",
-    "d": "18 Nov 2026",
-    "s": "San Mateo County pension backs PSL Ventures, its third venture commitment of 2026."
    }
   ]
  },
@@ -280,52 +280,52 @@
   "url": "https://www.cssf.lu/en/news/",
   "items": [
    {
+    "t": "Warning concerning the fraudulent activities carried out by Financial Coins Opportunities",
+    "u": "https://www.cssf.lu/en/2026/12/warning-concerning-the-fraudulent-activities-carried-out-by-financial-coins-opportunities/",
+    "d": "2 Dec 2026",
+    "s": "Public alert that Financial Coins Opportunities is unsupervised and not authorised to provide financial services in Luxembourg."
+   },
+   {
+    "t": "The CEAOB released its inaugural Inspection Report",
+    "u": "https://www.cssf.lu/en/2026/12/the-ceaob-released-its-inaugural-inspection-report/",
+    "d": "2 Dec 2026",
+    "s": "CSSF flags the EU audit oversight committee's first report pooling 2023-25 inspection data, recurring findings and focus areas."
+   },
+   {
+    "t": "Circular CSSF 26/918",
+    "u": "https://www.cssf.lu/en/Document/circular-cssf-26-918/",
+    "d": "2 Dec 2026",
+    "s": "New circular amending the Long Form Report rules of Circular 22/821 covering bank self-assessments and statutory auditor reporting."
+   },
+   {
+    "t": "Global situation of undertakings for collective investment at the end of October 2026",
+    "u": "https://www.cssf.lu/en/2026/12/global-situation-of-undertakings-for-collective-investment-at-the-end-of-october-2026/",
+    "d": "2 Dec 2026",
+    "s": "Monthly CSSF press release with headline statistics for the Luxembourg fund sector as at end-October."
+   },
+   {
+    "t": "CSSF Regulation No 26-04 of 30 November 2026",
+    "u": "https://www.cssf.lu/en/Document/cssf-regulation-no-26-04-of-30-november-2026/",
+    "d": "2 Dec 2026",
+    "s": "New CSSF regulation dated 30 November, published in French only; the listing does not describe its subject."
+   },
+   {
+    "t": "Warning concerning the website www.frun-invest.com",
+    "u": "https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-frun-invest-com/",
+    "d": "1 Dec 2026",
+    "s": "Identity-theft alert: a fraudulent site is impersonating Frun Invest Partner S.à r.l., which has no link to it."
+   },
+   {
+    "t": "Warning concerning fraudulent activities performed under the name of the Luxembourg company Arta Capital 3, LP",
+    "u": "https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-performed-under-the-name-of-the-luxembourg-company-arta-capital-3-lp/",
+    "d": "1 Dec 2026",
+    "s": "Impostors are using the name of Luxembourg entity Arta Capital 3, LP via a lookalike website; the real company is unconnected."
+   },
+   {
     "t": "Enforcement of the 2026 annual reports published by issuers subject to the Transparency Law",
     "u": "https://www.cssf.lu/en/Document/enforcement-of-the-2026-annual-reports-published-by-issuers-subject-to-the-transparency-law/",
     "d": "1 Dec 2026",
     "s": "CSSF communiqué setting out its focus areas for reviewing issuers' financial and sustainability reporting in the 2027 enforcement campaign."
-   },
-   {
-    "t": "CSSF Newsletter No 310 – November 2026",
-    "u": "https://www.cssf.lu/en/Document/cssf-newsletter-no-310-november-2026/",
-    "d": "25 Nov 2026",
-    "s": "The Luxembourg regulator's monthly bulletin collecting its recent circulars, warnings, statistics and supervisory updates for November."
-   },
-   {
-    "t": "Access to eDesk restored",
-    "u": "https://www.cssf.lu/en/2026/11/access-to-edesk-restored/",
-    "d": "20 Nov 2026",
-    "s": "The regulator's eDesk portal is back online after an outage."
-   },
-   {
-    "t": "Thematic Review – Self-assessment questionnaires submitted by IFMs relating to Circular CSSF 21/789 (as amended by Circular CSSF 23/839) – Findings and recommendations",
-    "u": "https://www.cssf.lu/en/Document/thematic-review-self-assessment-questionnaires-submitted-by-ifms-relating-to-circular-cssf-21-789-as-amended-by-circular-cssf-23-839-findings-and-recommendations/",
-    "d": "20 Nov 2026",
-    "s": "CSSF sets out what it learned from fund managers' governance self-assessments under Circular 21/789 and what it expects them to improve."
-   },
-   {
-    "t": "Critical security vulnerabilities in NGINX (NGINX2ROOT)",
-    "u": "https://www.cssf.lu/en/2026/11/critical-security-vulnerabilities-in-nginx-nginx2root/",
-    "d": "20 Nov 2026",
-    "s": "Cyber alert urging supervised firms to address serious NGINX web-server flaws."
-   },
-   {
-    "t": "Temporary interruption of the access to eDesk",
-    "u": "https://www.cssf.lu/en/2026/11/temporary-interruption-of-the-access-to-edesk/",
-    "d": "19 Nov 2026",
-    "s": "Notice that a technical fault had taken the eDesk reporting portal offline for regulated entities."
-   },
-   {
-    "t": "Critical Memory Corruption Vulnerability in OpenJDK Base64 Decoder (Java4Shell)",
-    "u": "https://www.cssf.lu/en/2026/11/critical-memory-corruption-vulnerability-in-openjdk-base64-decoder-java4shell/",
-    "d": "18 Nov 2026",
-    "s": "Security alert to supervised entities about a serious Java flaw."
-   },
-   {
-    "t": "New eDesk procedure – Questionnaire on Artificial Intelligence",
-    "u": "https://www.cssf.lu/en/2026/11/new-edesk-procedure-questionnaire-on-artificial-intelligence/",
-    "d": "17 Nov 2026",
-    "s": "Firms must now answer an AI-use questionnaire through eDesk."
    }
   ]
  },
