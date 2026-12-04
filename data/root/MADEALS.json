@@ -1,5 +1,15 @@
 [
  {
+  "t": "Eiffel Investment Group buys GDEV Management (combined AUM >$10bn)",
+  "d": "2026",
+  "s": "The Paris private-credit manager bought a New York sustainable-infrastructure investor, renamed it Eiffel North America and took combined assets past $10bn."
+ },
+ {
+  "t": "Montagu-backed Waystone to buy TritonLake (terms undisclosed)",
+  "d": "2026",
+  "s": "The fund-services group agreed to buy a Dublin private-markets distribution specialist, which will take the Waystone name."
+ },
+ {
   "t": "KKR to take Ichibanya private (~¥169bn / ~$1.1bn)",
   "d": "2026",
   "s": "KKR bids to buy out the operator of Japan's biggest curry-rice chain via a tender offer, with top holder House Foods selling out, the latest of many Japanese take-privates by PE."
@@ -48,15 +58,5 @@
   "t": "TPG acquires Angelo Gordon (~$2.7bn)",
   "d": "2023",
   "s": "A PE house buys credit & real estate capability."
- },
- {
-  "t": "CVC acquires DIF Capital Partners",
-  "d": "2023–24",
-  "s": "Infrastructure bolt-on ahead of CVC's IPO."
- },
- {
-  "t": "Ares acquires GCP International (~$3.7bn)",
-  "d": "2024–25",
-  "s": "Real-assets expansion into Asia and industrial RE."
  }
 ]

@@ -1,5 +1,5 @@
 {
- "asof": "3 December 2026",
+ "asof": "4 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -7,6 +7,11 @@
    "tag": "Private credit",
    "url": "https://www.pei-privatecredit.com/news-analysis/",
    "items": [
+    {
+     "t": "Jirí Król: The facts defy the panicky headlines",
+     "u": "https://www.pei-privatecredit.com/jiri-krol-the-facts-defy-the-panicky-headlines/",
+     "d": "3 Dec 2026"
+    },
     {
      "t": "Alaska Retirement Management Board commits $50m to Almanac debt fund",
      "u": "https://www.pei-privatecredit.com/alaska-retirement-management-board-commits-50m-to-almanac-debt-fund/",
@@ -41,11 +46,6 @@
      "t": "Blackstone on private credit's $40trn investment-grade opportunity",
      "u": "https://www.pei-privatecredit.com/blackstone-on-private-credits-40trn-investment-grade-opportunity/",
      "d": "1 Dec 2026"
-    },
-    {
-     "t": "Loan Note: IMCO's new head of credit; BC Partners Credit in sports marketing deal",
-     "u": "https://www.pei-privatecredit.com/loan-note-imcos-new-head-of-credit-bc-partners-credit-in-sports-marketing-deal/",
-     "d": "30 Nov 2026"
     }
    ]
   },
@@ -55,6 +55,26 @@
    "tag": "Secondaries",
    "url": "https://www.pei-secondariesinvestor.com/",
    "items": [
+    {
+     "t": "Credit's learning curve",
+     "u": "https://www.pei-secondariesinvestor.com/credits-learning-curve/",
+     "d": "3 Dec 2026"
+    },
+    {
+     "t": "LPs press for independence in CV fairness opinions",
+     "u": "https://www.pei-secondariesinvestor.com/lps-press-for-independence-in-cv-fairness-opinions/",
+     "d": "3 Dec 2026"
+    },
+    {
+     "t": "Denver intends to make secondaries ~10% of PE portfolio",
+     "u": "https://www.pei-secondariesinvestor.com/denver-intends-to-make-secondaries-10-of-pe-portfolio/",
+     "d": "3 Dec 2026"
+    },
+    {
+     "t": "LPs hold mixed views as private credit secondaries continues to boom",
+     "u": "https://www.pei-secondariesinvestor.com/private-credit-secondaries-continues-to-boom/",
+     "d": "3 Dec 2026"
+    },
     {
      "t": "PEI Secondaries Investor Q1-Q3 2026 CV Deal Log",
      "u": "https://www.pei-secondariesinvestor.com/pei-secondaries-investor-q1-q3-2026-cv-deal-log/",
@@ -74,26 +94,6 @@
      "t": "TPG leads Apax's ~€1bn CV for Dutch telecoms company Odido",
      "u": "https://www.pei-secondariesinvestor.com/tpg-leads-apaxs-e1bn-cv-for-dutch-telecoms-company-odido/",
      "d": "30 Nov 2026"
-    },
-    {
-     "t": "New Hampshire identifies zombie fund amid growing ecosystem",
-     "u": "https://www.pei-secondariesinvestor.com/new-hampshire-identifies-zombie-fund-amid-growing-ecosystem/",
-     "d": "30 Nov 2026"
-    },
-    {
-     "t": "CIP clinches €1.7bn for pathfinder collateralized fund obligation",
-     "u": "https://www.pei-secondariesinvestor.com/cip-clinches-e1-7bn-for-pathfinder-collateralized-fund-obligation/",
-     "d": "30 Nov 2026"
-    },
-    {
-     "t": "Politics and sustainability converge in secondaries' risk assessments",
-     "u": "https://www.pei-secondariesinvestor.com/politics-and-sustainability-converge-in-secondaries-risk-assessments/",
-     "d": "30 Nov 2026"
-    },
-    {
-     "t": "How sustainability is shaping secondaries deals, from diligence to exit",
-     "u": "https://www.pei-secondariesinvestor.com/how-sustainability-is-shaping-secondaries-deals-from-diligence-to-exit/",
-     "d": "26 Nov 2026"
     }
    ]
   },
@@ -152,6 +152,21 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
+     "t": "Side Letter: Mind the penguins",
+     "u": "https://www.privateequityinternational.com/side-letter-mind-the-penguins/",
+     "d": "4 Dec 2026"
+    },
+    {
+     "t": "Ambienta prioritizes institutional capital in €2.5bn fundraise",
+     "u": "https://www.privateequityinternational.com/ambienta-prioritizes-institutional-capital-in-e2-5bn-fundraise/",
+     "d": "3 Dec 2026"
+    },
+    {
+     "t": "424 Capital bucks fundraising headwinds with quick $410m close",
+     "u": "https://www.privateequityinternational.com/424-capital-bucks-fundraising-headwinds-with-quick-410m-close/",
+     "d": "3 Dec 2026"
+    },
+    {
      "t": "Side Letter: Deplatformed?",
      "u": "https://www.privateequityinternational.com/side-letter-deplatformed/",
      "d": "2 Dec 2026"
@@ -174,21 +189,6 @@
     {
      "t": "Side Letter: Dead tired",
      "u": "https://www.privateequityinternational.com/side-letter-dead-tired/",
-     "d": "30 Nov 2026"
-    },
-    {
-     "t": "Private equity deal count slumps to lowest Q3 level of the decade",
-     "u": "https://www.privateequityinternational.com/private-equity-deal-count-slumps-to-lowest-q3-level-of-the-decade/",
-     "d": "30 Nov 2026"
-    },
-    {
-     "t": "Mixed picture as private equity deal count drops while value rises; Bridgepoint and UK government in defense tie-up",
-     "u": "https://www.privateequityinternational.com/mixed-picture-as-private-equity-deal-count-drops-while-value-rises-bridgepoint-and-uk-government-in-defense-tie-up/",
-     "d": "30 Nov 2026"
-    },
-    {
-     "t": "OpenGate splits Maersk Training and Safety businesses after carve-out",
-     "u": "https://www.privateequityinternational.com/opengate-splits-maersk-training-and-safety-businesses-after-carve-out/",
      "d": "30 Nov 2026"
     }
    ]
@@ -247,6 +247,18 @@
    "tag": "Regulation",
    "url": "https://www.esma.europa.eu/press-news/esma-news",
    "items": [
+    {
+     "t": "ESMA and national authorities to examine the use of AI in investment services",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+     "d": "1 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "Joint Board of Appeal dismisses DallBogg: Life and Health AD's appeal against EIOPA on access to documents",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
+     "d": "30 Nov 2026",
+     "r": "eu"
+    },
     {
      "t": "DRSP supervisory responsibilities remain unchanged following ESMA assessment",
      "u": "https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment",
