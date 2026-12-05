@@ -1,5 +1,5 @@
 {
- "asof": "4 December 2026",
+ "asof": "5 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -10,6 +10,21 @@
     {
      "t": "Jirí Król: The facts defy the panicky headlines",
      "u": "https://www.pei-privatecredit.com/jiri-krol-the-facts-defy-the-panicky-headlines/",
+     "d": "3 Dec 2026"
+    },
+    {
+     "t": "The future will be defined by selection, not expansion",
+     "u": "https://www.pei-privatecredit.com/the-future-will-be-defined-by-selection-not-expansion/",
+     "d": "3 Dec 2026"
+    },
+    {
+     "t": "'Hedge funds are superior to BDCs,' says hedge fund manager",
+     "u": "https://www.pei-privatecredit.com/hedge-funds-are-superior-to-bdcs-says-hedge-fund-manager/",
+     "d": "3 Dec 2026"
+    },
+    {
+     "t": "Loan Note: Interest rates top of mind for investors; Chubb Life's take on private credit",
+     "u": "https://www.pei-privatecredit.com/loan-note-interest-rates-top-of-mind-for-investors-chubb-lifes-take-on-private-credit/",
      "d": "3 Dec 2026"
     },
     {
@@ -31,21 +46,6 @@
      "t": "Ardian closes sixth private credit fund at €8bn",
      "u": "https://www.pei-privatecredit.com/ardian-closes-sixth-private-credit-fund-at-e8bn/",
      "d": "2 Dec 2026"
-    },
-    {
-     "t": "EnTrust Global's Svein Engh on how to navigate maritime's choppy waters",
-     "u": "https://www.pei-privatecredit.com/entrust-globals-svein-engh-on-how-to-navigate-maritimes-choppy-waters/",
-     "d": "2 Dec 2026"
-    },
-    {
-     "t": "Can regulators keep pace with insurers' push into private credit?",
-     "u": "https://www.pei-privatecredit.com/can-regulators-keep-pace-with-insurers-push-into-private-credit/",
-     "d": "2 Dec 2026"
-    },
-    {
-     "t": "Blackstone on private credit's $40trn investment-grade opportunity",
-     "u": "https://www.pei-privatecredit.com/blackstone-on-private-credits-40trn-investment-grade-opportunity/",
-     "d": "1 Dec 2026"
     }
    ]
   },
@@ -104,6 +104,16 @@
    "url": "https://www.privateequityinternational.com/venture-capital/news-analysis/",
    "items": [
     {
+     "t": "Glade Brook closes oversubscribed Strategic Growth Fund V at $1.1bn",
+     "u": "https://www.privateequityinternational.com/glade-brook-closes-oversubscribed-strategic-growth-fund-v-at-1-1bn/",
+     "d": "4 Dec 2026"
+    },
+    {
+     "t": "Why investors should focus on AI's ability to boost (not destroy) jobs",
+     "u": "https://www.privateequityinternational.com/why-investors-should-focus-on-ais-ability-to-boost-not-destroy-jobs/",
+     "d": "4 Dec 2026"
+    },
+    {
      "t": "As institutional investors pull back from emerging venture managers, family offices fill gaps",
      "u": "https://www.privateequityinternational.com/as-institutional-investors-pull-back-from-emerging-venture-managers-family-offices-fill-gaps/",
      "d": "2 Dec 2026"
@@ -132,16 +142,6 @@
      "t": "LAFPP ups PE pacing amid strong distributions",
      "u": "https://www.privateequityinternational.com/lafpp-ups-pe-pacing-amid-strong-distributions/",
      "d": "25 Nov 2026"
-    },
-    {
-     "t": "LPs want an edge from emerging GPs",
-     "u": "https://www.privateequityinternational.com/lps-want-an-edge-from-emerging-gps/",
-     "d": "24 Nov 2026"
-    },
-    {
-     "t": "Meet the LP: Keebeck Wealth Management",
-     "u": "https://www.privateequityinternational.com/meet-the-lp-keebeck-wealth-management/",
-     "d": "23 Nov 2026"
     }
    ]
   },
@@ -167,6 +167,11 @@
      "d": "3 Dec 2026"
     },
     {
+     "t": "Side Letter: The big three",
+     "u": "https://www.privateequityinternational.com/side-letter-the-big-three/",
+     "d": "3 Dec 2026"
+    },
+    {
      "t": "Side Letter: Deplatformed?",
      "u": "https://www.privateequityinternational.com/side-letter-deplatformed/",
      "d": "2 Dec 2026"
@@ -185,11 +190,6 @@
      "t": "How Chubb Life is breaking from the PE pack",
      "u": "https://privateequityinternational.com/how-chubb-life-is-breaking-from-the-pe-pack",
      "d": "1 Dec 2026"
-    },
-    {
-     "t": "Side Letter: Dead tired",
-     "u": "https://www.privateequityinternational.com/side-letter-dead-tired/",
-     "d": "30 Nov 2026"
     }
    ]
   },
@@ -199,6 +199,17 @@
    "tag": "Impact & sustainability",
    "url": "https://www.newprivatemarkets.com/",
    "items": [
+    {
+     "t": "EBRD private equity chiefs to depart",
+     "u": "https://www.newprivatemarkets.com/ebrd-private-equity-chiefs-to-depart/",
+     "d": "4 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "LPs start to include employee ownership in fund due diligence",
+     "u": "https://www.newprivatemarkets.com/lps-start-to-include-employee-ownership-in-fund-due-diligence/",
+     "d": "3 Dec 2026"
+    },
     {
      "t": "Nuveen eyes at least $1bn for nature fund",
      "u": "https://www.newprivatemarkets.com/nuveen-eyes-at-least-1bn-for-nature-fund/",
@@ -227,16 +238,6 @@
     {
      "t": "Physical climate risk takes centre stage in BCI's new transition plan",
      "u": "https://www.newprivatemarkets.com/physical-climate-risk-takes-centre-stage-in-bcis-new-transition-plan/",
-     "d": "1 Dec 2026"
-    },
-    {
-     "t": "Alecta, Schroders weigh defence funds and risks",
-     "u": "https://www.newprivatemarkets.com/alecta-schroders-weigh-defense-funds-and-risks/",
-     "d": "1 Dec 2026"
-    },
-    {
-     "t": "In brief: Nest puts a number on climate solutions",
-     "u": "https://www.newprivatemarkets.com/in-brief-nest-puts-a-number-on-climate-solutions/",
      "d": "1 Dec 2026"
     }
    ]
