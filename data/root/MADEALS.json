@@ -1,5 +1,10 @@
 [
  {
+  "t": "Core & Main buys Harrington Process Solutions from Bain Capital (~$2.05bn)",
+  "d": "2026",
+  "s": "The listed US distributor agreed on 3 December to pay about $2.05bn in cash for Bain Capital's flow-control distributor, part-funded by a $750m convertible preferred investment from CD&R."
+ },
+ {
   "t": "Apollo and CPP Investments to take Capital Power private (~C$14bn equity, ~C$21bn EV)",
   "d": "2026",
   "s": "Apollo funds and CPP Investments agreed on 3 December to buy the Canadian power producer for C$85 a share in cash, with CPP holding about 35% and completion expected in the second half of 2027."
@@ -53,10 +58,5 @@
   "t": "BlackRock buys Preqin (~£2.55bn)",
   "d": "2024",
   "s": "Private-markets data itself becomes the asset."
- },
- {
-  "t": "BNP Paribas acquires AXA Investment Managers (~€5.1bn)",
-  "d": "2024–25",
-  "s": "European insurer-asset-manager consolidation."
  }
 ]
