@@ -1,5 +1,5 @@
 {
- "asof": "5 December 2026",
+ "asof": "7 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -28,13 +28,13 @@
      "d": "3 Dec 2026"
     },
     {
-     "t": "Alaska Retirement Management Board commits $50m to Almanac debt fund",
-     "u": "https://www.pei-privatecredit.com/alaska-retirement-management-board-commits-50m-to-almanac-debt-fund/",
+     "t": "EnTrust Global's Svein Engh on how to navigate maritime's choppy waters",
+     "u": "https://www.pei-privatecredit.com/entrust-globals-svein-engh-on-how-to-navigate-maritimes-choppy-waters/",
      "d": "2 Dec 2026"
     },
     {
-     "t": "Apollo's Grewal on daily pricing of assets, opportunities in ABF and upper middle market",
-     "u": "https://www.pei-privatecredit.com/apollos-bet-on-transparency-liquidity-abf-and-ai-driven-growth/",
+     "t": "Can regulators keep pace with insurers' push into private credit?",
+     "u": "https://www.pei-privatecredit.com/can-regulators-keep-pace-with-insurers-push-into-private-credit/",
      "d": "2 Dec 2026"
     },
     {
@@ -86,13 +86,13 @@
      "d": "2 Dec 2026"
     },
     {
-     "t": "While best practice is emerging for PE secondaries, there's room for improvement",
-     "u": "https://www.pei-secondariesinvestor.com/lps-see-room-for-improvement-in-secondaries/",
-     "d": "2 Dec 2026"
-    },
-    {
      "t": "TPG leads Apax's ~€1bn CV for Dutch telecoms company Odido",
      "u": "https://www.pei-secondariesinvestor.com/tpg-leads-apaxs-e1bn-cv-for-dutch-telecoms-company-odido/",
+     "d": "30 Nov 2026"
+    },
+    {
+     "t": "CIP clinches €1.7bn for pathfinder collateralized fund obligation",
+     "u": "https://www.pei-secondariesinvestor.com/cip-clinches-e1-7bn-for-pathfinder-collateralized-fund-obligation/",
      "d": "30 Nov 2026"
     }
    ]
@@ -134,14 +134,14 @@
      "d": "1 Dec 2026"
     },
     {
-     "t": "Former Felicis general partner launches Sofeon, targets $40m for debut fund",
-     "u": "https://www.privateequityinternational.com/former-felicis-general-partner-launches-sofeon-targets-40m-for-debut-fund/",
-     "d": "26 Nov 2026"
+     "t": "Blackbird elevates Wong to co-CEO as former co-chief Scevak becomes CIO",
+     "u": "https://www.privateequityinternational.com/blackbird-elevates-wong-to-co-ceo-as-former-co-chief-scevak-becomes-cio/",
+     "d": "30 Nov 2026"
     },
     {
-     "t": "LAFPP ups PE pacing amid strong distributions",
-     "u": "https://www.privateequityinternational.com/lafpp-ups-pe-pacing-amid-strong-distributions/",
-     "d": "25 Nov 2026"
+     "t": "Alpha Partners nears halfway point for fourth fund focused on pro-rata strategy",
+     "u": "https://www.privateequityinternational.com/alpha-partners-nears-halfway-point-for-fourth-fund-focused-on-pro-rata-strategy/",
+     "d": "30 Nov 2026"
     }
    ]
   },
@@ -167,6 +167,16 @@
      "d": "3 Dec 2026"
     },
     {
+     "t": "Investor group launches guidance on responsible defense investment",
+     "u": "https://www.privateequityinternational.com/investor-group-launches-guidance-on-responsible-defense-investment/",
+     "d": "3 Dec 2026"
+    },
+    {
+     "t": "Denver more than doubles PE target at expense of real estate, public equities",
+     "u": "https://www.privateequityinternational.com/denver-more-than-doubles-pe-target-at-expense-of-real-estate-public-equities/",
+     "d": "3 Dec 2026"
+    },
+    {
      "t": "Side Letter: The big three",
      "u": "https://www.privateequityinternational.com/side-letter-the-big-three/",
      "d": "3 Dec 2026"
@@ -180,16 +190,6 @@
      "t": "Employee ownership starts to pay off",
      "u": "https://privateequityinternational.com/employee-ownership-starts-to-pay-off",
      "d": "2 Dec 2026"
-    },
-    {
-     "t": "Side Letter: In the trenches",
-     "u": "https://www.privateequityinternational.com/side-letter-in-the-trenches/",
-     "d": "1 Dec 2026"
-    },
-    {
-     "t": "How Chubb Life is breaking from the PE pack",
-     "u": "https://privateequityinternational.com/how-chubb-life-is-breaking-from-the-pe-pack",
-     "d": "1 Dec 2026"
     }
    ]
   },
@@ -206,6 +206,16 @@
      "r": "eu"
     },
     {
+     "t": "Nuveen sets a $1bn bar for nature-based investments",
+     "u": "https://www.newprivatemarkets.com/nuveen-sets-a-1bn-bar-for-nature-based-investments/",
+     "d": "3 Dec 2026"
+    },
+    {
+     "t": "Ambienta homes in on mid-market for largest fundraise to date",
+     "u": "https://www.newprivatemarkets.com/ambienta-homes-in-on-mid-market-for-largest-fundraise-to-date/",
+     "d": "3 Dec 2026"
+    },
+    {
      "t": "LPs start to include employee ownership in fund due diligence",
      "u": "https://www.newprivatemarkets.com/lps-start-to-include-employee-ownership-in-fund-due-diligence/",
      "d": "3 Dec 2026"
@@ -219,16 +229,6 @@
      "t": "In brief: Deep tech climate firm welcomes EIF into second fund",
      "u": "https://www.newprivatemarkets.com/in-brief-deep-tech-climate-firm-welcomes-eif-into-second-fund/",
      "d": "2 Dec 2026"
-    },
-    {
-     "t": "'Trillions of dollars in value and no losers'",
-     "u": "https://www.newprivatemarkets.com/trillions-of-dollars-in-value-and-no-losers/",
-     "d": "1 Dec 2026"
-    },
-    {
-     "t": "North American acquisition is a 'game changer', says Eiffel's Panié",
-     "u": "https://www.newprivatemarkets.com/north-american-acquisition-is-a-game-changer-says-eiffels-panie/",
-     "d": "1 Dec 2026"
     },
     {
      "t": "Colesco makes progress on record-breaking impact credit fundraise",
@@ -275,6 +275,12 @@
    "url": "https://www.cssf.lu/en/news/",
    "items": [
     {
+     "t": "List of fund units subject to Regulation 2015/760 on European Long-Term Investment Funds (ELTIFs) as amended by Regulation 2023/606",
+     "u": "https://www.cssf.lu/en/Document/list-of-fund-units-subject-to-regulation-2015-760-on-european-long-term-investment-funds-eltifs-as-amended-by-regulation-2023-606/",
+     "d": "4 Dec 2026",
+     "r": "eu"
+    },
+    {
      "t": "Warning concerning the fraudulent activities carried out by Financial Coins Opportunities",
      "u": "https://www.cssf.lu/en/2026/12/warning-concerning-the-fraudulent-activities-carried-out-by-financial-coins-opportunities/",
      "d": "2 Dec 2026",
@@ -313,12 +319,6 @@
     {
      "t": "Warning concerning fraudulent activities performed under the name of the Luxembourg company Arta Capital 3, LP",
      "u": "https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-performed-under-the-name-of-the-luxembourg-company-arta-capital-3-lp/",
-     "d": "1 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Enforcement of the 2026 annual reports published by issuers subject to the Transparency Law",
-     "u": "https://www.cssf.lu/en/Document/enforcement-of-the-2026-annual-reports-published-by-issuers-subject-to-the-transparency-law/",
      "d": "1 Dec 2026",
      "r": "eu"
     }
