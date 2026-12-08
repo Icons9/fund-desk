@@ -1,5 +1,5 @@
 {
- "asof": "7 December 2026",
+ "asof": "8 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -56,6 +56,11 @@
    "url": "https://www.pei-secondariesinvestor.com/",
    "items": [
     {
+     "t": "Inside Clearlake-owned Pathway’s approach to secondaries investing",
+     "u": "https://www.pei-secondariesinvestor.com/inside-clearlake-owned-pathways-approach-to-secondaries-investing/",
+     "d": "4 Dec 2026"
+    },
+    {
      "t": "Credit's learning curve",
      "u": "https://www.pei-secondariesinvestor.com/credits-learning-curve/",
      "d": "3 Dec 2026"
@@ -86,14 +91,9 @@
      "d": "2 Dec 2026"
     },
     {
-     "t": "TPG leads Apax's ~€1bn CV for Dutch telecoms company Odido",
-     "u": "https://www.pei-secondariesinvestor.com/tpg-leads-apaxs-e1bn-cv-for-dutch-telecoms-company-odido/",
-     "d": "30 Nov 2026"
-    },
-    {
-     "t": "CIP clinches €1.7bn for pathfinder collateralized fund obligation",
-     "u": "https://www.pei-secondariesinvestor.com/cip-clinches-e1-7bn-for-pathfinder-collateralized-fund-obligation/",
-     "d": "30 Nov 2026"
+     "t": "While best practice is emerging for PE secondaries, there’s room for improvement",
+     "u": "https://www.pei-secondariesinvestor.com/lps-see-room-for-improvement-in-secondaries/",
+     "d": "2 Dec 2026"
     }
    ]
   },
@@ -152,8 +152,23 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
+     "t": "Side Letter: Relearning the alpha bet",
+     "u": "https://www.privateequityinternational.com/side-letter-relearning-the-alpha-bet/",
+     "d": "7 Dec 2026"
+    },
+    {
+     "t": "Triton's smaller fund series hits hard-cap as North American LPs return",
+     "u": "https://www.privateequityinternational.com/tritons-smaller-fund-series-hits-hard-cap-as-north-american-lps-return/",
+     "d": "7 Dec 2026"
+    },
+    {
      "t": "Side Letter: Mind the penguins",
      "u": "https://www.privateequityinternational.com/side-letter-mind-the-penguins/",
+     "d": "4 Dec 2026"
+    },
+    {
+     "t": "EBRD private equity chiefs to depart",
+     "u": "https://www.privateequityinternational.com/ebrd-private-equity-chiefs-to-depart/",
      "d": "4 Dec 2026"
     },
     {
@@ -175,21 +190,6 @@
      "t": "Denver more than doubles PE target at expense of real estate, public equities",
      "u": "https://www.privateequityinternational.com/denver-more-than-doubles-pe-target-at-expense-of-real-estate-public-equities/",
      "d": "3 Dec 2026"
-    },
-    {
-     "t": "Side Letter: The big three",
-     "u": "https://www.privateequityinternational.com/side-letter-the-big-three/",
-     "d": "3 Dec 2026"
-    },
-    {
-     "t": "Side Letter: Deplatformed?",
-     "u": "https://www.privateequityinternational.com/side-letter-deplatformed/",
-     "d": "2 Dec 2026"
-    },
-    {
-     "t": "Employee ownership starts to pay off",
-     "u": "https://privateequityinternational.com/employee-ownership-starts-to-pay-off",
-     "d": "2 Dec 2026"
     }
    ]
   },
@@ -221,6 +221,16 @@
      "d": "3 Dec 2026"
     },
     {
+     "t": "Politics and sustainability converge in secondaries risk assessments",
+     "u": "https://www.newprivatemarkets.com/politics-and-sustainability-converge-in-secondaries-risk-assessments/",
+     "d": "3 Dec 2026"
+    },
+    {
+     "t": "Investor group launches guidance on responsible defence investment",
+     "u": "https://www.newprivatemarkets.com/investor-group-launches-guidance-on-responsible-defence-investment/",
+     "d": "3 Dec 2026"
+    },
+    {
      "t": "Nuveen eyes at least $1bn for nature fund",
      "u": "https://www.newprivatemarkets.com/nuveen-eyes-at-least-1bn-for-nature-fund/",
      "d": "2 Dec 2026"
@@ -229,16 +239,6 @@
      "t": "In brief: Deep tech climate firm welcomes EIF into second fund",
      "u": "https://www.newprivatemarkets.com/in-brief-deep-tech-climate-firm-welcomes-eif-into-second-fund/",
      "d": "2 Dec 2026"
-    },
-    {
-     "t": "Colesco makes progress on record-breaking impact credit fundraise",
-     "u": "https://www.newprivatemarkets.com/colesco-makes-progress-on-record-breaking-impact-credit-fundraise/",
-     "d": "1 Dec 2026"
-    },
-    {
-     "t": "Physical climate risk takes centre stage in BCI's new transition plan",
-     "u": "https://www.newprivatemarkets.com/physical-climate-risk-takes-centre-stage-in-bcis-new-transition-plan/",
-     "d": "1 Dec 2026"
     }
    ]
   },

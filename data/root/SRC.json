@@ -5,10 +5,28 @@
   "url": "https://www.privateequityinternational.com/news-analysis/",
   "items": [
    {
+    "t": "Side Letter: Relearning the alpha bet",
+    "u": "https://www.privateequityinternational.com/side-letter-relearning-the-alpha-bet/",
+    "d": "7 Dec 2026",
+    "s": "Newsletter column asking whether private equity's edge over public markets can still be assumed."
+   },
+   {
+    "t": "Triton's smaller fund series hits hard-cap as North American LPs return",
+    "u": "https://www.privateequityinternational.com/tritons-smaller-fund-series-hits-hard-cap-as-north-american-lps-return/",
+    "d": "7 Dec 2026",
+    "s": "Triton's Smaller Mid-Cap Fund III reached its hard cap, with North American investors supplying more than a fifth of commitments."
+   },
+   {
     "t": "Side Letter: Mind the penguins",
     "u": "https://www.privateequityinternational.com/side-letter-mind-the-penguins/",
     "d": "4 Dec 2026",
     "s": "Newsletter column suggesting AI's spread through venture and growth investing may push LPs to rethink their due diligence."
+   },
+   {
+    "t": "EBRD private equity chiefs to depart",
+    "u": "https://www.privateequityinternational.com/ebrd-private-equity-chiefs-to-depart/",
+    "d": "4 Dec 2026",
+    "s": "The EBRD's global head of funds and its equity managing director are both retiring."
    },
    {
     "t": "Ambienta prioritizes institutional capital in €2.5bn fundraise",
@@ -33,24 +51,6 @@
     "u": "https://www.privateequityinternational.com/denver-more-than-doubles-pe-target-at-expense-of-real-estate-public-equities/",
     "d": "3 Dec 2026",
     "s": "Denver's pension plans to more than double its 9% private equity target, funding the shift by trimming real estate and listed equities; its actual allocation is about 7%."
-   },
-   {
-    "t": "Side Letter: The big three",
-    "u": "https://www.privateequityinternational.com/side-letter-the-big-three/",
-    "d": "3 Dec 2026",
-    "s": "Newsletter recap of day one of PEI's Women in Private Markets Summit, featuring panellists from ILPA, EIF, Pantheon and Connection Capital."
-   },
-   {
-    "t": "Side Letter: Deplatformed?",
-    "u": "https://www.privateequityinternational.com/side-letter-deplatformed/",
-    "d": "2 Dec 2026",
-    "s": "Newsletter column warning managers that expanding into new strategies is no easy escape from a tough fundraising market."
-   },
-   {
-    "t": "Employee ownership starts to pay off",
-    "u": "https://privateequityinternational.com/employee-ownership-starts-to-pay-off",
-    "d": "2 Dec 2026",
-    "s": "With returns under pressure, more buyout firms are turning to staff equity schemes as a lever for value creation."
    }
   ]
  },
@@ -115,6 +115,12 @@
   "url": "https://www.secondariesinvestor.com/",
   "items": [
    {
+    "t": "Inside Clearlake-owned Pathway’s approach to secondaries investing",
+    "u": "https://www.pei-secondariesinvestor.com/inside-clearlake-owned-pathways-approach-to-secondaries-investing/",
+    "d": "4 Dec 2026",
+    "s": "Feature on how Pathway, now owned by Clearlake, runs its secondaries programme."
+   },
+   {
     "t": "Credit's learning curve",
     "u": "https://www.pei-secondariesinvestor.com/credits-learning-curve/",
     "d": "3 Dec 2026",
@@ -151,16 +157,10 @@
     "s": "Profile of Al Muhaidib Group's private investment arm, whose CIO says a dedicated co-investment programme is planned for next year."
    },
    {
-    "t": "TPG leads Apax's ~€1bn CV for Dutch telecoms company Odido",
-    "u": "https://www.pei-secondariesinvestor.com/tpg-leads-apaxs-e1bn-cv-for-dutch-telecoms-company-odido/",
-    "d": "30 Nov 2026",
-    "s": "TPG is lead investor in a roughly €1bn continuation vehicle forming part of a €1.8bn equity deal through which Apax buys out Warburg Pincus's Odido stake."
-   },
-   {
-    "t": "CIP clinches €1.7bn for pathfinder collateralized fund obligation",
-    "u": "https://www.pei-secondariesinvestor.com/cip-clinches-e1-7bn-for-pathfinder-collateralized-fund-obligation/",
-    "d": "30 Nov 2026",
-    "s": "CIP has raised €1.7bn through a first-of-its-kind collateralised fund obligation, which partner Mogens Thorninger pitches as a source of diversification and leverage."
+    "t": "While best practice is emerging for PE secondaries, there’s room for improvement",
+    "u": "https://www.pei-secondariesinvestor.com/lps-see-room-for-improvement-in-secondaries/",
+    "d": "2 Dec 2026",
+    "s": "LP survey: most respondents see CVs becoming more common and think secondaries practice can still improve."
    }
   ]
  },
@@ -194,6 +194,18 @@
     "s": "Ownership Works data shared with PEI suggests broad-based employee ownership is paying off financially, and LPs are starting to ask about it in diligence."
    },
    {
+    "t": "Politics and sustainability converge in secondaries risk assessments",
+    "u": "https://www.newprivatemarkets.com/politics-and-sustainability-converge-in-secondaries-risk-assessments/",
+    "d": "3 Dec 2026",
+    "s": "Analysis of how political and sustainability risks are increasingly weighed together when pricing secondaries deals."
+   },
+   {
+    "t": "Investor group launches guidance on responsible defence investment",
+    "u": "https://www.newprivatemarkets.com/investor-group-launches-guidance-on-responsible-defence-investment/",
+    "d": "3 Dec 2026",
+    "s": "A coalition of asset owners released a framework for how investors approach exposure to the defence sector."
+   },
+   {
     "t": "Nuveen eyes at least $1bn for nature fund",
     "u": "https://www.newprivatemarkets.com/nuveen-eyes-at-least-1bn-for-nature-fund/",
     "d": "2 Dec 2026",
@@ -204,18 +216,6 @@
     "u": "https://www.newprivatemarkets.com/in-brief-deep-tech-climate-firm-welcomes-eif-into-second-fund/",
     "d": "2 Dec 2026",
     "s": "Planet A has about €200m for its second climate deep tech fund, now including the European Investment Fund, with a final close due next year."
-   },
-   {
-    "t": "Colesco makes progress on record-breaking impact credit fundraise",
-    "u": "https://www.newprivatemarkets.com/colesco-makes-progress-on-record-breaking-impact-credit-fundraise/",
-    "d": "1 Dec 2026",
-    "s": "European firm Colesco has advanced its impact credit raise and now runs what is described as the biggest impact direct lending fund in the market."
-   },
-   {
-    "t": "Physical climate risk takes centre stage in BCI's new transition plan",
-    "u": "https://www.newprivatemarkets.com/physical-climate-risk-takes-centre-stage-in-bcis-new-transition-plan/",
-    "d": "1 Dec 2026",
-    "s": "Canadian pension BCI's updated transition plan gives adaptation and resilience more weight and sets an expectation of C$25bn in transition investments."
    }
   ]
  },

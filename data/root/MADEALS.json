@@ -1,5 +1,10 @@
 [
  {
+  "t": "Brighthouse Financial ends Aquarian Capital take-private (~$4.1bn)",
+  "d": "2026",
+  "s": "On 7 December the US life insurer terminated its $70-a-share all-cash sale to an Aquarian Capital affiliate after the buyer failed to deliver binding, fully funded financing commitments by the 6 December outside date; Brighthouse says it will keep exploring a sale."
+ },
+ {
   "t": "Core & Main buys Harrington Process Solutions from Bain Capital (~$2.05bn)",
   "d": "2026",
   "s": "The listed US distributor agreed on 3 December to pay about $2.05bn in cash for Bain Capital's flow-control distributor, part-funded by a $750m convertible preferred investment from CD&R."
@@ -53,10 +58,5 @@
   "t": "BlackRock buys Global Infrastructure Partners (~$12.5bn)",
   "d": "2024",
   "s": "Infrastructure scale in one move."
- },
- {
-  "t": "BlackRock buys Preqin (~£2.55bn)",
-  "d": "2024",
-  "s": "Private-markets data itself becomes the asset."
  }
 ]
