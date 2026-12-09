@@ -5,10 +5,22 @@
   "url": "https://www.privateequityinternational.com/news-analysis/",
   "items": [
    {
-    "t": "Side Letter: Relearning the alpha bet",
-    "u": "https://www.privateequityinternational.com/side-letter-relearning-the-alpha-bet/",
-    "d": "7 Dec 2026",
-    "s": "Newsletter column asking whether private equity's edge over public markets can still be assumed."
+    "t": "Side Letter: In good faith",
+    "u": "https://www.privateequityinternational.com/side-letter-in-good-faith/",
+    "d": "8 Dec 2026",
+    "s": "Daily newsletter column on the week's private equity talking points."
+   },
+   {
+    "t": "Schroders to more than double developed APAC allocation",
+    "u": "https://www.privateequityinternational.com/schroders-to-more-than-double-developed-apac-allocation/",
+    "d": "8 Dec 2026",
+    "s": "Schroders plans to raise its private equity exposure to developed Asia-Pacific markets to more than twice the current level."
+   },
+   {
+    "t": "GPs broaden platforms as fundraising squeeze persists",
+    "u": "https://www.privateequityinternational.com/gps-broaden-platforms-as-fundraising-squeeze-persists/",
+    "d": "8 Dec 2026",
+    "s": "With capital still hard to raise, managers are adding strategies and products to widen their LP base."
    },
    {
     "t": "Triton's smaller fund series hits hard-cap as North American LPs return",
@@ -17,10 +29,10 @@
     "s": "Triton's Smaller Mid-Cap Fund III reached its hard cap, with North American investors supplying more than a fifth of commitments."
    },
    {
-    "t": "Side Letter: Mind the penguins",
-    "u": "https://www.privateequityinternational.com/side-letter-mind-the-penguins/",
-    "d": "4 Dec 2026",
-    "s": "Newsletter column suggesting AI's spread through venture and growth investing may push LPs to rethink their due diligence."
+    "t": "Side Letter: Relearning the alpha bet",
+    "u": "https://www.privateequityinternational.com/side-letter-relearning-the-alpha-bet/",
+    "d": "7 Dec 2026",
+    "s": "Newsletter column asking whether private equity's edge over public markets can still be assumed."
    },
    {
     "t": "EBRD private equity chiefs to depart",
@@ -29,28 +41,16 @@
     "s": "The EBRD's global head of funds and its equity managing director are both retiring."
    },
    {
+    "t": "Side Letter: Mind the penguins",
+    "u": "https://www.privateequityinternational.com/side-letter-mind-the-penguins/",
+    "d": "4 Dec 2026",
+    "s": "Newsletter column suggesting AI's spread through venture and growth investing may push LPs to rethink their due diligence."
+   },
+   {
     "t": "Ambienta prioritizes institutional capital in €2.5bn fundraise",
     "u": "https://www.privateequityinternational.com/ambienta-prioritizes-institutional-capital-in-e2-5bn-fundraise/",
     "d": "3 Dec 2026",
     "s": "Environment-focused Ambienta is raising €2.5bn and opted to court institutions rather than wealth clients this time."
-   },
-   {
-    "t": "424 Capital bucks fundraising headwinds with quick $410m close",
-    "u": "https://www.privateequityinternational.com/424-capital-bucks-fundraising-headwinds-with-quick-410m-close/",
-    "d": "3 Dec 2026",
-    "s": "424 Capital wrapped up Fund III at $410m in short order, about 78% bigger than its predecessor once the GP commitment is counted."
-   },
-   {
-    "t": "Investor group launches guidance on responsible defense investment",
-    "u": "https://www.privateequityinternational.com/investor-group-launches-guidance-on-responsible-defense-investment/",
-    "d": "3 Dec 2026",
-    "s": "A coalition led by the UK's Church Commissioners has released GRID, a framework to help investors define what they expect from defence-sector holdings."
-   },
-   {
-    "t": "Denver more than doubles PE target at expense of real estate, public equities",
-    "u": "https://www.privateequityinternational.com/denver-more-than-doubles-pe-target-at-expense-of-real-estate-public-equities/",
-    "d": "3 Dec 2026",
-    "s": "Denver's pension plans to more than double its 9% private equity target, funding the shift by trimming real estate and listed equities; its actual allocation is about 7%."
    }
   ]
  },
@@ -60,10 +60,28 @@
   "url": "https://www.privatedebtinvestor.com/news-analysis/",
   "items": [
    {
-    "t": "Jirí Król: The facts defy the panicky headlines",
-    "u": "https://www.pei-privatecredit.com/jiri-krol-the-facts-defy-the-panicky-headlines/",
-    "d": "3 Dec 2026",
-    "s": "The Alternative Credit Council's head argues its research shows solid growth and steady credit quality, at odds with alarmist coverage."
+    "t": "Brookfield Wealth Solutions adds HK and Singapore head, targets Asian insurers",
+    "u": "https://www.pei-privatecredit.com/brookfield-wealth-solutions-adds-hk-and-singapore-head-targets-asian-insurers/",
+    "d": "7 Dec 2026",
+    "s": "Brookfield's insurance-focused wealth arm has named a Hong Kong and Singapore lead as it courts insurers in Asia."
+   },
+   {
+    "t": "Delaware Life pushes back against S&P downgrade",
+    "u": "https://www.pei-privatecredit.com/delaware-life-pushes-back-against-sp-downgrade/",
+    "d": "7 Dec 2026",
+    "s": "The insurer is disputing a rating cut from S&P, a test case for scrutiny of insurers' private credit holdings."
+   },
+   {
+    "t": "Actionable intelligence from Women in Private Markets Summit 2026",
+    "u": "https://www.pei-privatecredit.com/women-in-private-markets-summit-wrap/",
+    "d": "7 Dec 2026",
+    "s": "Round-up of the main takeaways from PEI's Women in Private Markets Summit 2026."
+   },
+   {
+    "t": "Loan Note: Aon looks for SRTs and infra; Blackstone focuses on investment grade debt",
+    "u": "https://www.pei-privatecredit.com/loan-note-aon-looks-for-srts-and-infra-blackstone-focuses-on-investment-grade-debt/",
+    "d": "7 Dec 2026",
+    "s": "Newsletter digest: Aon's interest in significant risk transfers and infrastructure debt, and Blackstone's tilt toward investment-grade lending."
    },
    {
     "t": "The future will be defined by selection, not expansion",
@@ -84,28 +102,10 @@
     "s": "Subscriber newsletter: rates rank as investors' biggest worry, plus Chubb Life's view on private credit and Monroe's newest CLO."
    },
    {
-    "t": "EnTrust Global's Svein Engh on how to navigate maritime's choppy waters",
-    "u": "https://www.pei-privatecredit.com/entrust-globals-svein-engh-on-how-to-navigate-maritimes-choppy-waters/",
-    "d": "2 Dec 2026",
-    "s": "Interview in which EnTrust Global's Svein Engh discusses shipping finance and why shocks such as pandemics or Strait of Hormuz tensions tend to lift maritime markets."
-   },
-   {
-    "t": "Can regulators keep pace with insurers' push into private credit?",
-    "u": "https://www.pei-privatecredit.com/can-regulators-keep-pace-with-insurers-push-into-private-credit/",
-    "d": "2 Dec 2026",
-    "s": "Analysis of growing scrutiny over the way insurance companies value and report the private credit assets on their balance sheets."
-   },
-   {
-    "t": "Private credit's latest deals: 02 December 2026",
-    "u": "https://www.pei-privatecredit.com/private-credits-latest-deals-02-december-2026/",
-    "d": "2 Dec 2026",
-    "s": "Deals roundup including Crescent's backing of the Alfavet acquisition and a Future Growth loan for a Cambridge logistics development."
-   },
-   {
-    "t": "Ardian closes sixth private credit fund at €8bn",
-    "u": "https://www.pei-privatecredit.com/ardian-closes-sixth-private-credit-fund-at-e8bn/",
-    "d": "2 Dec 2026",
-    "s": "Ardian wraps up its sixth credit vehicle at €8bn from more than 170 LPs to lend to Western European mid-sized companies."
+    "t": "Jirí Król: The facts defy the panicky headlines",
+    "u": "https://www.pei-privatecredit.com/jiri-krol-the-facts-defy-the-panicky-headlines/",
+    "d": "3 Dec 2026",
+    "s": "The Alternative Credit Council's head argues its research shows solid growth and steady credit quality, at odds with alarmist coverage."
    }
   ]
  },
@@ -115,16 +115,16 @@
   "url": "https://www.secondariesinvestor.com/",
   "items": [
    {
+    "t": "Leonard Green tests market for up to $3bn multi-asset CV",
+    "u": "https://www.pei-secondariesinvestor.com/the-deal-could-be-among-the-first-marquee-gp-led-processes-of-2027-and-its-pricing-and-syndication-would-be-an-early-signal-of-buyer-appetite-for-large-multi-asset-processes-according-to-two-of-the/",
+    "d": "7 Dec 2026",
+    "s": "Leonard Green is sounding out buyers for a continuation vehicle of up to $3bn, seen as an early gauge of 2027 appetite for large GP-leds."
+   },
+   {
     "t": "Inside Clearlake-owned Pathway’s approach to secondaries investing",
     "u": "https://www.pei-secondariesinvestor.com/inside-clearlake-owned-pathways-approach-to-secondaries-investing/",
     "d": "4 Dec 2026",
     "s": "Feature on how Pathway, now owned by Clearlake, runs its secondaries programme."
-   },
-   {
-    "t": "Credit's learning curve",
-    "u": "https://www.pei-secondariesinvestor.com/credits-learning-curve/",
-    "d": "3 Dec 2026",
-    "s": "Editor's view: credit secondaries volumes are strong, but the market still has to convince the wider LP base of its long-term merits."
    },
    {
     "t": "LPs press for independence in CV fairness opinions",
@@ -133,28 +133,28 @@
     "s": "ILPA finds investors want sponsors to show that fairness opinions on continuation-vehicle deals come from reputable, independent providers."
    },
    {
-    "t": "Denver intends to make secondaries ~10% of PE portfolio",
-    "u": "https://www.pei-secondariesinvestor.com/denver-intends-to-make-secondaries-10-of-pe-portfolio/",
-    "d": "3 Dec 2026",
-    "s": "Denver's employee pension plans to lift its PE target from 9% to 20% and wants secondaries to make up around a tenth of that book."
-   },
-   {
     "t": "LPs hold mixed views as private credit secondaries continues to boom",
     "u": "https://www.pei-secondariesinvestor.com/private-credit-secondaries-continues-to-boom/",
     "d": "3 Dec 2026",
     "s": "Fundraising for credit secondaries remains robust, yet a share of limited partners is still sceptical about the strategy."
    },
    {
+    "t": "Denver intends to make secondaries ~10% of PE portfolio",
+    "u": "https://www.pei-secondariesinvestor.com/denver-intends-to-make-secondaries-10-of-pe-portfolio/",
+    "d": "3 Dec 2026",
+    "s": "Denver's employee pension plans to lift its PE target from 9% to 20% and wants secondaries to make up around a tenth of that book."
+   },
+   {
+    "t": "Credit's learning curve",
+    "u": "https://www.pei-secondariesinvestor.com/credits-learning-curve/",
+    "d": "3 Dec 2026",
+    "s": "Editor's view: credit secondaries volumes are strong, but the market still has to convince the wider LP base of its long-term merits."
+   },
+   {
     "t": "PEI Secondaries Investor Q1-Q3 2026 CV Deal Log",
     "u": "https://www.pei-secondariesinvestor.com/pei-secondaries-investor-q1-q3-2026-cv-deal-log/",
     "d": "2 Dec 2026",
     "s": "Deal log showing more than 100 continuation vehicles closed in the first nine months of 2026, close to 80% more than a year earlier."
-   },
-   {
-    "t": "Meet the LP: Al Muhaidib Investment Office",
-    "u": "https://www.pei-secondariesinvestor.com/meet-the-lp-al-muhaidib-investment-office/",
-    "d": "2 Dec 2026",
-    "s": "Profile of Al Muhaidib Group's private investment arm, whose CIO says a dedicated co-investment programme is planned for next year."
    },
    {
     "t": "While best practice is emerging for PE secondaries, there’s room for improvement",
@@ -169,6 +169,36 @@
   "tag": "Impact & wealth",
   "url": "https://www.newprivatemarkets.com/",
   "items": [
+   {
+    "t": "LP interest in sustainability keeps growing in 'scope and breadth', says Apollo",
+    "u": "https://www.newprivatemarkets.com/lp-interest-in-sustainability-keeps-growing-in-scope-and-breadth-says-apollo/",
+    "d": "8 Dec 2026",
+    "s": "Apollo reports that investor demand around sustainability is widening rather than fading."
+   },
+   {
+    "t": "BII wants more sustainability-linked deals to advance impact goals",
+    "u": "https://www.newprivatemarkets.com/bii-wants-more-sustainability-linked-deals-to-advance-impact-goals/",
+    "d": "8 Dec 2026",
+    "s": "British International Investment is looking to use more sustainability-linked structures to hit its impact targets."
+   },
+   {
+    "t": "LGT goes all in on co-investments for oversubscribed impact fund",
+    "u": "https://www.newprivatemarkets.com/lgt-goes-all-in-on-co-investments-for-oversubscribed-impact-fund/",
+    "d": "8 Dec 2026",
+    "s": "LGT will deploy its oversubscribed Crown Impact II entirely through direct co-investments rather than fund commitments."
+   },
+   {
+    "t": "Metrics the focus of TISFD's latest update",
+    "u": "https://www.newprivatemarkets.com/metrics-the-focus-of-tisfds-latest-update/",
+    "d": "8 Dec 2026",
+    "s": "The Taskforce on Inequality and Social-related Financial Disclosures' newest update centres on measurement metrics."
+   },
+   {
+    "t": "Dutch charity backs Wire Group's new fund of funds",
+    "u": "https://www.newprivatemarkets.com/dutch-charity-backs-wire-groups-new-fund-of-funds/",
+    "d": "7 Dec 2026",
+    "s": "A Netherlands-based charity has committed to Wire Group's latest fund-of-funds vehicle."
+   },
    {
     "t": "EBRD private equity chiefs to depart",
     "u": "https://www.newprivatemarkets.com/ebrd-private-equity-chiefs-to-depart/",
@@ -186,36 +216,6 @@
     "u": "https://www.newprivatemarkets.com/ambienta-homes-in-on-mid-market-for-largest-fundraise-to-date/",
     "d": "3 Dec 2026",
     "s": "Founder Nino Tronchetti Provera explains why Ambienta is sticking to the mid-market and to institutional LPs, not wealth channels, for its biggest raise yet."
-   },
-   {
-    "t": "LPs start to include employee ownership in fund due diligence",
-    "u": "https://www.newprivatemarkets.com/lps-start-to-include-employee-ownership-in-fund-due-diligence/",
-    "d": "3 Dec 2026",
-    "s": "Ownership Works data shared with PEI suggests broad-based employee ownership is paying off financially, and LPs are starting to ask about it in diligence."
-   },
-   {
-    "t": "Politics and sustainability converge in secondaries risk assessments",
-    "u": "https://www.newprivatemarkets.com/politics-and-sustainability-converge-in-secondaries-risk-assessments/",
-    "d": "3 Dec 2026",
-    "s": "Analysis of how political and sustainability risks are increasingly weighed together when pricing secondaries deals."
-   },
-   {
-    "t": "Investor group launches guidance on responsible defence investment",
-    "u": "https://www.newprivatemarkets.com/investor-group-launches-guidance-on-responsible-defence-investment/",
-    "d": "3 Dec 2026",
-    "s": "A coalition of asset owners released a framework for how investors approach exposure to the defence sector."
-   },
-   {
-    "t": "Nuveen eyes at least $1bn for nature fund",
-    "u": "https://www.newprivatemarkets.com/nuveen-eyes-at-least-1bn-for-nature-fund/",
-    "d": "2 Dec 2026",
-    "s": "Nuveen is aiming for $1bn-plus for an open-ended natural capital vehicle mixing assets such as farmland and mitigation banks."
-   },
-   {
-    "t": "In brief: Deep tech climate firm welcomes EIF into second fund",
-    "u": "https://www.newprivatemarkets.com/in-brief-deep-tech-climate-firm-welcomes-eif-into-second-fund/",
-    "d": "2 Dec 2026",
-    "s": "Planet A has about €200m for its second climate deep tech fund, now including the European Investment Fund, with a final close due next year."
    }
   ]
  },
@@ -224,6 +224,18 @@
   "tag": "Venture",
   "url": "https://www.venturecapitaljournal.com/",
   "items": [
+   {
+    "t": "SV Health's dementia fund books third exit as Lilly buys LoQus23",
+    "u": "https://www.privateequityinternational.com/sv-healths-dementia-fund-books-third-exit-as-lilly-buys-loqus23/",
+    "d": "7 Dec 2026",
+    "s": "Eli Lilly's purchase of LoQus23 gives SV Health Investors' dementia-focused fund its third realisation."
+   },
+   {
+    "t": "Roger Healthcare aims to alleviate the elder care staffing shortage with AI platform",
+    "u": "https://www.privateequityinternational.com/roger-healthcare-aims-to-alleviate-the-elder-care-staffing-shortage-with-ai-platform/",
+    "d": "4 Dec 2026",
+    "s": "Profile of a start-up using AI tools to ease staff shortages in elderly care."
+   },
    {
     "t": "Glade Brook closes oversubscribed Strategic Growth Fund V at $1.1bn",
     "u": "https://www.privateequityinternational.com/glade-brook-closes-oversubscribed-strategic-growth-fund-v-at-1-1bn/",
@@ -259,18 +271,6 @@
     "u": "https://privateequityinternational.com/lps-grow-more-polarized-on-venture",
     "d": "1 Dec 2026",
     "s": "Investors are splitting into camps on venture capital while they wait for distributions, including from funds' large bets on AI companies."
-   },
-   {
-    "t": "Blackbird elevates Wong to co-CEO as former co-chief Scevak becomes CIO",
-    "u": "https://www.privateequityinternational.com/blackbird-elevates-wong-to-co-ceo-as-former-co-chief-scevak-becomes-cio/",
-    "d": "30 Nov 2026",
-    "s": "Leadership reshuffle at Blackbird: Samantha Wong, the firm's first hire 11 years ago, joins co-founder Rick Baker as co-CEO, and former co-chief Scevak takes the CIO role."
-   },
-   {
-    "t": "Alpha Partners nears halfway point for fourth fund focused on pro-rata strategy",
-    "u": "https://www.privateequityinternational.com/alpha-partners-nears-halfway-point-for-fourth-fund-focused-on-pro-rata-strategy/",
-    "d": "30 Nov 2026",
-    "s": "Alpha Partners is roughly halfway to its goal for Fund IV, which takes up other VCs' pro rata rights so smaller early-stage managers can defend their stakes in later rounds."
    }
   ]
  },
@@ -279,6 +279,18 @@
   "tag": "Regulation",
   "url": "https://www.cssf.lu/en/news/",
   "items": [
+   {
+    "t": "CSSF Regulation No 26-05 of 3 December 2026 (only in French)",
+    "u": "https://www.cssf.lu/en/Document/cssf-regulation-no-26-05-of-3-december-2026/",
+    "d": "7 Dec 2026",
+    "s": "New CSSF regulation dated 3 December 2026, published in French only."
+   },
+   {
+    "t": "Technical FAQ on CSSF Regulation No 20-08 on borrower-based measures for residential real estate credit (track changes)",
+    "u": "https://www.cssf.lu/en/Document/technical-faq-on-cssf-regulation-no-20-08-on-borrower-based-measures-for-residential-real-estate-credit/",
+    "d": "7 Dec 2026",
+    "s": "Updated technical FAQ on Luxembourg's borrower-based limits for residential mortgage lending."
+   },
    {
     "t": "List of fund units subject to Regulation 2015/760 on European Long-Term Investment Funds (ELTIFs) as amended by Regulation 2023/606",
     "u": "https://www.cssf.lu/en/Document/list-of-fund-units-subject-to-regulation-2015-760-on-european-long-term-investment-funds-eltifs-as-amended-by-regulation-2023-606/",
@@ -314,18 +326,6 @@
     "u": "https://www.cssf.lu/en/Document/cssf-regulation-no-26-04-of-30-november-2026/",
     "d": "2 Dec 2026",
     "s": "New CSSF regulation dated 30 November, published in French only; the listing does not describe its subject."
-   },
-   {
-    "t": "Warning concerning the website www.frun-invest.com",
-    "u": "https://www.cssf.lu/en/2026/12/warning-concerning-the-website-www-frun-invest-com/",
-    "d": "1 Dec 2026",
-    "s": "Identity-theft alert: a fraudulent site is impersonating Frun Invest Partner S.à r.l., which has no link to it."
-   },
-   {
-    "t": "Warning concerning fraudulent activities performed under the name of the Luxembourg company Arta Capital 3, LP",
-    "u": "https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-performed-under-the-name-of-the-luxembourg-company-arta-capital-3-lp/",
-    "d": "1 Dec 2026",
-    "s": "Impostors are using the name of Luxembourg entity Arta Capital 3, LP via a lookalike website; the real company is unconnected."
    }
   ]
  },

@@ -1,5 +1,15 @@
 [
  {
+  "t": "PSG Equity to buy Spectrum Equity-backed Netcraft (terms undisclosed)",
+  "d": "2026",
+  "s": "PSG agreed on 8 December to acquire the online threat-takedown specialist, whose clients number more than 750 and include nine of the world's 15 largest banks."
+ },
+ {
+  "t": "Riverwood Capital exits Qive to Thomson Reuters (terms undisclosed)",
+  "d": "2026",
+  "s": "Thomson Reuters agreed on 7 December to buy the Riverwood-backed Brazilian e-invoice management platform to strengthen its tax-compliance offer in Brazil; closing is expected in the first quarter of 2027."
+ },
+ {
   "t": "Brighthouse Financial ends Aquarian Capital take-private (~$4.1bn)",
   "d": "2026",
   "s": "On 7 December the US life insurer terminated its $70-a-share all-cash sale to an Aquarian Capital affiliate after the buyer failed to deliver binding, fully funded financing commitments by the 6 December outside date; Brighthouse says it will keep exploring a sale."
@@ -48,15 +58,5 @@
   "t": "TPG takes BILL private, Corpay as minority partner (~$6bn)",
   "d": "2026",
   "s": "A PE house and a strategic buyer team up to take a listed AI finance-software platform private."
- },
- {
-  "t": "BlackRock buys HPS Investment Partners (~$12bn)",
-  "d": "2024–25",
-  "s": "The world's largest manager buys a private-credit giant — credit is the land-grab."
- },
- {
-  "t": "BlackRock buys Global Infrastructure Partners (~$12.5bn)",
-  "d": "2024",
-  "s": "Infrastructure scale in one move."
  }
 ]
