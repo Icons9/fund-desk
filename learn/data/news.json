@@ -1,5 +1,5 @@
 {
- "asof": "9 December 2026",
+ "asof": "10 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -7,6 +7,26 @@
    "tag": "Private credit",
    "url": "https://www.pei-privatecredit.com/news-analysis/",
    "items": [
+    {
+     "t": "Private credit's latest deals: 9 December 2026",
+     "u": "https://www.pei-privatecredit.com/private-credits-latest-deals-9-december-2026/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "Where investors see property opportunities after 'reset'",
+     "u": "https://www.pei-privatecredit.com/where-investors-see-property-opportunities-after-reset/",
+     "d": "8 Dec 2026"
+    },
+    {
+     "t": "Iowa PERS takes conservative approach to private credit in 2027",
+     "u": "https://www.pei-privatecredit.com/iowa-pers-takes-conservative-approach-to-private-credit-in-2027/",
+     "d": "8 Dec 2026"
+    },
+    {
+     "t": "Ares raises $13.4bn for infra debt fund",
+     "u": "https://www.pei-privatecredit.com/ares-raises-13-4bn-for-infra-debt-fund/",
+     "d": "8 Dec 2026"
+    },
     {
      "t": "Brookfield Wealth Solutions adds HK and Singapore head, targets Asian insurers",
      "u": "https://www.pei-privatecredit.com/brookfield-wealth-solutions-adds-hk-and-singapore-head-targets-asian-insurers/",
@@ -26,26 +46,6 @@
      "t": "Loan Note: Aon looks for SRTs and infra; Blackstone focuses on investment grade debt",
      "u": "https://www.pei-privatecredit.com/loan-note-aon-looks-for-srts-and-infra-blackstone-focuses-on-investment-grade-debt/",
      "d": "7 Dec 2026"
-    },
-    {
-     "t": "The future will be defined by selection, not expansion",
-     "u": "https://www.pei-privatecredit.com/the-future-will-be-defined-by-selection-not-expansion/",
-     "d": "3 Dec 2026"
-    },
-    {
-     "t": "'Hedge funds are superior to BDCs,' says hedge fund manager",
-     "u": "https://www.pei-privatecredit.com/hedge-funds-are-superior-to-bdcs-says-hedge-fund-manager/",
-     "d": "3 Dec 2026"
-    },
-    {
-     "t": "Loan Note: Interest rates top of mind for investors; Chubb Life's take on private credit",
-     "u": "https://www.pei-privatecredit.com/loan-note-interest-rates-top-of-mind-for-investors-chubb-lifes-take-on-private-credit/",
-     "d": "3 Dec 2026"
-    },
-    {
-     "t": "Jirí Król: The facts defy the panicky headlines",
-     "u": "https://www.pei-privatecredit.com/jiri-krol-the-facts-defy-the-panicky-headlines/",
-     "d": "3 Dec 2026"
     }
    ]
   },
@@ -56,6 +56,36 @@
    "url": "https://www.pei-secondariesinvestor.com/",
    "items": [
     {
+     "t": "ICG leads on Silver Lake's single-asset CV involving Software AG",
+     "u": "https://www.pei-secondariesinvestor.com/icg-leads-on-silver-lakes-single-asset-cv-involving-software-ag/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "Goldman Sachs emerges as lead in Kohlberg's $500m single asset CV",
+     "u": "https://www.pei-secondariesinvestor.com/goldman-sachs-emerges-as-lead-in-kohlbergs-500m-single-asset-cv/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "Schroders Capital wary of pricing as Asia's GP-led market takes shape",
+     "u": "https://www.pei-secondariesinvestor.com/schroders-capital-wary-of-pricing-as-asias-gp-led-market-takes-shape/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "CV market flooded with \"lower-quality assets that could not be sold\" - Partners Group",
+     "u": "https://www.pei-secondariesinvestor.com/cv-market-flooded-with-lower-quality-assets-that-could-not-be-sold-partners-group/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "Vermont PIC completes first secondary purchase with farmland fund stake",
+     "u": "https://www.pei-secondariesinvestor.com/vermont-pic-completes-first-secondary-purchase-with-farmland-fund-stake/",
+     "d": "8 Dec 2026"
+    },
+    {
+     "t": "Competition is welcomed in GP-led market thin on money",
+     "u": "https://www.pei-secondariesinvestor.com/competition-is-welcomed-in-gp-led-market-thin-on-money/",
+     "d": "8 Dec 2026"
+    },
+    {
      "t": "Leonard Green tests market for up to $3bn multi-asset CV",
      "u": "https://www.pei-secondariesinvestor.com/the-deal-could-be-among-the-first-marquee-gp-led-processes-of-2027-and-its-pricing-and-syndication-would-be-an-early-signal-of-buyer-appetite-for-large-multi-asset-processes-according-to-two-of-the/",
      "d": "7 Dec 2026"
@@ -64,36 +94,6 @@
      "t": "Inside Clearlake-owned Pathway’s approach to secondaries investing",
      "u": "https://www.pei-secondariesinvestor.com/inside-clearlake-owned-pathways-approach-to-secondaries-investing/",
      "d": "4 Dec 2026"
-    },
-    {
-     "t": "LPs press for independence in CV fairness opinions",
-     "u": "https://www.pei-secondariesinvestor.com/lps-press-for-independence-in-cv-fairness-opinions/",
-     "d": "3 Dec 2026"
-    },
-    {
-     "t": "LPs hold mixed views as private credit secondaries continues to boom",
-     "u": "https://www.pei-secondariesinvestor.com/private-credit-secondaries-continues-to-boom/",
-     "d": "3 Dec 2026"
-    },
-    {
-     "t": "Denver intends to make secondaries ~10% of PE portfolio",
-     "u": "https://www.pei-secondariesinvestor.com/denver-intends-to-make-secondaries-10-of-pe-portfolio/",
-     "d": "3 Dec 2026"
-    },
-    {
-     "t": "Credit's learning curve",
-     "u": "https://www.pei-secondariesinvestor.com/credits-learning-curve/",
-     "d": "3 Dec 2026"
-    },
-    {
-     "t": "PEI Secondaries Investor Q1-Q3 2026 CV Deal Log",
-     "u": "https://www.pei-secondariesinvestor.com/pei-secondaries-investor-q1-q3-2026-cv-deal-log/",
-     "d": "2 Dec 2026"
-    },
-    {
-     "t": "While best practice is emerging for PE secondaries, there’s room for improvement",
-     "u": "https://www.pei-secondariesinvestor.com/lps-see-room-for-improvement-in-secondaries/",
-     "d": "2 Dec 2026"
     }
    ]
   },
@@ -103,6 +103,16 @@
    "tag": "Venture",
    "url": "https://www.privateequityinternational.com/venture-capital/news-analysis/",
    "items": [
+    {
+     "t": "Transition VC backs EarthEn to make heat batteries for process industries",
+     "u": "https://www.privateequityinternational.com/transition-vc-backs-earthen-to-make-heat-batteries-for-process-industries/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "Mighty Capital is the third VC firm to name a chief AI officer this year",
+     "u": "https://www.privateequityinternational.com/mighty-capital-is-the-third-vc-firm-to-name-a-chief-ai-officer-this-year/",
+     "d": "8 Dec 2026"
+    },
     {
      "t": "SV Health's dementia fund books third exit as Lilly buys LoQus23",
      "u": "https://www.privateequityinternational.com/sv-healths-dementia-fund-books-third-exit-as-lilly-buys-loqus23/",
@@ -132,16 +142,6 @@
      "t": "Khosla seeks $6.2bn for three new funds, including $4bn for 10th flagship",
      "u": "https://www.privateequityinternational.com/khosla-seeks-6-2bn-for-three-new-funds-including-4bn-for-10th-flagship/",
      "d": "2 Dec 2026"
-    },
-    {
-     "t": "Sitara Capital holds first close on fund targeting Southeast Asia",
-     "u": "https://www.privateequityinternational.com/sitara-capital-holds-first-close-as-more-lps-warm-to-southeast-asia/",
-     "d": "1 Dec 2026"
-    },
-    {
-     "t": "LPs grow more polarized on venture",
-     "u": "https://privateequityinternational.com/lps-grow-more-polarized-on-venture",
-     "d": "1 Dec 2026"
     }
    ]
   },
@@ -152,44 +152,44 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
+     "t": "Armen to help Argos more than double AUM with GP stake",
+     "u": "https://www.privateequityinternational.com/armen-to-help-argos-more-than-double-aum-with-gp-stake/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "Advent, Bain Capital in talks over possible takeover of Melrose",
+     "u": "https://www.privateequityinternational.com/advent-bain-capital-in-talks-over-possible-takeover-of-melrose/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "Clearlake strikes Troon deal as TPG and Leonard Green exit golf operator",
+     "u": "https://www.privateequityinternational.com/clearlake-strikes-troon-deal-as-tpg-and-leonard-green-exit-golf-operator/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "Hg agrees about $330m growth investment in asset-backed finance platform Setpoint",
+     "u": "https://www.privateequityinternational.com/hg-agrees-about-330m-growth-investment-in-asset-backed-finance-platform-setpoint/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "Greenbriar acquires aircraft component repair firm Aero Accessories from ATL Partners",
+     "u": "https://www.privateequityinternational.com/greenbriar-acquires-aircraft-component-repair-firm-aero-accessories-from-atl-partners/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "PAI Partners to invest in Efor as management keeps majority stake",
+     "u": "https://www.privateequityinternational.com/pai-partners-to-invest-in-efor-as-management-keeps-majority-stake/",
+     "d": "9 Dec 2026"
+    },
+    {
+     "t": "Vista-backed LogicMonitor completes Openlayer buy to boost AI governance",
+     "u": "https://www.privateequityinternational.com/vista-backed-logicmonitor-completes-openlayer-buy-to-boost-ai-governance/",
+     "d": "9 Dec 2026"
+    },
+    {
      "t": "Side Letter: In good faith",
      "u": "https://www.privateequityinternational.com/side-letter-in-good-faith/",
      "d": "8 Dec 2026"
-    },
-    {
-     "t": "Schroders to more than double developed APAC allocation",
-     "u": "https://www.privateequityinternational.com/schroders-to-more-than-double-developed-apac-allocation/",
-     "d": "8 Dec 2026"
-    },
-    {
-     "t": "GPs broaden platforms as fundraising squeeze persists",
-     "u": "https://www.privateequityinternational.com/gps-broaden-platforms-as-fundraising-squeeze-persists/",
-     "d": "8 Dec 2026"
-    },
-    {
-     "t": "Triton's smaller fund series hits hard-cap as North American LPs return",
-     "u": "https://www.privateequityinternational.com/tritons-smaller-fund-series-hits-hard-cap-as-north-american-lps-return/",
-     "d": "7 Dec 2026"
-    },
-    {
-     "t": "Side Letter: Relearning the alpha bet",
-     "u": "https://www.privateequityinternational.com/side-letter-relearning-the-alpha-bet/",
-     "d": "7 Dec 2026"
-    },
-    {
-     "t": "EBRD private equity chiefs to depart",
-     "u": "https://www.privateequityinternational.com/ebrd-private-equity-chiefs-to-depart/",
-     "d": "4 Dec 2026"
-    },
-    {
-     "t": "Side Letter: Mind the penguins",
-     "u": "https://www.privateequityinternational.com/side-letter-mind-the-penguins/",
-     "d": "4 Dec 2026"
-    },
-    {
-     "t": "Ambienta prioritizes institutional capital in €2.5bn fundraise",
-     "u": "https://www.privateequityinternational.com/ambienta-prioritizes-institutional-capital-in-e2-5bn-fundraise/",
-     "d": "3 Dec 2026"
     }
    ]
   },
@@ -259,12 +259,6 @@
      "u": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
      "d": "30 Nov 2026",
      "r": "eu"
-    },
-    {
-     "t": "DRSP supervisory responsibilities remain unchanged following ESMA assessment",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment",
-     "d": "18 Nov 2026",
-     "r": "eu"
     }
    ]
   },
@@ -274,6 +268,12 @@
    "tag": "Regulation",
    "url": "https://www.cssf.lu/en/news/",
    "items": [
+    {
+     "t": "List of notifications received",
+     "u": "https://www.cssf.lu/en/Document/list-of-notifications-received/",
+     "d": "8 Dec 2026",
+     "r": "eu"
+    },
     {
      "t": "CSSF Regulation No 26-05 of 3 December 2026 (only in French)",
      "u": "https://www.cssf.lu/en/Document/cssf-regulation-no-26-05-of-3-december-2026/",
@@ -311,12 +311,6 @@
     {
      "t": "Global situation of undertakings for collective investment at the end of October 2026",
      "u": "https://www.cssf.lu/en/2026/12/global-situation-of-undertakings-for-collective-investment-at-the-end-of-october-2026/",
-     "d": "2 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "CSSF Regulation No 26-04 of 30 November 2026",
-     "u": "https://www.cssf.lu/en/Document/cssf-regulation-no-26-04-of-30-november-2026/",
      "d": "2 Dec 2026",
      "r": "eu"
     }
