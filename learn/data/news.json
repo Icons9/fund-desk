@@ -1,5 +1,5 @@
 {
- "asof": "11 December 2026",
+ "asof": "12 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -7,6 +7,16 @@
    "tag": "Private credit",
    "url": "https://www.pei-privatecredit.com/news-analysis/",
    "items": [
+    {
+     "t": "BSP Closes $2.5bn senior secured fund",
+     "u": "https://www.pei-privatecredit.com/bsp-closes-2-5bn-senior-secured-fund/",
+     "d": "11 Dec 2026"
+    },
+    {
+     "t": "Zito, Kleinman take on new roles at Apollo",
+     "u": "https://www.pei-privatecredit.com/zito-kleinman-take-on-new-roles-at-apollo/",
+     "d": "11 Dec 2026"
+    },
     {
      "t": "US Department of Labor backs private markets in 401(k) plans",
      "u": "https://www.pei-privatecredit.com/us-department-of-labor-backs-private-markets-in-401k-plans/",
@@ -36,16 +46,6 @@
      "t": "Ares raises $13.4bn for infra debt fund",
      "u": "https://www.pei-privatecredit.com/ares-raises-13-4bn-for-infra-debt-fund/",
      "d": "8 Dec 2026"
-    },
-    {
-     "t": "Brookfield Wealth Solutions adds HK and Singapore head, targets Asian insurers",
-     "u": "https://www.pei-privatecredit.com/brookfield-wealth-solutions-adds-hk-and-singapore-head-targets-asian-insurers/",
-     "d": "7 Dec 2026"
-    },
-    {
-     "t": "Delaware Life pushes back against S&P downgrade",
-     "u": "https://www.pei-privatecredit.com/delaware-life-pushes-back-against-sp-downgrade/",
-     "d": "7 Dec 2026"
     }
    ]
   },
@@ -55,6 +55,11 @@
    "tag": "Secondaries",
    "url": "https://www.pei-secondariesinvestor.com/",
    "items": [
+    {
+     "t": "Early DPI a big factor in a 'starved' market as Pantheon amasses $10.1bn for secondaries",
+     "u": "https://www.pei-secondariesinvestor.com/early-dpi-a-big-factor-in-a-starved-market-as-pantheon-amasses-10-1bn-for-secondaries/",
+     "d": "10 Dec 2026"
+    },
     {
      "t": "Who has the upper hand in the GP-led market?",
      "u": "https://www.pei-secondariesinvestor.com/who-has-the-upper-hand-in-the-gp-led-market-2/",
@@ -89,11 +94,6 @@
      "t": "Competition is welcomed in GP-led market thin on money",
      "u": "https://www.pei-secondariesinvestor.com/competition-is-welcomed-in-gp-led-market-thin-on-money/",
      "d": "8 Dec 2026"
-    },
-    {
-     "t": "Leonard Green tests market for up to $3bn multi-asset CV",
-     "u": "https://www.pei-secondariesinvestor.com/leonard-green-tests-market-for-up-to-3bn-multi-asset-cv/",
-     "d": "7 Dec 2026"
     }
    ]
   },
@@ -103,6 +103,16 @@
    "tag": "Venture",
    "url": "https://www.privateequityinternational.com/venture-capital/news-analysis/",
    "items": [
+    {
+     "t": "Meet the LP: Cercano Management",
+     "u": "https://www.privateequityinternational.com/meet-the-lp-cercano-management/",
+     "d": "10 Dec 2026"
+    },
+    {
+     "t": "Dry cleaning magnate turned VC focuses on businesses other VCs ignore",
+     "u": "https://www.privateequityinternational.com/dry-cleaning-magnate-turned-vc-focuses-on-businesses-other-vcs-ignore/",
+     "d": "10 Dec 2026"
+    },
     {
      "t": "Chinese VC plots new fund after home run exit delivers 1x DPI",
      "u": "https://www.privateequityinternational.com/chinese-vc-plots-new-fund-after-home-run-exit-delivers-1x-dpi/",
@@ -132,16 +142,6 @@
      "t": "Glade Brook closes oversubscribed Strategic Growth Fund V at $1.1bn",
      "u": "https://www.privateequityinternational.com/glade-brook-closes-oversubscribed-strategic-growth-fund-v-at-1-1bn/",
      "d": "4 Dec 2026"
-    },
-    {
-     "t": "Why investors should focus on AI's ability to boost (not destroy) jobs",
-     "u": "https://www.privateequityinternational.com/why-investors-should-focus-on-ais-ability-to-boost-not-destroy-jobs/",
-     "d": "4 Dec 2026"
-    },
-    {
-     "t": "As institutional investors pull back from emerging venture managers, family offices fill gaps",
-     "u": "https://www.privateequityinternational.com/as-institutional-investors-pull-back-from-emerging-venture-managers-family-offices-fill-gaps/",
-     "d": "2 Dec 2026"
     }
    ]
   },
@@ -152,44 +152,44 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
-     "t": "General Atlantic, Summit Partners to invest €300m in Odoo at €10bn valuation",
-     "u": "https://www.privateequityinternational.com/general-atlantic-summit-partners-to-invest-e300m-in-odoo-at-e10bn-valuation/",
-     "d": "9 Dec 2026"
+     "t": "What do LPs want from private equity in 2027?",
+     "u": "https://www.privateequityinternational.com/what-do-lps-want-from-private-equity-in-2027/",
+     "d": "11 Dec 2026"
     },
     {
-     "t": "Private equity firms gravitate to VMS contract manufacturing businesses",
-     "u": "https://www.privateequityinternational.com/private-equity-firms-gravitate-to-vms-contract-manufacturing-businesses/",
-     "d": "9 Dec 2026"
+     "t": "Japan's $77bn university endowment alts head departs",
+     "u": "https://www.privateequityinternational.com/japans-77bn-university-endowment-alts-head-departs/",
+     "d": "11 Dec 2026"
     },
     {
-     "t": "Armen to help Argos more than double AUM with GP stake",
-     "u": "https://www.privateequityinternational.com/armen-to-help-argos-more-than-double-aum-with-gp-stake/",
-     "d": "9 Dec 2026"
+     "t": "Side Letter: GP stakes no longer rare",
+     "u": "https://www.privateequityinternational.com/side-letter-whats-at-stake-when-it-comes-to-gp-stakes/",
+     "d": "11 Dec 2026"
     },
     {
-     "t": "Advent, Bain Capital in talks over possible takeover of Melrose",
-     "u": "https://www.privateequityinternational.com/advent-bain-capital-in-talks-over-possible-takeover-of-melrose/",
-     "d": "9 Dec 2026"
+     "t": "US Department of Labor sharpens language in 401(k) plan final rule",
+     "u": "https://www.privateequityinternational.com/us-department-of-labor-sharpens-language-in-401k-plan-final-rule/",
+     "d": "10 Dec 2026"
     },
     {
-     "t": "Clearlake strikes Troon deal as TPG and Leonard Green exit golf operator",
-     "u": "https://www.privateequityinternational.com/clearlake-strikes-troon-deal-as-tpg-and-leonard-green-exit-golf-operator/",
-     "d": "9 Dec 2026"
+     "t": "IRR dispersion widens in more recent PE vintages",
+     "u": "https://www.privateequityinternational.com/irr-dispersion-widens-in-more-recent-pe-vintages/",
+     "d": "10 Dec 2026"
     },
     {
-     "t": "Hg agrees about $330m growth investment in asset-backed finance platform Setpoint",
-     "u": "https://www.privateequityinternational.com/hg-agrees-about-330m-growth-investment-in-asset-backed-finance-platform-setpoint/",
-     "d": "9 Dec 2026"
+     "t": "Side Letter: Junk or jewel?",
+     "u": "https://www.privateequityinternational.com/side-letter-junk-or-jewel/",
+     "d": "10 Dec 2026"
     },
     {
-     "t": "Greenbriar acquires aircraft component repair firm Aero Accessories from ATL Partners",
-     "u": "https://www.privateequityinternational.com/greenbriar-acquires-aircraft-component-repair-firm-aero-accessories-from-atl-partners/",
-     "d": "9 Dec 2026"
+     "t": "Record-low fees, LP leverage, carry and extensions: 4 fundraising themes from 2026",
+     "u": "https://www.privateequityinternational.com/record-low-fees-lp-leverage-carry-and-extensions-4-fundraising-themes-from-2026/",
+     "d": "10 Dec 2026"
     },
     {
-     "t": "PAI Partners to invest in Efor as management keeps majority stake",
-     "u": "https://www.privateequityinternational.com/pai-partners-to-invest-in-efor-as-management-keeps-majority-stake/",
-     "d": "9 Dec 2026"
+     "t": "Two big LPs, two different routes upmarket",
+     "u": "https://www.privateequityinternational.com/two-big-lps-two-different-routes-upmarket/",
+     "d": "10 Dec 2026"
     }
    ]
   },
@@ -199,6 +199,26 @@
    "tag": "Impact & sustainability",
    "url": "https://www.newprivatemarkets.com/",
    "items": [
+    {
+     "t": "Funds of funds struggle to fit in a maturing impact market",
+     "u": "https://www.newprivatemarkets.com/funds-of-funds-struggle-to-fit-in-a-maturing-impact-market/",
+     "d": "10 Dec 2026"
+    },
+    {
+     "t": "'Use GRID as a guide, not a badge'",
+     "u": "https://www.newprivatemarkets.com/use-grid-as-a-guide-not-a-badge/",
+     "d": "10 Dec 2026"
+    },
+    {
+     "t": "Data snapshot: How climate change will affect infra portfolios",
+     "u": "https://www.newprivatemarkets.com/data-snapshot-how-climate-change-will-affect-infra-portfolios/",
+     "d": "10 Dec 2026"
+    },
+    {
+     "t": "Armen to help Argos more than double AUM with GP stake",
+     "u": "https://www.newprivatemarkets.com/armen-to-help-argos-more-than-double-aum-with-gp-stake/",
+     "d": "10 Dec 2026"
+    },
     {
      "t": "More LPs exclude climate risk from investment decisions, research shows",
      "u": "https://www.newprivatemarkets.com/more-lps-exclude-climate-risk-from-investment-decisions-research-shows/",
@@ -218,26 +238,6 @@
      "t": "LP interest in sustainability keeps growing in 'scope and breadth', says Apollo",
      "u": "https://www.newprivatemarkets.com/lp-interest-in-sustainability-keeps-growing-in-scope-and-breadth-says-apollo/",
      "d": "8 Dec 2026"
-    },
-    {
-     "t": "BII wants more sustainability-linked deals to advance impact goals",
-     "u": "https://www.newprivatemarkets.com/bii-wants-more-sustainability-linked-deals-to-advance-impact-goals/",
-     "d": "8 Dec 2026"
-    },
-    {
-     "t": "LGT goes all in on co-investments for oversubscribed impact fund",
-     "u": "https://www.newprivatemarkets.com/lgt-goes-all-in-on-co-investments-for-oversubscribed-impact-fund/",
-     "d": "8 Dec 2026"
-    },
-    {
-     "t": "Metrics the focus of TISFD's latest update",
-     "u": "https://www.newprivatemarkets.com/metrics-the-focus-of-tisfds-latest-update/",
-     "d": "8 Dec 2026"
-    },
-    {
-     "t": "Dutch charity backs Wire Group's new fund of funds",
-     "u": "https://www.newprivatemarkets.com/dutch-charity-backs-wire-groups-new-fund-of-funds/",
-     "d": "7 Dec 2026"
     }
    ]
   },
@@ -247,6 +247,18 @@
    "tag": "Regulation",
    "url": "https://www.esma.europa.eu/press-news/esma-news",
    "items": [
+    {
+     "t": "ESMA seeks market input to assess the effectiveness of the Active Account Requirement",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement",
+     "d": "11 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "Jimmy Kvarnström appointed Vice-Chair of ESMA",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma",
+     "d": "10 Dec 2026",
+     "r": "eu"
+    },
     {
      "t": "ESMA identifies areas for improvement in intangible assets reporting",
      "u": "https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting",
