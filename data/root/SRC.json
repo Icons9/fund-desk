@@ -5,6 +5,18 @@
   "url": "https://www.privateequityinternational.com/news-analysis/",
   "items": [
    {
+    "t": "PE-backed UK portcos lag public benchmarks; Mérieux, PAI back healthcare and life sciences services",
+    "u": "https://www.privateequityinternational.com/pe-backed-uk-portcos-lag-public-benchmarks-merieux-pai-back-healthcare-and-life-sciences-services/",
+    "d": "11 Dec 2026",
+    "s": "A deals briefing that sets growth at UK sponsor-owned companies against listed peers, and covers new healthcare services investments by Mérieux Equity Partners and PAI Partners."
+   },
+   {
+    "t": "Dealmakers bullish on UK, but PERG finds portcos underperform public benchmarks",
+    "u": "https://www.privateequityinternational.com/dealmakers-bullish-on-uk-but-perg-finds-portcos-underperform-public-benchmarks/",
+    "d": "11 Dec 2026",
+    "s": "The Private Equity Reporting Group's 19th annual reports show revenue and EBITDA at the UK's largest sponsor-owned businesses growing more slowly than at quoted companies."
+   },
+   {
     "t": "What do LPs want from private equity in 2027?",
     "u": "https://www.privateequityinternational.com/what-do-lps-want-from-private-equity-in-2027/",
     "d": "11 Dec 2026",
@@ -39,18 +51,6 @@
     "u": "https://www.privateequityinternational.com/side-letter-junk-or-jewel/",
     "d": "10 Dec 2026",
     "s": "The Side Letter column looks at how a surge of middling continuation-vehicle deals is forcing secondaries buyers to rethink which GP-led opportunities genuinely merit their capital."
-   },
-   {
-    "t": "Record-low fees, LP leverage, carry and extensions: 4 fundraising themes from 2026",
-    "u": "https://www.privateequityinternational.com/record-low-fees-lp-leverage-carry-and-extensions-4-fundraising-themes-from-2026/",
-    "d": "10 Dec 2026",
-    "s": "Fund formation lawyers at five leading firms identify four documentation trends that emerged during this year's drawn-out fundraising slump, spanning fees, LP-level leverage, carried interest and fund-term extensions."
-   },
-   {
-    "t": "Two big LPs, two different routes upmarket",
-    "u": "https://www.privateequityinternational.com/two-big-lps-two-different-routes-upmarket/",
-    "d": "10 Dec 2026",
-    "s": "BCI is consolidating into fewer, broader multi-strategy manager relationships, whereas Morgan Stanley is focusing on established mid-market GPs, illustrating contrasting ways large allocators are moving upmarket."
    }
   ]
  },
@@ -59,6 +59,12 @@
   "tag": "Private credit",
   "url": "https://www.privatedebtinvestor.com/news-analysis/",
   "items": [
+   {
+    "t": "Loan Note: Key highlights from our Investor Perspectives Survey; a call for help with our benchmarking survey",
+    "u": "https://www.pei-privatecredit.com/loan-note-key-highlights-from-our-investor-perspectives-survey-a-call-for-help-with-our-benchmarking-survey/",
+    "d": "14 Dec 2026",
+    "s": "A subscriber briefing on what investors told the 2027 Investor Perspectives Survey about market conditions, rates, secondaries and evergreen funds."
+   },
    {
     "t": "BSP Closes $2.5bn senior secured fund",
     "u": "https://www.pei-privatecredit.com/bsp-closes-2-5bn-senior-secured-fund/",
@@ -100,12 +106,6 @@
     "u": "https://www.pei-privatecredit.com/iowa-pers-takes-conservative-approach-to-private-credit-in-2027/",
     "d": "8 Dec 2026",
     "s": "After a year without new private credit commitments, the Iowa pension plans to lean on direct lending and infrastructure debt for stability."
-   },
-   {
-    "t": "Ares raises $13.4bn for infra debt fund",
-    "u": "https://www.pei-privatecredit.com/ares-raises-13-4bn-for-infra-debt-fund/",
-    "d": "8 Dec 2026",
-    "s": "Ares closes Infrastructure Debt Fund VI at $13.4bn to lend across digital, energy, transport and utilities assets."
    }
   ]
  },
@@ -280,6 +280,24 @@
   "url": "https://www.cssf.lu/en/news/",
   "items": [
    {
+    "t": "DORA – Submission timeframe for register of information – eDesk Portal open as of 18 January 2027",
+    "u": "https://www.cssf.lu/en/2026/12/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-18-january-2027/",
+    "d": "14 Dec 2026",
+    "s": "Firms under DORA, investment fund managers included, must file their register of information through eDesk between 18 January and 31 March 2027, using a 31 December 2026 reference date."
+   },
+   {
+    "t": "Profit and loss account of credit institutions as at 30 September 2026 (only in French)",
+    "u": "https://www.cssf.lu/en/2026/12/profit-and-loss-account-of-credit-institutions-as-at-30-september-2026/",
+    "d": "14 Dec 2026",
+    "s": "Luxembourg banks earned about €7.8bn before provisions and tax in the first nine months of 2026, 5.8% more than a year earlier."
+   },
+   {
+    "t": "Multiple Critical and High-Severity Vulnerabilities Affecting Microsoft IIS, ASP.NET, HTTP.sys and Exchange Server",
+    "u": "https://www.cssf.lu/en/2026/12/multiple-critical-and-high-severity-vulnerabilities-affecting-microsoft-iis-asp-net-http-sys-and-exchange-server/",
+    "d": "14 Dec 2026",
+    "s": "The regulator alerts supervised firms to 17 flaws in Microsoft server products, some of which could allow remote attacks without a login."
+   },
+   {
     "t": "Warning concerning fraudulent activities by persons misusing the name of CaixaBank Wealth Management Luxembourg S.A.",
     "u": "https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-by-persons-misusing-the-name-of-caixabank-wealth-management-luxembourg-s-a/",
     "d": "11 Dec 2026",
@@ -308,24 +326,6 @@
     "u": "https://www.cssf.lu/en/Document/list-of-fund-units-subject-to-regulation-2015-760-on-european-long-term-investment-funds-eltifs-as-amended-by-regulation-2023-606/",
     "d": "4 Dec 2026",
     "s": "CSSF has refreshed its register of Luxembourg fund units authorised under the amended ELTIF rules."
-   },
-   {
-    "t": "Warning concerning the fraudulent activities carried out by Financial Coins Opportunities",
-    "u": "https://www.cssf.lu/en/2026/12/warning-concerning-the-fraudulent-activities-carried-out-by-financial-coins-opportunities/",
-    "d": "2 Dec 2026",
-    "s": "Public alert that Financial Coins Opportunities is unsupervised and not authorised to provide financial services in Luxembourg."
-   },
-   {
-    "t": "The CEAOB released its inaugural Inspection Report",
-    "u": "https://www.cssf.lu/en/2026/12/the-ceaob-released-its-inaugural-inspection-report/",
-    "d": "2 Dec 2026",
-    "s": "CSSF flags the EU audit oversight committee's first report pooling 2023-25 inspection data, recurring findings and focus areas."
-   },
-   {
-    "t": "Circular CSSF 26/918",
-    "u": "https://www.cssf.lu/en/Document/circular-cssf-26-918/",
-    "d": "2 Dec 2026",
-    "s": "New circular amending the Long Form Report rules of Circular 22/821 covering bank self-assessments and statutory auditor reporting."
    }
   ]
  },
@@ -334,6 +334,12 @@
   "tag": "Regulation",
   "url": "https://www.esma.europa.eu/press-news/esma-news",
   "items": [
+   {
+    "t": "ESMA publishes its data-based assessment of the structure of EU equity markets",
+    "u": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets",
+    "d": "14 Dec 2026",
+    "s": "ESMA sees no need for urgent rule changes in EU share trading but wants fairer conditions between execution venues, including on off-tick trading."
+   },
    {
     "t": "ESMA seeks market input to assess the effectiveness of the Active Account Requirement",
     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement",
