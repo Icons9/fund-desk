@@ -1,5 +1,5 @@
 {
- "asof": "15 December 2026",
+ "asof": "16 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -7,6 +7,26 @@
    "tag": "Private credit",
    "url": "https://www.pei-privatecredit.com/news-analysis/",
    "items": [
+    {
+     "t": "SEC's 2027 exams: Same risks, higher stakes",
+     "u": "https://www.pei-privatecredit.com/secs-2027-exams-same-risks-higher-stakes/",
+     "d": "15 Dec 2026"
+    },
+    {
+     "t": "Fortress hires Nuveen's Asia wealth head amid buildout",
+     "u": "https://www.pei-privatecredit.com/fortress-hires-nuveens-asia-wealth-head-amid-buildout/",
+     "d": "15 Dec 2026"
+    },
+    {
+     "t": "Emerging Manager Survey 2027: Seven charts that matter for newer GPs",
+     "u": "https://www.pei-privatecredit.com/emerging-manager-survey-2027-seven-charts-that-matter-for-newer-gps/",
+     "d": "15 Dec 2026"
+    },
+    {
+     "t": "Sunlife looks to GreenOak to spearhead its asset management growth ambitions",
+     "u": "https://www.pei-privatecredit.com/sunlife-looks-to-greenoak-to-spearhead-its-asset-management-growth-ambitions/",
+     "d": "14 Dec 2026"
+    },
     {
      "t": "Loan Note: Key highlights from our Investor Perspectives Survey; a call for help with our benchmarking survey",
      "u": "https://www.pei-privatecredit.com/loan-note-key-highlights-from-our-investor-perspectives-survey-a-call-for-help-with-our-benchmarking-survey/",
@@ -26,26 +46,6 @@
      "t": "US Department of Labor backs private markets in 401(k) plans",
      "u": "https://www.pei-privatecredit.com/us-department-of-labor-backs-private-markets-in-401k-plans/",
      "d": "10 Dec 2026"
-    },
-    {
-     "t": "Managers put rated feeders in the spotlight",
-     "u": "https://www.pei-privatecredit.com/managers-put-rated-feeders-in-the-spotlight/",
-     "d": "10 Dec 2026"
-    },
-    {
-     "t": "Private credit's latest deals: 9 December 2026",
-     "u": "https://www.pei-privatecredit.com/private-credits-latest-deals-9-december-2026/",
-     "d": "9 Dec 2026"
-    },
-    {
-     "t": "Where investors see property opportunities after 'reset'",
-     "u": "https://www.pei-privatecredit.com/where-investors-see-property-opportunities-after-reset/",
-     "d": "8 Dec 2026"
-    },
-    {
-     "t": "Iowa PERS takes conservative approach to private credit in 2027",
-     "u": "https://www.pei-privatecredit.com/iowa-pers-takes-conservative-approach-to-private-credit-in-2027/",
-     "d": "8 Dec 2026"
     }
    ]
   },
@@ -55,6 +55,11 @@
    "tag": "Secondaries",
    "url": "https://www.pei-secondariesinvestor.com/",
    "items": [
+    {
+     "t": "Sequoia eyes big CV for $16bn Stripe exposure",
+     "u": "https://www.pei-secondariesinvestor.com/sequoia-eyes-big-cv-for-16bn-stripe-exposure/",
+     "d": "15 Dec 2026"
+    },
     {
      "t": "Early DPI a big factor in a 'starved' market as Pantheon amasses $10.1bn for secondaries",
      "u": "https://www.pei-secondariesinvestor.com/early-dpi-a-big-factor-in-a-starved-market-as-pantheon-amasses-10-1bn-for-secondaries/",
@@ -89,11 +94,6 @@
      "t": "Vermont PIC completes first secondary purchase with farmland fund stake",
      "u": "https://www.pei-secondariesinvestor.com/vermont-pic-completes-first-secondary-purchase-with-farmland-fund-stake/",
      "d": "8 Dec 2026"
-    },
-    {
-     "t": "Competition is welcomed in GP-led market thin on money",
-     "u": "https://www.pei-secondariesinvestor.com/competition-is-welcomed-in-gp-led-market-thin-on-money/",
-     "d": "8 Dec 2026"
     }
    ]
   },
@@ -103,6 +103,16 @@
    "tag": "Venture",
    "url": "https://www.privateequityinternational.com/venture-capital/news-analysis/",
    "items": [
+    {
+     "t": "Sequoia eyes big CV for $16bn Stripe exposure",
+     "u": "https://www.privateequityinternational.com/sequoia-eyes-big-cv-for-16bn-stripe-exposure/",
+     "d": "15 Dec 2026"
+    },
+    {
+     "t": "Black founders confident about fundraising in 2027: Black Ops VC survey",
+     "u": "https://www.privateequityinternational.com/black-founders-confident-about-fundraising-in-2027-black-ops-vc-survey/",
+     "d": "14 Dec 2026"
+    },
     {
      "t": "Meet the LP: Cercano Management",
      "u": "https://www.privateequityinternational.com/meet-the-lp-cercano-management/",
@@ -132,16 +142,6 @@
      "t": "SV Health's dementia fund books third exit as Lilly buys LoQus23",
      "u": "https://www.privateequityinternational.com/sv-healths-dementia-fund-books-third-exit-as-lilly-buys-loqus23/",
      "d": "7 Dec 2026"
-    },
-    {
-     "t": "Roger Healthcare aims to alleviate the elder care staffing shortage with AI platform",
-     "u": "https://www.privateequityinternational.com/roger-healthcare-aims-to-alleviate-the-elder-care-staffing-shortage-with-ai-platform/",
-     "d": "4 Dec 2026"
-    },
-    {
-     "t": "Glade Brook closes oversubscribed Strategic Growth Fund V at $1.1bn",
-     "u": "https://www.privateequityinternational.com/glade-brook-closes-oversubscribed-strategic-growth-fund-v-at-1-1bn/",
-     "d": "4 Dec 2026"
     }
    ]
   },
@@ -151,6 +151,31 @@
    "tag": "Private equity",
    "url": "https://www.privateequityinternational.com/",
    "items": [
+    {
+     "t": "Number Crunch: ESG slips down the priority list",
+     "u": "https://www.privateequityinternational.com/number-crunch-esg-slips-down-the-priority-list/",
+     "d": "15 Dec 2026"
+    },
+    {
+     "t": "Side Letter: Secondaries comp-etition",
+     "u": "https://www.privateequityinternational.com/side-letter-secondaries-comp-etition/",
+     "d": "15 Dec 2026"
+    },
+    {
+     "t": "Which North American LPs are seeking more PE exposure?",
+     "u": "https://www.privateequityinternational.com/which-north-american-lps-are-seeking-more-pe-exposure/",
+     "d": "14 Dec 2026"
+    },
+    {
+     "t": "PE backs specialty food sector; HRTG Partners to acquire energy and infra asset manager EIG",
+     "u": "https://www.privateequityinternational.com/private-equity-backs-specialty-food-sector-hrtg-partners-to-acquire-energy-and-infra-asset-manager-eig/",
+     "d": "14 Dec 2026"
+    },
+    {
+     "t": "Side Letter: Battle tested",
+     "u": "https://www.privateequityinternational.com/side-letter-battle-tested/",
+     "d": "14 Dec 2026"
+    },
     {
      "t": "PE-backed UK portcos lag public benchmarks; Mérieux, PAI back healthcare and life sciences services",
      "u": "https://www.privateequityinternational.com/pe-backed-uk-portcos-lag-public-benchmarks-merieux-pai-back-healthcare-and-life-sciences-services/",
@@ -165,31 +190,6 @@
      "t": "What do LPs want from private equity in 2027?",
      "u": "https://www.privateequityinternational.com/what-do-lps-want-from-private-equity-in-2027/",
      "d": "11 Dec 2026"
-    },
-    {
-     "t": "Japan's $77bn university endowment alts head departs",
-     "u": "https://www.privateequityinternational.com/japans-77bn-university-endowment-alts-head-departs/",
-     "d": "11 Dec 2026"
-    },
-    {
-     "t": "Side Letter: GP stakes no longer rare",
-     "u": "https://www.privateequityinternational.com/side-letter-whats-at-stake-when-it-comes-to-gp-stakes/",
-     "d": "11 Dec 2026"
-    },
-    {
-     "t": "US Department of Labor sharpens language in 401(k) plan final rule",
-     "u": "https://www.privateequityinternational.com/us-department-of-labor-sharpens-language-in-401k-plan-final-rule/",
-     "d": "10 Dec 2026"
-    },
-    {
-     "t": "IRR dispersion widens in more recent PE vintages",
-     "u": "https://www.privateequityinternational.com/irr-dispersion-widens-in-more-recent-pe-vintages/",
-     "d": "10 Dec 2026"
-    },
-    {
-     "t": "Side Letter: Junk or jewel?",
-     "u": "https://www.privateequityinternational.com/side-letter-junk-or-jewel/",
-     "d": "10 Dec 2026"
     }
    ]
   },
@@ -200,44 +200,44 @@
    "url": "https://www.newprivatemarkets.com/",
    "items": [
     {
-     "t": "Funds of funds struggle to fit in a maturing impact market",
-     "u": "https://www.newprivatemarkets.com/funds-of-funds-struggle-to-fit-in-a-maturing-impact-market/",
-     "d": "10 Dec 2026"
+     "t": "Why the UK's largest private pension scheme is staying the course on sustainability",
+     "u": "https://www.newprivatemarkets.com/why-the-uks-largest-private-pension-scheme-is-staying-the-course-on-sustainability/",
+     "d": "15 Dec 2026"
     },
     {
-     "t": "'Use GRID as a guide, not a badge'",
-     "u": "https://www.newprivatemarkets.com/use-grid-as-a-guide-not-a-badge/",
-     "d": "10 Dec 2026"
+     "t": "Actionable intelligence from Women in Private Markets Summit 2026",
+     "u": "https://www.newprivatemarkets.com/sustainability-risk-private-markets-investors/",
+     "d": "15 Dec 2026"
     },
     {
-     "t": "Data snapshot: How climate change will affect infra portfolios",
-     "u": "https://www.newprivatemarkets.com/data-snapshot-how-climate-change-will-affect-infra-portfolios/",
-     "d": "10 Dec 2026"
+     "t": "How PGGM's €1bn energy transition mandate sits 'adjacent' to infra",
+     "u": "https://www.newprivatemarkets.com/how-pggms-e1bn-energy-transition-mandate-sits-adjacent-to-infra/",
+     "d": "15 Dec 2026"
     },
     {
-     "t": "Armen to help Argos more than double AUM with GP stake",
-     "u": "https://www.newprivatemarkets.com/armen-to-help-argos-more-than-double-aum-with-gp-stake/",
-     "d": "10 Dec 2026"
+     "t": "Cambridge Associates advocates for long-term capital to invest in resilience",
+     "u": "https://www.newprivatemarkets.com/cambridge-associates-advocates-for-long-term-capital-to-invest-in-resilience/",
+     "d": "15 Dec 2026"
     },
     {
-     "t": "More LPs exclude climate risk from investment decisions, research shows",
-     "u": "https://www.newprivatemarkets.com/more-lps-exclude-climate-risk-from-investment-decisions-research-shows/",
-     "d": "10 Dec 2026"
+     "t": "BCI pinpoints adaptation as growth area in climate plan",
+     "u": "https://www.newprivatemarkets.com/bci-pinpoints-adaptation-as-growth-area-in-climate-plan/",
+     "d": "15 Dec 2026"
     },
     {
-     "t": "Amid DEI attitude shift, VC fund of funds focused on women and people of colour holds firm",
-     "u": "https://www.newprivatemarkets.com/amid-dei-attitude-shift-vc-fund-of-funds-focused-on-women-and-people-of-colour-holds-firm/",
-     "d": "10 Dec 2026"
+     "t": "Corporate LPs extend commitments to Closed Loop Partners",
+     "u": "https://www.newprivatemarkets.com/corporate-lps-extend-commitments-to-closed-loop-partners/",
+     "d": "15 Dec 2026"
     },
     {
-     "t": "Swen contemplates health strategy, makes progress on nature, ocean funds",
-     "u": "https://www.newprivatemarkets.com/swen-contemplates-health-strategy-makes-progress-on-nature-ocean-funds/",
-     "d": "10 Dec 2026"
+     "t": "In brief: Water growth equity fund approaches final close",
+     "u": "https://www.newprivatemarkets.com/in-brief-water-growth-equity-fund-approaches-final-close/",
+     "d": "15 Dec 2026"
     },
     {
-     "t": "LP interest in sustainability keeps growing in 'scope and breadth', says Apollo",
-     "u": "https://www.newprivatemarkets.com/lp-interest-in-sustainability-keeps-growing-in-scope-and-breadth-says-apollo/",
-     "d": "8 Dec 2026"
+     "t": "Water rises on LP agendas",
+     "u": "https://www.newprivatemarkets.com/water-rises-on-lp-agendas/",
+     "d": "14 Dec 2026"
     }
    ]
   },
@@ -292,6 +292,12 @@
    "url": "https://www.cssf.lu/en/news/",
    "items": [
     {
+     "t": "Sustainability reporting 2025: Disclosure of policies and actions, a short review of practices",
+     "u": "https://www.cssf.lu/en/Document/sustainability-reporting-2025-disclosure-of-policies-and-actions-a-short-review-of-practices/",
+     "d": "15 Dec 2026",
+     "r": "eu"
+    },
+    {
      "t": "DORA – Submission timeframe for register of information – eDesk Portal open as of 18 January 2027",
      "u": "https://www.cssf.lu/en/2026/12/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-18-january-2027/",
      "d": "14 Dec 2026",
@@ -330,12 +336,6 @@
      "t": "Technical FAQ on CSSF Regulation No 20-08 on borrower-based measures for residential real estate credit (track changes)",
      "u": "https://www.cssf.lu/en/Document/technical-faq-on-cssf-regulation-no-20-08-on-borrower-based-measures-for-residential-real-estate-credit/",
      "d": "7 Dec 2026"
-    },
-    {
-     "t": "List of fund units subject to Regulation 2015/760 on European Long-Term Investment Funds (ELTIFs) as amended by Regulation 2023/606",
-     "u": "https://www.cssf.lu/en/Document/list-of-fund-units-subject-to-regulation-2015-760-on-european-long-term-investment-funds-eltifs-as-amended-by-regulation-2023-606/",
-     "d": "4 Dec 2026",
-     "r": "eu"
     }
    ]
   }
