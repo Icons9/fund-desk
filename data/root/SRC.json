@@ -5,6 +5,30 @@
   "url": "https://www.privateequityinternational.com/news-analysis/",
   "items": [
    {
+    "t": "Side Letter: Benchpressed",
+    "u": "https://www.privateequityinternational.com/side-letter-benchpressed/",
+    "d": "16 Dec 2026",
+    "s": "Newsletter on the continuing scrutiny of private equity benchmarks going into 2027, and on growing LP interest in water."
+   },
+   {
+    "t": "Mill Point spin-out Third Harbor seeks $550m for debut fund",
+    "u": "https://www.privateequityinternational.com/mill-point-spin-out-third-harbor-seeks-550m-for-debut-fund/",
+    "d": "16 Dec 2026",
+    "s": "A team from Mill Point is raising a $550m first fund, as newer managers narrow the number of sectors they cover."
+   },
+   {
+    "t": "Silver Lake adds global sports platform Fanatics to new evergreen fund",
+    "u": "https://www.privateequityinternational.com/silver-lake-adds-global-sports-platform-fanatics-to-new-evergreen-fund/",
+    "d": "15 Dec 2026",
+    "s": "The technology investor's evergreen fund buys into Fanatics in a deal that works much like a continuation vehicle."
+   },
+   {
+    "t": "Asia's Affinity expected to deliver record year of exits",
+    "u": "https://www.privateequityinternational.com/asias-affinity-expected-to-deliver-record-year-of-exits/",
+    "d": "15 Dec 2026",
+    "s": "Affinity has completed five full exits and one partial exit across two funds this year."
+   },
+   {
     "t": "Number Crunch: ESG slips down the priority list",
     "u": "https://www.privateequityinternational.com/number-crunch-esg-slips-down-the-priority-list/",
     "d": "15 Dec 2026",
@@ -27,30 +51,6 @@
     "u": "https://www.privateequityinternational.com/private-equity-backs-specialty-food-sector-hrtg-partners-to-acquire-energy-and-infra-asset-manager-eig/",
     "d": "14 Dec 2026",
     "s": "A deals briefing covering sponsor interest in speciality food businesses and HRTG Partners' agreement to buy energy investor EIG."
-   },
-   {
-    "t": "Side Letter: Battle tested",
-    "u": "https://www.privateequityinternational.com/side-letter-battle-tested/",
-    "d": "14 Dec 2026",
-    "s": "Argues that manager selection will matter most for limited partners moving into defence investing."
-   },
-   {
-    "t": "PE-backed UK portcos lag public benchmarks; Mérieux, PAI back healthcare and life sciences services",
-    "u": "https://www.privateequityinternational.com/pe-backed-uk-portcos-lag-public-benchmarks-merieux-pai-back-healthcare-and-life-sciences-services/",
-    "d": "11 Dec 2026",
-    "s": "A deals briefing that sets growth at UK sponsor-owned companies against listed peers, and covers new healthcare services investments by Mérieux Equity Partners and PAI Partners."
-   },
-   {
-    "t": "Dealmakers bullish on UK, but PERG finds portcos underperform public benchmarks",
-    "u": "https://www.privateequityinternational.com/dealmakers-bullish-on-uk-but-perg-finds-portcos-underperform-public-benchmarks/",
-    "d": "11 Dec 2026",
-    "s": "The Private Equity Reporting Group's 19th annual reports show revenue and EBITDA at the UK's largest sponsor-owned businesses growing more slowly than at quoted companies."
-   },
-   {
-    "t": "What do LPs want from private equity in 2027?",
-    "u": "https://www.privateequityinternational.com/what-do-lps-want-from-private-equity-in-2027/",
-    "d": "11 Dec 2026",
-    "s": "A recorded webcast walks through the main results of PEI's Investor Perspectives Survey 2027, outlining how limited partners feel about private equity allocations heading into next year."
    }
   ]
  },
@@ -115,6 +115,18 @@
   "url": "https://www.secondariesinvestor.com/",
   "items": [
    {
+    "t": "Silver Lake adds global sports platform Fanatics to new evergreen fund",
+    "u": "https://www.pei-secondariesinvestor.com/silver-lake-adds-global-sports-platform-fanatics-to-new-evergreen-fund/",
+    "d": "16 Dec 2026",
+    "s": "Silver Lake's new evergreen vehicle takes a stake in Fanatics through a transaction structured much like a continuation fund."
+   },
+   {
+    "t": "TSG, BayPine eye multi-billion-dollar single-asset CV for Mavis",
+    "u": "https://www.pei-secondariesinvestor.com/tsg-baypine-eye-multi-billion-dollar-single-asset-cv-for-mavis/",
+    "d": "16 Dec 2026",
+    "s": "TSG and BayPine are exploring a multi-billion-dollar continuation vehicle for Mavis, which they would manage jointly."
+   },
+   {
     "t": "Sequoia eyes big CV for $16bn Stripe exposure",
     "u": "https://www.pei-secondariesinvestor.com/sequoia-eyes-big-cv-for-16bn-stripe-exposure/",
     "d": "15 Dec 2026",
@@ -149,18 +161,6 @@
     "u": "https://www.pei-secondariesinvestor.com/schroders-capital-wary-of-pricing-as-asias-gp-led-market-takes-shape/",
     "d": "9 Dec 2026",
     "s": "Schroders Capital's Asia PE co-head cautions that more buyers chasing regional continuation deals could push prices up."
-   },
-   {
-    "t": "CV market flooded with \"lower-quality assets that could not be sold\" - Partners Group",
-    "u": "https://www.pei-secondariesinvestor.com/cv-market-flooded-with-lower-quality-assets-that-could-not-be-sold-partners-group/",
-    "d": "9 Dec 2026",
-    "s": "Partners Group says many continuation vehicles now hold weaker assets and that its PE secondaries deployment runs about 70:30 LP-led to GP-led."
-   },
-   {
-    "t": "Vermont PIC completes first secondary purchase with farmland fund stake",
-    "u": "https://www.pei-secondariesinvestor.com/vermont-pic-completes-first-secondary-purchase-with-farmland-fund-stake/",
-    "d": "8 Dec 2026",
-    "s": "Vermont's pension investment commission made its first secondary buy by adding to its existing position in a US core farmland fund."
    }
   ]
  },
@@ -280,6 +280,12 @@
   "url": "https://www.cssf.lu/en/news/",
   "items": [
    {
+    "t": "Opening of the Indian market to the distribution of Luxembourg investment funds",
+    "u": "https://www.cssf.lu/en/2026/12/opening-of-the-indian-market-to-the-distribution-of-luxembourg-investment-funds/",
+    "d": "16 Dec 2026",
+    "s": "India's GIFT City regulator now allows funds from Luxembourg and other EU states to be distributed to Indian investors, provided managers appoint an IFSCA-registered distributor."
+   },
+   {
     "t": "Sustainability reporting 2025: Disclosure of policies and actions, a short review of practices",
     "u": "https://www.cssf.lu/en/Document/sustainability-reporting-2025-disclosure-of-policies-and-actions-a-short-review-of-practices/",
     "d": "15 Dec 2026",
@@ -320,12 +326,6 @@
     "u": "https://www.cssf.lu/en/Document/cssf-regulation-no-26-05-of-3-december-2026/",
     "d": "7 Dec 2026",
     "s": "New CSSF regulation dated 3 December 2026, published in French only."
-   },
-   {
-    "t": "Technical FAQ on CSSF Regulation No 20-08 on borrower-based measures for residential real estate credit (track changes)",
-    "u": "https://www.cssf.lu/en/Document/technical-faq-on-cssf-regulation-no-20-08-on-borrower-based-measures-for-residential-real-estate-credit/",
-    "d": "7 Dec 2026",
-    "s": "Updated technical FAQ on Luxembourg's borrower-based limits for residential mortgage lending."
    }
   ]
  },
@@ -334,6 +334,18 @@
   "tag": "Regulation",
   "url": "https://www.esma.europa.eu/press-news/esma-news",
   "items": [
+   {
+    "t": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds",
+    "u": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
+    "d": "15 Dec 2026",
+    "s": "fairCT is authorised to run the EU's single consolidated feed of bond trading data."
+   },
+   {
+    "t": "ESMA calls on investors to check the status of their crypto providers",
+    "u": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
+    "d": "15 Dec 2026",
+    "s": "Consumers are told to check that their crypto provider holds an EU authorisation and to act if it does not."
+   },
    {
     "t": "ESMA publishes its data-based assessment of the structure of EU equity markets",
     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets",

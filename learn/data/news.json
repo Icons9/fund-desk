@@ -1,5 +1,5 @@
 {
- "asof": "16 December 2026",
+ "asof": "17 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -56,6 +56,16 @@
    "url": "https://www.pei-secondariesinvestor.com/",
    "items": [
     {
+     "t": "Silver Lake adds global sports platform Fanatics to new evergreen fund",
+     "u": "https://www.pei-secondariesinvestor.com/silver-lake-adds-global-sports-platform-fanatics-to-new-evergreen-fund/",
+     "d": "16 Dec 2026"
+    },
+    {
+     "t": "TSG, BayPine eye multi-billion-dollar single-asset CV for Mavis",
+     "u": "https://www.pei-secondariesinvestor.com/tsg-baypine-eye-multi-billion-dollar-single-asset-cv-for-mavis/",
+     "d": "16 Dec 2026"
+    },
+    {
      "t": "Sequoia eyes big CV for $16bn Stripe exposure",
      "u": "https://www.pei-secondariesinvestor.com/sequoia-eyes-big-cv-for-16bn-stripe-exposure/",
      "d": "15 Dec 2026"
@@ -84,16 +94,6 @@
      "t": "Schroders Capital wary of pricing as Asia's GP-led market takes shape",
      "u": "https://www.pei-secondariesinvestor.com/schroders-capital-wary-of-pricing-as-asias-gp-led-market-takes-shape/",
      "d": "9 Dec 2026"
-    },
-    {
-     "t": "CV market flooded with \"lower-quality assets that could not be sold\" - Partners Group",
-     "u": "https://www.pei-secondariesinvestor.com/cv-market-flooded-with-lower-quality-assets-that-could-not-be-sold-partners-group/",
-     "d": "9 Dec 2026"
-    },
-    {
-     "t": "Vermont PIC completes first secondary purchase with farmland fund stake",
-     "u": "https://www.pei-secondariesinvestor.com/vermont-pic-completes-first-secondary-purchase-with-farmland-fund-stake/",
-     "d": "8 Dec 2026"
     }
    ]
   },
@@ -152,6 +152,26 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
+     "t": "Side Letter: Benchpressed",
+     "u": "https://www.privateequityinternational.com/side-letter-benchpressed/",
+     "d": "16 Dec 2026"
+    },
+    {
+     "t": "Mill Point spin-out Third Harbor seeks $550m for debut fund",
+     "u": "https://www.privateequityinternational.com/mill-point-spin-out-third-harbor-seeks-550m-for-debut-fund/",
+     "d": "16 Dec 2026"
+    },
+    {
+     "t": "Silver Lake adds global sports platform Fanatics to new evergreen fund",
+     "u": "https://www.privateequityinternational.com/silver-lake-adds-global-sports-platform-fanatics-to-new-evergreen-fund/",
+     "d": "15 Dec 2026"
+    },
+    {
+     "t": "Asia's Affinity expected to deliver record year of exits",
+     "u": "https://www.privateequityinternational.com/asias-affinity-expected-to-deliver-record-year-of-exits/",
+     "d": "15 Dec 2026"
+    },
+    {
      "t": "Number Crunch: ESG slips down the priority list",
      "u": "https://www.privateequityinternational.com/number-crunch-esg-slips-down-the-priority-list/",
      "d": "15 Dec 2026"
@@ -170,26 +190,6 @@
      "t": "PE backs specialty food sector; HRTG Partners to acquire energy and infra asset manager EIG",
      "u": "https://www.privateequityinternational.com/private-equity-backs-specialty-food-sector-hrtg-partners-to-acquire-energy-and-infra-asset-manager-eig/",
      "d": "14 Dec 2026"
-    },
-    {
-     "t": "Side Letter: Battle tested",
-     "u": "https://www.privateequityinternational.com/side-letter-battle-tested/",
-     "d": "14 Dec 2026"
-    },
-    {
-     "t": "PE-backed UK portcos lag public benchmarks; Mérieux, PAI back healthcare and life sciences services",
-     "u": "https://www.privateequityinternational.com/pe-backed-uk-portcos-lag-public-benchmarks-merieux-pai-back-healthcare-and-life-sciences-services/",
-     "d": "11 Dec 2026"
-    },
-    {
-     "t": "Dealmakers bullish on UK, but PERG finds portcos underperform public benchmarks",
-     "u": "https://www.privateequityinternational.com/dealmakers-bullish-on-uk-but-perg-finds-portcos-underperform-public-benchmarks/",
-     "d": "11 Dec 2026"
-    },
-    {
-     "t": "What do LPs want from private equity in 2027?",
-     "u": "https://www.privateequityinternational.com/what-do-lps-want-from-private-equity-in-2027/",
-     "d": "11 Dec 2026"
     }
    ]
   },
@@ -248,6 +248,18 @@
    "url": "https://www.esma.europa.eu/press-news/esma-news",
    "items": [
     {
+     "t": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
+     "d": "15 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "ESMA calls on investors to check the status of their crypto providers",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
+     "d": "15 Dec 2026",
+     "r": "eu"
+    },
+    {
      "t": "ESMA publishes its data-based assessment of the structure of EU equity markets",
      "u": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets",
      "d": "14 Dec 2026",
@@ -292,6 +304,12 @@
    "url": "https://www.cssf.lu/en/news/",
    "items": [
     {
+     "t": "Opening of the Indian market to the distribution of Luxembourg investment funds",
+     "u": "https://www.cssf.lu/en/2026/12/opening-of-the-indian-market-to-the-distribution-of-luxembourg-investment-funds/",
+     "d": "16 Dec 2026",
+     "r": "eu"
+    },
+    {
      "t": "Sustainability reporting 2025: Disclosure of policies and actions, a short review of practices",
      "u": "https://www.cssf.lu/en/Document/sustainability-reporting-2025-disclosure-of-policies-and-actions-a-short-review-of-practices/",
      "d": "15 Dec 2026",
@@ -330,11 +348,6 @@
     {
      "t": "CSSF Regulation No 26-05 of 3 December 2026 (only in French)",
      "u": "https://www.cssf.lu/en/Document/cssf-regulation-no-26-05-of-3-december-2026/",
-     "d": "7 Dec 2026"
-    },
-    {
-     "t": "Technical FAQ on CSSF Regulation No 20-08 on borrower-based measures for residential real estate credit (track changes)",
-     "u": "https://www.cssf.lu/en/Document/technical-faq-on-cssf-regulation-no-20-08-on-borrower-based-measures-for-residential-real-estate-credit/",
      "d": "7 Dec 2026"
     }
    ]
