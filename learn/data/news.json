@@ -1,5 +1,5 @@
 {
- "asof": "17 December 2026",
+ "asof": "19 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -152,6 +152,16 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
+     "t": "Side Letter: Market surprises",
+     "u": "https://www.privateequityinternational.com/side-letter-market-surprises/",
+     "d": "18 Dec 2026"
+    },
+    {
+     "t": "Side Letter: Delayed gratification",
+     "u": "https://www.privateequityinternational.com/side-letter-delayed-gratification/",
+     "d": "17 Dec 2026"
+    },
+    {
      "t": "Side Letter: Benchpressed",
      "u": "https://www.privateequityinternational.com/side-letter-benchpressed/",
      "d": "16 Dec 2026"
@@ -180,16 +190,6 @@
      "t": "Side Letter: Secondaries comp-etition",
      "u": "https://www.privateequityinternational.com/side-letter-secondaries-comp-etition/",
      "d": "15 Dec 2026"
-    },
-    {
-     "t": "Which North American LPs are seeking more PE exposure?",
-     "u": "https://www.privateequityinternational.com/which-north-american-lps-are-seeking-more-pe-exposure/",
-     "d": "14 Dec 2026"
-    },
-    {
-     "t": "PE backs specialty food sector; HRTG Partners to acquire energy and infra asset manager EIG",
-     "u": "https://www.privateequityinternational.com/private-equity-backs-specialty-food-sector-hrtg-partners-to-acquire-energy-and-infra-asset-manager-eig/",
-     "d": "14 Dec 2026"
     }
    ]
   },
@@ -284,15 +284,15 @@
      "r": "eu"
     },
     {
-     "t": "ESMA and national authorities to examine the use of AI in investment services",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
-     "d": "1 Dec 2026",
+     "t": "New EU-wide repository brings together financial education initiatives from national financial authorities",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives",
+     "d": "9 Dec 2026",
      "r": "eu"
     },
     {
-     "t": "Joint Board of Appeal dismisses DallBogg: Life and Health AD's appeal against EIOPA on access to documents",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
-     "d": "30 Nov 2026",
+     "t": "ESMA and national authorities to examine the use of AI in investment services",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+     "d": "1 Dec 2026",
      "r": "eu"
     }
    ]
@@ -304,8 +304,44 @@
    "url": "https://www.cssf.lu/en/news/",
    "items": [
     {
-     "t": "Opening of the Indian market to the distribution of Luxembourg investment funds",
+     "t": "Planned 2027 AML/CFT Data Collection",
+     "u": "https://www.cssf.lu/en/2026/12/planned-2027-aml-cft-data-collection/",
+     "d": "17 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "Questionnaire on Artificial Intelligence",
+     "u": "https://www.cssf.lu/en/2026/12/questionnaire-on-artificial-intelligence/",
+     "d": "17 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "Outsourced Transaction Monitoring in the collective investment sector",
+     "u": "https://www.cssf.lu/en/Document/outsourced-transaction-monitoring-in-the-collective-investment-sector/",
+     "d": "17 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "Voluntary carbon credits: indirect investment in development projects and direct ownership – Accounting considerations under LUX GAAP and LUX GAAP JV",
+     "u": "https://www.cssf.lu/en/2026/12/voluntary-carbon-credits-indirect-investment-in-development-projects-and-direct-ownership-accounting-considerations-under-lux-gaap-and-lux-gaap-jv/",
+     "d": "17 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "Distribution of Luxembourg Investment Funds in India through GIFT IFSC",
      "u": "https://www.cssf.lu/en/2026/12/opening-of-the-indian-market-to-the-distribution-of-luxembourg-investment-funds/",
+     "d": "16 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "AMLA Call for interest: AMLA webinar of 13 January 2027 dedicated to blockchain analytics",
+     "u": "https://www.cssf.lu/en/Document/amla-call-for-interest-amla-webinar-of-13-january-2027-dedicated-to-blockchain-analytics/",
+     "d": "16 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector",
+     "u": "https://www.cssf.lu/en/Document/amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector/",
      "d": "16 Dec 2026",
      "r": "eu"
     },
@@ -314,41 +350,6 @@
      "u": "https://www.cssf.lu/en/Document/sustainability-reporting-2025-disclosure-of-policies-and-actions-a-short-review-of-practices/",
      "d": "15 Dec 2026",
      "r": "eu"
-    },
-    {
-     "t": "DORA – Submission timeframe for register of information – eDesk Portal open as of 18 January 2027",
-     "u": "https://www.cssf.lu/en/2026/12/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-18-january-2027/",
-     "d": "14 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Profit and loss account of credit institutions as at 30 September 2026 (only in French)",
-     "u": "https://www.cssf.lu/en/2026/12/profit-and-loss-account-of-credit-institutions-as-at-30-september-2026/",
-     "d": "14 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Multiple Critical and High-Severity Vulnerabilities Affecting Microsoft IIS, ASP.NET, HTTP.sys and Exchange Server",
-     "u": "https://www.cssf.lu/en/2026/12/multiple-critical-and-high-severity-vulnerabilities-affecting-microsoft-iis-asp-net-http-sys-and-exchange-server/",
-     "d": "14 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Warning concerning fraudulent activities by persons misusing the name of CaixaBank Wealth Management Luxembourg S.A.",
-     "u": "https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-by-persons-misusing-the-name-of-caixabank-wealth-management-luxembourg-s-a/",
-     "d": "11 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "List of notifications received",
-     "u": "https://www.cssf.lu/en/Document/list-of-notifications-received/",
-     "d": "8 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "CSSF Regulation No 26-05 of 3 December 2026 (only in French)",
-     "u": "https://www.cssf.lu/en/Document/cssf-regulation-no-26-05-of-3-december-2026/",
-     "d": "7 Dec 2026"
     }
    ]
   }

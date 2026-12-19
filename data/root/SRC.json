@@ -5,6 +5,18 @@
   "url": "https://www.privateequityinternational.com/news-analysis/",
   "items": [
    {
+    "t": "Side Letter: Market surprises",
+    "u": "https://www.privateequityinternational.com/side-letter-market-surprises/",
+    "d": "18 Dec 2026",
+    "s": "PEI's daily Side Letter newsletter looks at unexpected developments across private equity markets."
+   },
+   {
+    "t": "Side Letter: Delayed gratification",
+    "u": "https://www.privateequityinternational.com/side-letter-delayed-gratification/",
+    "d": "17 Dec 2026",
+    "s": "PEI's daily Side Letter newsletter examines private equity themes around deferred returns and patience."
+   },
+   {
     "t": "Side Letter: Benchpressed",
     "u": "https://www.privateequityinternational.com/side-letter-benchpressed/",
     "d": "16 Dec 2026",
@@ -39,18 +51,6 @@
     "u": "https://www.privateequityinternational.com/side-letter-secondaries-comp-etition/",
     "d": "15 Dec 2026",
     "s": "A commentary on how the booming secondaries market is pushing up pay for the professionals who work in it."
-   },
-   {
-    "t": "Which North American LPs are seeking more PE exposure?",
-    "u": "https://www.privateequityinternational.com/which-north-american-lps-are-seeking-more-pe-exposure/",
-    "d": "14 Dec 2026",
-    "s": "Looks at pensions in the region lifting private equity targets, including one that raised its range by as much as 20 percentage points."
-   },
-   {
-    "t": "PE backs specialty food sector; HRTG Partners to acquire energy and infra asset manager EIG",
-    "u": "https://www.privateequityinternational.com/private-equity-backs-specialty-food-sector-hrtg-partners-to-acquire-energy-and-infra-asset-manager-eig/",
-    "d": "14 Dec 2026",
-    "s": "A deals briefing covering sponsor interest in speciality food businesses and HRTG Partners' agreement to buy energy investor EIG."
    }
   ]
  },
@@ -280,52 +280,52 @@
   "url": "https://www.cssf.lu/en/news/",
   "items": [
    {
-    "t": "Opening of the Indian market to the distribution of Luxembourg investment funds",
+    "t": "Planned 2027 AML/CFT Data Collection",
+    "u": "https://www.cssf.lu/en/2026/12/planned-2027-aml-cft-data-collection/",
+    "d": "17 Dec 2026",
+    "s": "The CSSF outlines a two-phase anti-money-laundering data collection exercise planned for 2027."
+   },
+   {
+    "t": "Questionnaire on Artificial Intelligence",
+    "u": "https://www.cssf.lu/en/2026/12/questionnaire-on-artificial-intelligence/",
+    "d": "17 Dec 2026",
+    "s": "The CSSF has pushed back the deadline for its AI usage questionnaire to 15 January 2027."
+   },
+   {
+    "t": "Outsourced Transaction Monitoring in the collective investment sector",
+    "u": "https://www.cssf.lu/en/Document/outsourced-transaction-monitoring-in-the-collective-investment-sector/",
+    "d": "17 Dec 2026",
+    "s": "The CSSF publishes a document on fund-sector firms outsourcing their transaction monitoring for AML purposes."
+   },
+   {
+    "t": "Voluntary carbon credits: indirect investment in development projects and direct ownership – Accounting considerations under LUX GAAP and LUX GAAP JV",
+    "u": "https://www.cssf.lu/en/2026/12/voluntary-carbon-credits-indirect-investment-in-development-projects-and-direct-ownership-accounting-considerations-under-lux-gaap-and-lux-gaap-jv/",
+    "d": "17 Dec 2026",
+    "s": "French-only CSSF guidance on how to account for voluntary carbon credits held directly or via projects under Luxembourg GAAP."
+   },
+   {
+    "t": "Distribution of Luxembourg Investment Funds in India through GIFT IFSC",
     "u": "https://www.cssf.lu/en/2026/12/opening-of-the-indian-market-to-the-distribution-of-luxembourg-investment-funds/",
     "d": "16 Dec 2026",
     "s": "India's GIFT City regulator now allows funds from Luxembourg and other EU states to be distributed to Indian investors, provided managers appoint an IFSCA-registered distributor."
+   },
+   {
+    "t": "AMLA Call for interest: AMLA webinar of 13 January 2027 dedicated to blockchain analytics",
+    "u": "https://www.cssf.lu/en/Document/amla-call-for-interest-amla-webinar-of-13-january-2027-dedicated-to-blockchain-analytics/",
+    "d": "16 Dec 2026",
+    "s": "The EU AML authority invites interested parties to a January 2027 webinar on blockchain analytics tools."
+   },
+   {
+    "t": "AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector",
+    "u": "https://www.cssf.lu/en/Document/amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector/",
+    "d": "16 Dec 2026",
+    "s": "AMLA's report evaluates money laundering and terrorist financing exposure in the EU crypto sector."
    },
    {
     "t": "Sustainability reporting 2025: Disclosure of policies and actions, a short review of practices",
     "u": "https://www.cssf.lu/en/Document/sustainability-reporting-2025-disclosure-of-policies-and-actions-a-short-review-of-practices/",
     "d": "15 Dec 2026",
     "s": "The Luxembourg regulator reviews how issuers describe their policies and actions on material sustainability topics."
-   },
-   {
-    "t": "DORA – Submission timeframe for register of information – eDesk Portal open as of 18 January 2027",
-    "u": "https://www.cssf.lu/en/2026/12/dora-submission-timeframe-for-register-of-information-edesk-portal-open-as-of-18-january-2027/",
-    "d": "14 Dec 2026",
-    "s": "Firms under DORA, investment fund managers included, must file their register of information through eDesk between 18 January and 31 March 2027, using a 31 December 2026 reference date."
-   },
-   {
-    "t": "Profit and loss account of credit institutions as at 30 September 2026 (only in French)",
-    "u": "https://www.cssf.lu/en/2026/12/profit-and-loss-account-of-credit-institutions-as-at-30-september-2026/",
-    "d": "14 Dec 2026",
-    "s": "Luxembourg banks earned about €7.8bn before provisions and tax in the first nine months of 2026, 5.8% more than a year earlier."
-   },
-   {
-    "t": "Multiple Critical and High-Severity Vulnerabilities Affecting Microsoft IIS, ASP.NET, HTTP.sys and Exchange Server",
-    "u": "https://www.cssf.lu/en/2026/12/multiple-critical-and-high-severity-vulnerabilities-affecting-microsoft-iis-asp-net-http-sys-and-exchange-server/",
-    "d": "14 Dec 2026",
-    "s": "The regulator alerts supervised firms to 17 flaws in Microsoft server products, some of which could allow remote attacks without a login."
-   },
-   {
-    "t": "Warning concerning fraudulent activities by persons misusing the name of CaixaBank Wealth Management Luxembourg S.A.",
-    "u": "https://www.cssf.lu/en/2026/12/warning-concerning-fraudulent-activities-by-persons-misusing-the-name-of-caixabank-wealth-management-luxembourg-s-a/",
-    "d": "11 Dec 2026",
-    "s": "The Luxembourg regulator warns that unidentified parties are posing as CaixaBank's Luxembourg wealth unit for identity theft and other scams, and that the genuine firm has nothing to do with them."
-   },
-   {
-    "t": "List of notifications received",
-    "u": "https://www.cssf.lu/en/Document/list-of-notifications-received/",
-    "d": "8 Dec 2026",
-    "s": "CSSF publishes its updated register of notifications it has received."
-   },
-   {
-    "t": "CSSF Regulation No 26-05 of 3 December 2026 (only in French)",
-    "u": "https://www.cssf.lu/en/Document/cssf-regulation-no-26-05-of-3-december-2026/",
-    "d": "7 Dec 2026",
-    "s": "New CSSF regulation dated 3 December 2026, published in French only."
    }
   ]
  },
@@ -371,16 +371,16 @@
     "s": "A thematic review of 60 EEA issuers' accounts urges more company-specific disclosure tying intangibles to R&D, tech spending, strategy and risk."
    },
    {
+    "t": "New EU-wide repository brings together financial education initiatives from national financial authorities",
+    "u": "https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives",
+    "d": "9 Dec 2026",
+    "s": "A new EU-wide database gathers financial literacy programmes run by national financial authorities in one place."
+   },
+   {
     "t": "ESMA and national authorities to examine the use of AI in investment services",
     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
     "d": "1 Dec 2026",
     "s": "ESMA and national supervisors are launching a joint look at how firms use artificial intelligence when providing investment services."
-   },
-   {
-    "t": "Joint Board of Appeal dismisses DallBogg: Life and Health AD's appeal against EIOPA on access to documents",
-    "u": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
-    "d": "30 Nov 2026",
-    "s": "The ESAs' joint appeal body rejected DallBogg's challenge to an EIOPA decision on a request for access to documents."
    }
   ]
  }
