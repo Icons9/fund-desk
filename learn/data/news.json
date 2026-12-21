@@ -1,5 +1,5 @@
 {
- "asof": "19 December 2026",
+ "asof": "21 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -7,6 +7,36 @@
    "tag": "Private credit",
    "url": "https://www.pei-privatecredit.com/news-analysis/",
    "items": [
+    {
+     "t": "Smaller pensions may do better avoiding direct lending, adding exposure through credit secondaries: consultant",
+     "u": "https://www.pei-privatecredit.com/smaller-pensions-may-do-better-avoiding-direct-lending-adding-exposure-through-credit-secondaries-consultant/",
+     "d": "18 Dec 2026"
+    },
+    {
+     "t": "Why is it so hard to measure private credit returns?",
+     "u": "https://www.pei-privatecredit.com/why-is-it-so-hard-to-measure-private-credit-returns/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "Private credit v BSL: A new competitive reality",
+     "u": "https://www.pei-privatecredit.com/private-credit-v-bsl-a-new-competitive-reality/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "Franklin Templeton loses Asia fundraising execs",
+     "u": "https://www.pei-privatecredit.com/franklin-templeton-loses-asia-fundraising-execs/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "Loan Note: Partners Capital gravitates to capital solutions; smaller borrowers under pressure",
+     "u": "https://www.pei-privatecredit.com/loan-note-partners-capital-gravitates-to-capital-solutions-smaller-borrowers-under-pressure/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "Seven year valuation battle ends in settlement",
+     "u": "https://www.pei-privatecredit.com/seven-year-valuation-battle-ends-in-settlement/",
+     "d": "16 Dec 2026"
+    },
     {
      "t": "SEC's 2027 exams: Same risks, higher stakes",
      "u": "https://www.pei-privatecredit.com/secs-2027-exams-same-risks-higher-stakes/",
@@ -16,36 +46,6 @@
      "t": "Fortress hires Nuveen's Asia wealth head amid buildout",
      "u": "https://www.pei-privatecredit.com/fortress-hires-nuveens-asia-wealth-head-amid-buildout/",
      "d": "15 Dec 2026"
-    },
-    {
-     "t": "Emerging Manager Survey 2027: Seven charts that matter for newer GPs",
-     "u": "https://www.pei-privatecredit.com/emerging-manager-survey-2027-seven-charts-that-matter-for-newer-gps/",
-     "d": "15 Dec 2026"
-    },
-    {
-     "t": "Sunlife looks to GreenOak to spearhead its asset management growth ambitions",
-     "u": "https://www.pei-privatecredit.com/sunlife-looks-to-greenoak-to-spearhead-its-asset-management-growth-ambitions/",
-     "d": "14 Dec 2026"
-    },
-    {
-     "t": "Loan Note: Key highlights from our Investor Perspectives Survey; a call for help with our benchmarking survey",
-     "u": "https://www.pei-privatecredit.com/loan-note-key-highlights-from-our-investor-perspectives-survey-a-call-for-help-with-our-benchmarking-survey/",
-     "d": "14 Dec 2026"
-    },
-    {
-     "t": "BSP Closes $2.5bn senior secured fund",
-     "u": "https://www.pei-privatecredit.com/bsp-closes-2-5bn-senior-secured-fund/",
-     "d": "11 Dec 2026"
-    },
-    {
-     "t": "Zito, Kleinman take on new roles at Apollo",
-     "u": "https://www.pei-privatecredit.com/zito-kleinman-take-on-new-roles-at-apollo/",
-     "d": "11 Dec 2026"
-    },
-    {
-     "t": "US Department of Labor backs private markets in 401(k) plans",
-     "u": "https://www.pei-privatecredit.com/us-department-of-labor-backs-private-markets-in-401k-plans/",
-     "d": "10 Dec 2026"
     }
    ]
   },
@@ -55,6 +55,26 @@
    "tag": "Secondaries",
    "url": "https://www.pei-secondariesinvestor.com/",
    "items": [
+    {
+     "t": "Goldman Sachs' Hope: Debut credit fund latest step in buildout of leading multi-strategy business",
+     "u": "https://www.pei-secondariesinvestor.com/goldman-sachs-hope-debut-credit-fund-latest-step-in-buildout-of-leading-multi-strategy-business/",
+     "d": "18 Dec 2026"
+    },
+    {
+     "t": "Secondaries shies from tail-end market as LP exposure builds",
+     "u": "https://www.pei-secondariesinvestor.com/secondaries-shies-from-tail-end-market-as-lp-exposure-builds/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "Gibson Dunn taps Sidley's Cassin to co-lead secondaries",
+     "u": "https://www.pei-secondariesinvestor.com/gibson-dunn-taps-sidleys-cassin-to-co-lead-secondaries/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "Good things came to those who wait in 2026",
+     "u": "https://www.pei-secondariesinvestor.com/good-things-came-to-those-who-wait-in-2026/",
+     "d": "17 Dec 2026"
+    },
     {
      "t": "Silver Lake adds global sports platform Fanatics to new evergreen fund",
      "u": "https://www.pei-secondariesinvestor.com/silver-lake-adds-global-sports-platform-fanatics-to-new-evergreen-fund/",
@@ -74,26 +94,6 @@
      "t": "Early DPI a big factor in a 'starved' market as Pantheon amasses $10.1bn for secondaries",
      "u": "https://www.pei-secondariesinvestor.com/early-dpi-a-big-factor-in-a-starved-market-as-pantheon-amasses-10-1bn-for-secondaries/",
      "d": "10 Dec 2026"
-    },
-    {
-     "t": "Who has the upper hand in the GP-led market?",
-     "u": "https://www.pei-secondariesinvestor.com/who-has-the-upper-hand-in-the-gp-led-market-2/",
-     "d": "10 Dec 2026"
-    },
-    {
-     "t": "ICG leads on Silver Lake's single-asset CV involving Software AG",
-     "u": "https://www.pei-secondariesinvestor.com/icg-leads-on-silver-lakes-single-asset-cv-involving-software-ag/",
-     "d": "9 Dec 2026"
-    },
-    {
-     "t": "Goldman Sachs emerges as lead in Kohlberg's $500m single asset CV",
-     "u": "https://www.pei-secondariesinvestor.com/goldman-sachs-emerges-as-lead-in-kohlbergs-500m-single-asset-cv/",
-     "d": "9 Dec 2026"
-    },
-    {
-     "t": "Schroders Capital wary of pricing as Asia's GP-led market takes shape",
-     "u": "https://www.pei-secondariesinvestor.com/schroders-capital-wary-of-pricing-as-asias-gp-led-market-takes-shape/",
-     "d": "9 Dec 2026"
     }
    ]
   },
@@ -103,6 +103,16 @@
    "tag": "Venture",
    "url": "https://www.privateequityinternational.com/venture-capital/news-analysis/",
    "items": [
+    {
+     "t": "Signature Ventures sees an edge for emerging managers in deep tech",
+     "u": "https://www.privateequityinternational.com/signature-ventures-sees-an-edge-for-emerging-managers-in-deep-tech/",
+     "d": "18 Dec 2026"
+    },
+    {
+     "t": "AI robotics for manufacturing draws record capital",
+     "u": "https://www.privateequityinternational.com/ai-robotics-for-manufacturing-draws-record-capital/",
+     "d": "17 Dec 2026"
+    },
     {
      "t": "Sequoia eyes big CV for $16bn Stripe exposure",
      "u": "https://www.privateequityinternational.com/sequoia-eyes-big-cv-for-16bn-stripe-exposure/",
@@ -132,16 +142,6 @@
      "t": "Transition VC backs EarthEn to make heat batteries for process industries",
      "u": "https://www.privateequityinternational.com/transition-vc-backs-earthen-to-make-heat-batteries-for-process-industries/",
      "d": "9 Dec 2026"
-    },
-    {
-     "t": "Mighty Capital is the third VC firm to name a chief AI officer this year",
-     "u": "https://www.privateequityinternational.com/mighty-capital-is-the-third-vc-firm-to-name-a-chief-ai-officer-this-year/",
-     "d": "8 Dec 2026"
-    },
-    {
-     "t": "SV Health's dementia fund books third exit as Lilly buys LoQus23",
-     "u": "https://www.privateequityinternational.com/sv-healths-dementia-fund-books-third-exit-as-lilly-buys-loqus23/",
-     "d": "7 Dec 2026"
     }
    ]
   },
@@ -151,6 +151,11 @@
    "tag": "Private equity",
    "url": "https://www.privateequityinternational.com/",
    "items": [
+    {
+     "t": "Side Letter: Software, hard truths",
+     "u": "https://www.privateequityinternational.com/side-letter-software-hard-truths/",
+     "d": "21 Dec 2026"
+    },
     {
      "t": "Side Letter: Market surprises",
      "u": "https://www.privateequityinternational.com/side-letter-market-surprises/",
@@ -185,11 +190,6 @@
      "t": "Number Crunch: ESG slips down the priority list",
      "u": "https://www.privateequityinternational.com/number-crunch-esg-slips-down-the-priority-list/",
      "d": "15 Dec 2026"
-    },
-    {
-     "t": "Side Letter: Secondaries comp-etition",
-     "u": "https://www.privateequityinternational.com/side-letter-secondaries-comp-etition/",
-     "d": "15 Dec 2026"
     }
    ]
   },
@@ -200,44 +200,44 @@
    "url": "https://www.newprivatemarkets.com/",
    "items": [
     {
+     "t": "A year of Friday Letters: Climate funds raise billions as defence and AI test investors",
+     "u": "https://www.newprivatemarkets.com/a-year-of-friday-letters-climate-funds-raise-billions-as-defence-and-ai-test-investors/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "In brief: Sagard seeks sustainability head",
+     "u": "https://www.newprivatemarkets.com/in-brief-sagard-seeks-sustainability-head/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "GPs bid to stretch sustainability budgets further",
+     "u": "https://www.newprivatemarkets.com/gps-bid-to-stretch-sustainability-budgets-further/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "European LPs lead MENA infra fund to first close",
+     "u": "https://www.newprivatemarkets.com/european-lps-lead-mena-infra-fund-to-first-close/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "In brief: Desjardins leads LPs in Power Sustainable's second energy transition fund",
+     "u": "https://www.newprivatemarkets.com/in-brief-desjardins-leads-lps-in-power-sustainables-second-energy-transition-fund/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "In brief: Guidance on data centre debt",
+     "u": "https://www.newprivatemarkets.com/in-brief-guidance-on-data-centre-debt/",
+     "d": "17 Dec 2026"
+    },
+    {
+     "t": "View from the sustainability office: Greystar's Willis on 'split incentives' and local rules",
+     "u": "https://www.newprivatemarkets.com/view-from-the-sustainability-office-greystars-willis-on-split-incentives-and-local-rules/",
+     "d": "16 Dec 2026"
+    },
+    {
      "t": "Why the UK's largest private pension scheme is staying the course on sustainability",
      "u": "https://www.newprivatemarkets.com/why-the-uks-largest-private-pension-scheme-is-staying-the-course-on-sustainability/",
      "d": "15 Dec 2026"
-    },
-    {
-     "t": "Actionable intelligence from Women in Private Markets Summit 2026",
-     "u": "https://www.newprivatemarkets.com/sustainability-risk-private-markets-investors/",
-     "d": "15 Dec 2026"
-    },
-    {
-     "t": "How PGGM's €1bn energy transition mandate sits 'adjacent' to infra",
-     "u": "https://www.newprivatemarkets.com/how-pggms-e1bn-energy-transition-mandate-sits-adjacent-to-infra/",
-     "d": "15 Dec 2026"
-    },
-    {
-     "t": "Cambridge Associates advocates for long-term capital to invest in resilience",
-     "u": "https://www.newprivatemarkets.com/cambridge-associates-advocates-for-long-term-capital-to-invest-in-resilience/",
-     "d": "15 Dec 2026"
-    },
-    {
-     "t": "BCI pinpoints adaptation as growth area in climate plan",
-     "u": "https://www.newprivatemarkets.com/bci-pinpoints-adaptation-as-growth-area-in-climate-plan/",
-     "d": "15 Dec 2026"
-    },
-    {
-     "t": "Corporate LPs extend commitments to Closed Loop Partners",
-     "u": "https://www.newprivatemarkets.com/corporate-lps-extend-commitments-to-closed-loop-partners/",
-     "d": "15 Dec 2026"
-    },
-    {
-     "t": "In brief: Water growth equity fund approaches final close",
-     "u": "https://www.newprivatemarkets.com/in-brief-water-growth-equity-fund-approaches-final-close/",
-     "d": "15 Dec 2026"
-    },
-    {
-     "t": "Water rises on LP agendas",
-     "u": "https://www.newprivatemarkets.com/water-rises-on-lp-agendas/",
-     "d": "14 Dec 2026"
     }
    ]
   },
@@ -247,6 +247,24 @@
    "tag": "Regulation",
    "url": "https://www.esma.europa.eu/press-news/esma-news",
    "items": [
+    {
+     "t": "ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres",
+     "d": "16 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+     "d": "16 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "ESMA strengthens risk-based supervision to support simplification across the EU",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu",
+     "d": "16 Dec 2026",
+     "r": "eu"
+    },
     {
      "t": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds",
      "u": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
@@ -275,24 +293,6 @@
      "t": "Jimmy Kvarnström appointed Vice-Chair of ESMA",
      "u": "https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma",
      "d": "10 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "ESMA identifies areas for improvement in intangible assets reporting",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting",
-     "d": "10 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "New EU-wide repository brings together financial education initiatives from national financial authorities",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives",
-     "d": "9 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "ESMA and national authorities to examine the use of AI in investment services",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
-     "d": "1 Dec 2026",
      "r": "eu"
     }
    ]
