@@ -1,5 +1,5 @@
 {
- "asof": "21 December 2026",
+ "asof": "23 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -7,6 +7,31 @@
    "tag": "Private credit",
    "url": "https://www.pei-privatecredit.com/news-analysis/",
    "items": [
+    {
+     "t": "Schroders sales heads and private credit exec exit in Asia",
+     "u": "https://www.pei-privatecredit.com/schroders-sales-heads-and-private-credit-exec-exit-in-asia/",
+     "d": "21 Dec 2026"
+    },
+    {
+     "t": "PEI Group data: LPs sticking with infra debt despite tighter spreads",
+     "u": "https://www.pei-privatecredit.com/pei-group-data-lps-sticking-with-infra-debt-despite-tighter-spreads/",
+     "d": "21 Dec 2026"
+    },
+    {
+     "t": "BDC redemptions continue to outpace inflows, says Fitch",
+     "u": "https://www.pei-privatecredit.com/bdc-redemptions-continue-to-outpace-inflows-says-fitch/",
+     "d": "21 Dec 2026"
+    },
+    {
+     "t": "LPs look for another edge with AI",
+     "u": "https://www.pei-privatecredit.com/lps-look-for-another-edge-with-ai/",
+     "d": "21 Dec 2026"
+    },
+    {
+     "t": "Loan Note: Investors dig into portfolios; Australia concern over AI",
+     "u": "https://www.pei-privatecredit.com/loan-note-investors-dig-into-portfolios-australia-concern-over-ai/",
+     "d": "21 Dec 2026"
+    },
     {
      "t": "Smaller pensions may do better avoiding direct lending, adding exposure through credit secondaries: consultant",
      "u": "https://www.pei-privatecredit.com/smaller-pensions-may-do-better-avoiding-direct-lending-adding-exposure-through-credit-secondaries-consultant/",
@@ -21,31 +46,6 @@
      "t": "Private credit v BSL: A new competitive reality",
      "u": "https://www.pei-privatecredit.com/private-credit-v-bsl-a-new-competitive-reality/",
      "d": "17 Dec 2026"
-    },
-    {
-     "t": "Franklin Templeton loses Asia fundraising execs",
-     "u": "https://www.pei-privatecredit.com/franklin-templeton-loses-asia-fundraising-execs/",
-     "d": "17 Dec 2026"
-    },
-    {
-     "t": "Loan Note: Partners Capital gravitates to capital solutions; smaller borrowers under pressure",
-     "u": "https://www.pei-privatecredit.com/loan-note-partners-capital-gravitates-to-capital-solutions-smaller-borrowers-under-pressure/",
-     "d": "17 Dec 2026"
-    },
-    {
-     "t": "Seven year valuation battle ends in settlement",
-     "u": "https://www.pei-privatecredit.com/seven-year-valuation-battle-ends-in-settlement/",
-     "d": "16 Dec 2026"
-    },
-    {
-     "t": "SEC's 2027 exams: Same risks, higher stakes",
-     "u": "https://www.pei-privatecredit.com/secs-2027-exams-same-risks-higher-stakes/",
-     "d": "15 Dec 2026"
-    },
-    {
-     "t": "Fortress hires Nuveen's Asia wealth head amid buildout",
-     "u": "https://www.pei-privatecredit.com/fortress-hires-nuveens-asia-wealth-head-amid-buildout/",
-     "d": "15 Dec 2026"
     }
    ]
   },
@@ -55,6 +55,11 @@
    "tag": "Secondaries",
    "url": "https://www.pei-secondariesinvestor.com/",
    "items": [
+    {
+     "t": "PEI Secondaries Investor's top five fundraises of 2026",
+     "u": "https://www.pei-secondariesinvestor.com/pei-secondaries-investors-top-five-fundraises-of-2026/",
+     "d": "22 Dec 2026"
+    },
     {
      "t": "Goldman Sachs' Hope: Debut credit fund latest step in buildout of leading multi-strategy business",
      "u": "https://www.pei-secondariesinvestor.com/goldman-sachs-hope-debut-credit-fund-latest-step-in-buildout-of-leading-multi-strategy-business/",
@@ -89,11 +94,6 @@
      "t": "Sequoia eyes big CV for $16bn Stripe exposure",
      "u": "https://www.pei-secondariesinvestor.com/sequoia-eyes-big-cv-for-16bn-stripe-exposure/",
      "d": "15 Dec 2026"
-    },
-    {
-     "t": "Early DPI a big factor in a 'starved' market as Pantheon amasses $10.1bn for secondaries",
-     "u": "https://www.pei-secondariesinvestor.com/early-dpi-a-big-factor-in-a-starved-market-as-pantheon-amasses-10-1bn-for-secondaries/",
-     "d": "10 Dec 2026"
     }
    ]
   },
@@ -103,6 +103,11 @@
    "tag": "Venture",
    "url": "https://www.privateequityinternational.com/venture-capital/news-analysis/",
    "items": [
+    {
+     "t": "Amid DEI attitude shift, VC fund of funds focused on women and people of color holds firm",
+     "u": "https://www.privateequityinternational.com/amid-dei-attitude-shift-vc-fund-of-funds-focused-on-women-and-people-of-color-holds-firm/",
+     "d": "22 Dec 2026"
+    },
     {
      "t": "Signature Ventures sees an edge for emerging managers in deep tech",
      "u": "https://www.privateequityinternational.com/signature-ventures-sees-an-edge-for-emerging-managers-in-deep-tech/",
@@ -137,11 +142,6 @@
      "t": "Chinese VC plots new fund after home run exit delivers 1x DPI",
      "u": "https://www.privateequityinternational.com/chinese-vc-plots-new-fund-after-home-run-exit-delivers-1x-dpi/",
      "d": "9 Dec 2026"
-    },
-    {
-     "t": "Transition VC backs EarthEn to make heat batteries for process industries",
-     "u": "https://www.privateequityinternational.com/transition-vc-backs-earthen-to-make-heat-batteries-for-process-industries/",
-     "d": "9 Dec 2026"
     }
    ]
   },
@@ -152,6 +152,36 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
+     "t": "Side Letter: CV orange flags",
+     "u": "https://www.privateequityinternational.com/side-letter-cv-orange-flags/",
+     "d": "23 Dec 2026"
+    },
+    {
+     "t": "LPs weigh the appeal and pitfalls of CVs: Story of the Year",
+     "u": "https://www.privateequityinternational.com/lps-weigh-the-appeal-and-pitfalls-of-cvs-story-of-the-year/",
+     "d": "23 Dec 2026"
+    },
+    {
+     "t": "Defense investment marches on: Story of the Year",
+     "u": "https://www.privateequityinternational.com/defense-investment-marches-on-story-of-the-year/",
+     "d": "22 Dec 2026"
+    },
+    {
+     "t": "Side Letter: Armed, dangerous?",
+     "u": "https://www.privateequityinternational.com/side-letter-defence-riffing-on-soty/",
+     "d": "22 Dec 2026"
+    },
+    {
+     "t": "Asia's Quadria almost doubles annual realizations",
+     "u": "https://www.privateequityinternational.com/asias-quadria-almost-doubles-annual-realizations/",
+     "d": "22 Dec 2026"
+    },
+    {
+     "t": "Leonard Green heads for $17bn close as fundraising divide widens",
+     "u": "https://www.privateequityinternational.com/leonard-green-heads-for-17bn-close-as-fundraising-divide-widens/",
+     "d": "21 Dec 2026"
+    },
+    {
      "t": "Side Letter: Software, hard truths",
      "u": "https://www.privateequityinternational.com/side-letter-software-hard-truths/",
      "d": "21 Dec 2026"
@@ -160,36 +190,6 @@
      "t": "Side Letter: Market surprises",
      "u": "https://www.privateequityinternational.com/side-letter-market-surprises/",
      "d": "18 Dec 2026"
-    },
-    {
-     "t": "Side Letter: Delayed gratification",
-     "u": "https://www.privateequityinternational.com/side-letter-delayed-gratification/",
-     "d": "17 Dec 2026"
-    },
-    {
-     "t": "Side Letter: Benchpressed",
-     "u": "https://www.privateequityinternational.com/side-letter-benchpressed/",
-     "d": "16 Dec 2026"
-    },
-    {
-     "t": "Mill Point spin-out Third Harbor seeks $550m for debut fund",
-     "u": "https://www.privateequityinternational.com/mill-point-spin-out-third-harbor-seeks-550m-for-debut-fund/",
-     "d": "16 Dec 2026"
-    },
-    {
-     "t": "Silver Lake adds global sports platform Fanatics to new evergreen fund",
-     "u": "https://www.privateequityinternational.com/silver-lake-adds-global-sports-platform-fanatics-to-new-evergreen-fund/",
-     "d": "15 Dec 2026"
-    },
-    {
-     "t": "Asia's Affinity expected to deliver record year of exits",
-     "u": "https://www.privateequityinternational.com/asias-affinity-expected-to-deliver-record-year-of-exits/",
-     "d": "15 Dec 2026"
-    },
-    {
-     "t": "Number Crunch: ESG slips down the priority list",
-     "u": "https://www.privateequityinternational.com/number-crunch-esg-slips-down-the-priority-list/",
-     "d": "15 Dec 2026"
     }
    ]
   },
@@ -199,6 +199,11 @@
    "tag": "Impact & sustainability",
    "url": "https://www.newprivatemarkets.com/",
    "items": [
+    {
+     "t": "Power Sustainable pitches Canada-heavy energy fund to Asian LPs",
+     "u": "https://www.newprivatemarkets.com/power-sustainable-pitches-canada-heavy-energy-fund-to-asian-lps/",
+     "d": "22 Dec 2026"
+    },
     {
      "t": "A year of Friday Letters: Climate funds raise billions as defence and AI test investors",
      "u": "https://www.newprivatemarkets.com/a-year-of-friday-letters-climate-funds-raise-billions-as-defence-and-ai-test-investors/",
@@ -233,11 +238,6 @@
      "t": "View from the sustainability office: Greystar's Willis on 'split incentives' and local rules",
      "u": "https://www.newprivatemarkets.com/view-from-the-sustainability-office-greystars-willis-on-split-incentives-and-local-rules/",
      "d": "16 Dec 2026"
-    },
-    {
-     "t": "Why the UK's largest private pension scheme is staying the course on sustainability",
-     "u": "https://www.newprivatemarkets.com/why-the-uks-largest-private-pension-scheme-is-staying-the-course-on-sustainability/",
-     "d": "15 Dec 2026"
     }
    ]
   },
@@ -304,6 +304,42 @@
    "url": "https://www.cssf.lu/en/news/",
    "items": [
     {
+     "t": "Amendment of Circulars CSSF 21/789 and 21/790 relating to the self-assessment questionnaire, management letter and separate report for IFMs and UCIs",
+     "u": "https://www.cssf.lu/en/2026/12/amendment-of-circulars-cssf-21-789-and-21-790-relating-to-the-self-assessment-questionnaire-management-letter-and-separate-report-for-ifms-and-ucis/",
+     "d": "22 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "List of companies compliant with the provisions of the Law of 19 December 2025 setting a quantitative objective with respect to gender balance among directors of listed companies",
+     "u": "https://www.cssf.lu/en/2026/12/list-of-companies-compliant-with-the-provisions-of-the-law-of-19-december-2025-setting-a-quantitative-objective-with-respect-to-gender-balance-among-directors-of-listed-companies/",
+     "d": "21 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "Circular CSSF 26/919",
+     "u": "https://www.cssf.lu/en/Document/circular-cssf-26-919/",
+     "d": "21 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "Circular CSSF 26/920",
+     "u": "https://www.cssf.lu/en/Document/circular-cssf-26-920/",
+     "d": "21 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "Circular CSSF 26/921",
+     "u": "https://www.cssf.lu/en/Document/circular-cssf-26-921/",
+     "d": "21 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "Legal Reporting for EPs, EMEs and CASPs - Procedure soon available on the eDesk PREPROD platform",
+     "u": "https://www.cssf.lu/en/2026/12/legal-reporting-for-eps-emes-and-casps-procedure-soon-available-on-the-edesk-preprod-platform/",
+     "d": "21 Dec 2026",
+     "r": "eu"
+    },
+    {
      "t": "Planned 2027 AML/CFT Data Collection",
      "u": "https://www.cssf.lu/en/2026/12/planned-2027-aml-cft-data-collection/",
      "d": "17 Dec 2026",
@@ -313,42 +349,6 @@
      "t": "Questionnaire on Artificial Intelligence",
      "u": "https://www.cssf.lu/en/2026/12/questionnaire-on-artificial-intelligence/",
      "d": "17 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Outsourced Transaction Monitoring in the collective investment sector",
-     "u": "https://www.cssf.lu/en/Document/outsourced-transaction-monitoring-in-the-collective-investment-sector/",
-     "d": "17 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Voluntary carbon credits: indirect investment in development projects and direct ownership – Accounting considerations under LUX GAAP and LUX GAAP JV",
-     "u": "https://www.cssf.lu/en/2026/12/voluntary-carbon-credits-indirect-investment-in-development-projects-and-direct-ownership-accounting-considerations-under-lux-gaap-and-lux-gaap-jv/",
-     "d": "17 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Distribution of Luxembourg Investment Funds in India through GIFT IFSC",
-     "u": "https://www.cssf.lu/en/2026/12/opening-of-the-indian-market-to-the-distribution-of-luxembourg-investment-funds/",
-     "d": "16 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "AMLA Call for interest: AMLA webinar of 13 January 2027 dedicated to blockchain analytics",
-     "u": "https://www.cssf.lu/en/Document/amla-call-for-interest-amla-webinar-of-13-january-2027-dedicated-to-blockchain-analytics/",
-     "d": "16 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "AMLA Crypto Report: assessing ML/TF risks in the EU crypto-assets sector",
-     "u": "https://www.cssf.lu/en/Document/amla-crypto-report-assessing-ml-tf-risks-in-the-eu-crypto-assets-sector/",
-     "d": "16 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "Sustainability reporting 2025: Disclosure of policies and actions, a short review of practices",
-     "u": "https://www.cssf.lu/en/Document/sustainability-reporting-2025-disclosure-of-policies-and-actions-a-short-review-of-practices/",
-     "d": "15 Dec 2026",
      "r": "eu"
     }
    ]
