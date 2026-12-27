@@ -1,5 +1,5 @@
 {
- "asof": "25 December 2026",
+ "asof": "27 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -66,34 +66,34 @@
      "d": "23 Dec 2026"
     },
     {
+     "t": "Coller, EQT and Apollo S3 lead on CVC's single-asset CV for RAC",
+     "u": "https://www.pei-secondariesinvestor.com/coller-eqt-and-apollo-s3-lead-on-cvcs-single-asset-cv-for-rac/",
+     "d": "23 Dec 2026"
+    },
+    {
+     "t": "Three ways the GP stakes market is changing",
+     "u": "https://www.pei-secondariesinvestor.com/three-ways-the-gp-stakes-market-is-changing/",
+     "d": "23 Dec 2026"
+    },
+    {
      "t": "PEI Secondaries Investor's top five fundraises of 2026",
      "u": "https://www.pei-secondariesinvestor.com/pei-secondaries-investors-top-five-fundraises-of-2026/",
+     "d": "22 Dec 2026"
+    },
+    {
+     "t": "HSBC: Wealth clients warm to secondaries, drawn by 'consistency in returns'",
+     "u": "https://www.pei-secondariesinvestor.com/hsbc-wealth-clients-warm-to-secondaries-drawn-by-consistency-in-returns/",
+     "d": "22 Dec 2026"
+    },
+    {
+     "t": "Investor Perspectives 2027: Caution remains around evergreens",
+     "u": "https://www.pei-secondariesinvestor.com/caution-remains-around-evergreens/",
      "d": "22 Dec 2026"
     },
     {
      "t": "The liquidity premium: why infrastructure secondaries is booming",
      "u": "https://www.pei-secondariesinvestor.com/the-liquidity-premium-why-infrastructure-secondaries-is-booming/",
      "d": "21 Dec 2026"
-    },
-    {
-     "t": "Smaller pensions may do better avoiding direct lending, adding exposure through credit secondaries: consultant",
-     "u": "https://www.pei-secondariesinvestor.com/smaller-pensions-may-do-better-avoiding-direct-lending-adding-exposure-through-credit-secondaries-consultant/",
-     "d": "21 Dec 2026"
-    },
-    {
-     "t": "Goldman Sachs' Hope: Debut credit fund latest step in buildout of leading multi-strategy business",
-     "u": "https://www.pei-secondariesinvestor.com/goldman-sachs-hope-debut-credit-fund-latest-step-in-buildout-of-leading-multi-strategy-business/",
-     "d": "18 Dec 2026"
-    },
-    {
-     "t": "Secondaries shies from tail-end market as LP exposure builds",
-     "u": "https://www.pei-secondariesinvestor.com/secondaries-shies-from-tail-end-market-as-lp-exposure-builds/",
-     "d": "17 Dec 2026"
-    },
-    {
-     "t": "Gibson Dunn taps Sidley's Cassin to co-lead secondaries",
-     "u": "https://www.pei-secondariesinvestor.com/gibson-dunn-taps-sidleys-cassin-to-co-lead-secondaries/",
-     "d": "17 Dec 2026"
     }
    ]
   },
@@ -205,6 +205,16 @@
      "d": "23 Dec 2026"
     },
     {
+     "t": "Agenda 2027: Carlyle to accelerate better jobs framework roll-out, says Neureiter",
+     "u": "https://www.newprivatemarkets.com/agenda-2027-carlyle-to-accelerate-better-jobs-framework-rollout-says-neureiter/",
+     "d": "23 Dec 2026"
+    },
+    {
+     "t": "Climate disasters test Asia-Pacific infrastructure investors",
+     "u": "https://www.newprivatemarkets.com/climate-disasters-test-asia-pacific-infrastructure-investors/",
+     "d": "23 Dec 2026"
+    },
+    {
      "t": "Specialised US employee ownership platforms pass $1bn, research shows",
      "u": "https://www.newprivatemarkets.com/specialised-us-employee-ownership-platforms-pass-1bn-research-shows/",
      "d": "22 Dec 2026"
@@ -228,16 +238,6 @@
      "t": "Agenda 2027: AI-enabled hacking risk 'changes what good looks like', says Hg's Löfgren",
      "u": "https://www.newprivatemarkets.com/agenda-2027-ai-enabled-hacking-risk-changes-what-good-looks-like-says-hgs-lofgren/",
      "d": "21 Dec 2026"
-    },
-    {
-     "t": "A year of Friday Letters: Climate funds raise billions as defence and AI test investors",
-     "u": "https://www.newprivatemarkets.com/a-year-of-friday-letters-climate-funds-raise-billions-as-defence-and-ai-test-investors/",
-     "d": "17 Dec 2026"
-    },
-    {
-     "t": "In brief: Sagard seeks sustainability head",
-     "u": "https://www.newprivatemarkets.com/in-brief-sagard-seeks-sustainability-head/",
-     "d": "17 Dec 2026"
     }
    ]
   },
@@ -253,45 +253,45 @@
      "d": "23 Dec 2026"
     },
     {
+     "t": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
+     "d": "22 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "ESMA publishes updated guidance on MiFIR transparency requirements",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-updated-guidance-mifir-transparency-requirements",
+     "d": "21 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "MMF stress test parameters now available",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/mmf-stress-test-parameters-now-available",
+     "d": "21 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "ESMA consults on simpler rules for CCP resolution colleges and resolution plans",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-simpler-rules-ccp-resolution-colleges-and-resolution-plans",
+     "d": "21 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "ESMA consults on strengthening CSD default management",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-consults-strengthening-csd-default-management",
+     "d": "18 Dec 2026",
+     "r": "eu"
+    },
+    {
+     "t": "New Q&As available",
+     "u": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28",
+     "d": "18 Dec 2026",
+     "r": "eu"
+    },
+    {
      "t": "ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority",
      "u": "https://www.esma.europa.eu/press-news/esma-news/esma-signs-memorandum-understanding-international-financial-services-centres",
      "d": "16 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
-     "d": "16 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "ESMA strengthens risk-based supervision to support simplification across the EU",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-strengthens-risk-based-supervision-support-simplification-across-eu",
-     "d": "16 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
-     "d": "15 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "ESMA calls on investors to check the status of their crypto providers",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
-     "d": "15 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "ESMA publishes its data-based assessment of the structure of EU equity markets",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-its-data-based-assessment-structure-eu-equity-markets",
-     "d": "14 Dec 2026",
-     "r": "eu"
-    },
-    {
-     "t": "ESMA seeks market input to assess the effectiveness of the Active Account Requirement",
-     "u": "https://www.esma.europa.eu/press-news/esma-news/esma-seeks-market-input-assess-effectiveness-active-account-requirement",
-     "d": "11 Dec 2026",
      "r": "eu"
     }
    ]
