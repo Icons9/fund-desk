@@ -1,5 +1,5 @@
 {
- "asof": "27 December 2026",
+ "asof": "28 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -152,6 +152,11 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
+     "t": "Exit drought fuels 'zombie' fears: Story of the Year",
+     "u": "https://www.privateequityinternational.com/exit-drought-fuels-zombie-fears-story-of-the-year/",
+     "d": "28 Dec 2026"
+    },
+    {
      "t": "Side Letter: Harder, better, slower, stronger",
      "u": "https://www.privateequityinternational.com/side-letter-harder-better-slower-stronger/",
      "d": "24 Dec 2026"
@@ -185,11 +190,6 @@
      "t": "Asia's Quadria almost doubles annual realizations",
      "u": "https://www.privateequityinternational.com/asias-quadria-almost-doubles-annual-realizations/",
      "d": "22 Dec 2026"
-    },
-    {
-     "t": "AI widens private equity's performance divide: Story of the Year",
-     "u": "https://www.privateequityinternational.com/ai-widens-private-equitys-performance-divide-story-of-the-year/",
-     "d": "21 Dec 2026"
     }
    ]
   },
