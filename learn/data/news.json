@@ -1,5 +1,5 @@
 {
- "asof": "28 December 2026",
+ "asof": "29 December 2026",
  "sources": [
   {
    "id": "credit",
@@ -152,6 +152,11 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
+     "t": "Secondaries fuels private markets consolidation: Story of the Year",
+     "u": "https://www.privateequityinternational.com/secondaries-fuels-private-markets-consolidation-story-of-the-year/",
+     "d": "29 Dec 2026"
+    },
+    {
      "t": "Exit drought fuels 'zombie' fears: Story of the Year",
      "u": "https://www.privateequityinternational.com/exit-drought-fuels-zombie-fears-story-of-the-year/",
      "d": "28 Dec 2026"
@@ -184,11 +189,6 @@
     {
      "t": "Side Letter: Armed, dangerous?",
      "u": "https://www.privateequityinternational.com/side-letter-defence-riffing-on-soty/",
-     "d": "22 Dec 2026"
-    },
-    {
-     "t": "Asia's Quadria almost doubles annual realizations",
-     "u": "https://www.privateequityinternational.com/asias-quadria-almost-doubles-annual-realizations/",
      "d": "22 Dec 2026"
     }
    ]
