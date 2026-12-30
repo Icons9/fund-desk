@@ -5,6 +5,12 @@
   "url": "https://www.privateequityinternational.com/news-analysis/",
   "items": [
    {
+    "t": "Fundraising concentration intensifies in Asia-Pacific: Story of the Year",
+    "u": "https://www.privateequityinternational.com/fundraising-concentration-intensifies-in-asia-pacific-story-of-the-year/",
+    "d": "30 Dec 2026",
+    "s": "Story-of-the-year piece on capital in Asia-Pacific flowing to an ever smaller group of managers."
+   },
+   {
     "t": "Secondaries fuels private markets consolidation: Story of the Year",
     "u": "https://www.privateequityinternational.com/secondaries-fuels-private-markets-consolidation-story-of-the-year/",
     "d": "29 Dec 2026",
@@ -45,12 +51,6 @@
     "u": "https://www.privateequityinternational.com/defense-investment-marches-on-story-of-the-year/",
     "d": "22 Dec 2026",
     "s": "Defence-focused funds proliferated in 2026 and sector deal volume set a record, though investors acknowledge the area's particular difficulties."
-   },
-   {
-    "t": "Side Letter: Armed, dangerous?",
-    "u": "https://www.privateequityinternational.com/side-letter-defence-riffing-on-soty/",
-    "d": "22 Dec 2026",
-    "s": "Commentary suggesting private equity's push into defence may face its biggest challenge in managing the sector's distinctive risks."
    }
   ]
  },
@@ -59,6 +59,12 @@
   "tag": "Private credit",
   "url": "https://www.privatedebtinvestor.com/news-analysis/",
   "items": [
+   {
+    "t": "Private credit weathers the storm in 2026",
+    "u": "https://www.pei-privatecredit.com/private-credit-weathers-the-storm-in-2026/",
+    "d": "29 Dec 2026",
+    "s": "Year-end look back at how the private credit market held up through 2026's turbulence."
+   },
    {
     "t": "Private credit's latest deals: 23 December 2026",
     "u": "https://www.pei-privatecredit.com/private-credits-latest-deals-23-december-2026/",
@@ -100,12 +106,6 @@
     "u": "https://www.pei-privatecredit.com/loan-note-investors-dig-into-portfolios-australia-concern-over-ai/",
     "d": "21 Dec 2026",
     "s": "Newsletter roundup: investors are scrutinising loan books more closely, Australian caution over AI-linked lending, and an SC Lowy evergreen fund launch."
-   },
-   {
-    "t": "Smaller pensions may do better avoiding direct lending, adding exposure through credit secondaries: consultant",
-    "u": "https://www.pei-privatecredit.com/smaller-pensions-may-do-better-avoiding-direct-lending-adding-exposure-through-credit-secondaries-consultant/",
-    "d": "18 Dec 2026",
-    "s": "A California county pension fund weighs whether direct lending's returns justify the long lock-up."
    }
   ]
  },
@@ -114,6 +114,12 @@
   "tag": "Secondaries",
   "url": "https://www.secondariesinvestor.com/",
   "items": [
+   {
+    "t": "LPs weigh the appeal and pitfalls of CVs across 2026",
+    "u": "https://www.pei-secondariesinvestor.com/lps-weigh-the-appeal-and-pitfalls-of-cvs-story-of-the-year/",
+    "d": "29 Dec 2026",
+    "s": "Story-of-the-year piece on how investors balanced the benefits and risks of continuation vehicles in 2026."
+   },
    {
     "t": "PEI Secondaries Investor's top five people moves of 2026",
     "u": "https://www.pei-secondariesinvestor.com/pei-secondaries-investors-top-five-people-moves-of-2026/",
@@ -155,12 +161,6 @@
     "u": "https://www.pei-secondariesinvestor.com/caution-remains-around-evergreens/",
     "d": "22 Dec 2026",
     "s": "Outlook piece finding LPs still wary of evergreen fund structures heading into 2027."
-   },
-   {
-    "t": "The liquidity premium: why infrastructure secondaries is booming",
-    "u": "https://www.pei-secondariesinvestor.com/the-liquidity-premium-why-infrastructure-secondaries-is-booming/",
-    "d": "21 Dec 2026",
-    "s": "Looks at why infra secondaries volumes are rising: the asset class needs patient capital, but LP patience is finite."
    }
   ]
  },
@@ -255,6 +255,12 @@
     "s": "Factory robotics is attracting record funding, with Path Robotics' $300m Series E among recent rounds."
    },
    {
+    "t": "Side Letter: Benchpressed",
+    "u": "https://www.privateequityinternational.com/side-letter-benchpressed/",
+    "d": "16 Dec 2026",
+    "s": "Daily Side Letter commentary, listed in PEI's venture capital strategy feed."
+   },
+   {
     "t": "Sequoia eyes big CV for $16bn Stripe exposure",
     "u": "https://www.privateequityinternational.com/sequoia-eyes-big-cv-for-16bn-stripe-exposure/",
     "d": "15 Dec 2026",
@@ -265,12 +271,6 @@
     "u": "https://www.privateequityinternational.com/black-founders-confident-about-fundraising-in-2027-black-ops-vc-survey/",
     "d": "14 Dec 2026",
     "s": "Most founders surveyed feel they have weaker access to investor networks, yet about two-thirds are optimistic about the future."
-   },
-   {
-    "t": "Meet the LP: Cercano Management",
-    "u": "https://www.privateequityinternational.com/meet-the-lp-cercano-management/",
-    "d": "10 Dec 2026",
-    "s": "A profile of Cercano Management, the family office with historic ties to a Microsoft co-founder, whose co-CIO says it intends to keep committing capital to smaller private equity funds."
    }
   ]
  },
@@ -279,6 +279,12 @@
   "tag": "Regulation",
   "url": "https://www.cssf.lu/en/news/",
   "items": [
+   {
+    "t": "CSSF Newsletter No 311 – December 2026",
+    "u": "https://www.cssf.lu/en/Document/cssf-newsletter-no-311-december-2026/",
+    "d": "29 Dec 2026",
+    "s": "The regulator's monthly newsletter for December."
+   },
    {
     "t": "Warning concerning the fraudulent activities carried out by Luxora Digital Bank S.A.",
     "u": "https://www.cssf.lu/en/2026/12/warning-concerning-the-fraudulent-activities-carried-out-by-luxora-digital-bank-s-a/",
@@ -320,12 +326,6 @@
     "u": "https://www.cssf.lu/en/Document/circular-cssf-26-919/",
     "d": "21 Dec 2026",
     "s": "Applies revised ESMA guidelines on CSDR settlement procedures and messaging for T+1, replacing Circular CSSF 22/820; aimed at banks and investment firms."
-   },
-   {
-    "t": "Circular CSSF 26/920",
-    "u": "https://www.cssf.lu/en/Document/circular-cssf-26-920/",
-    "d": "21 Dec 2026",
-    "s": "Introduces a periodic reporting regime for payment institutions, e-money institutions and MiCAR-authorised crypto-asset service providers."
    }
   ]
  },
