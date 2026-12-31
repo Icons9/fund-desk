@@ -5,6 +5,12 @@
   "url": "https://www.privateequityinternational.com/news-analysis/",
   "items": [
    {
+    "t": "In 2026, DPI was (almost) everything: Story of the Year",
+    "u": "https://www.privateequityinternational.com/in-2026-dpi-was-almost-everything-story-of-the-year/",
+    "d": "30 Dec 2026",
+    "s": "Year-end piece arguing cash returned to investors became the metric that mattered most in 2026, with LPs tying fresh commitments to distributions."
+   },
+   {
     "t": "Fundraising concentration intensifies in Asia-Pacific: Story of the Year",
     "u": "https://www.privateequityinternational.com/fundraising-concentration-intensifies-in-asia-pacific-story-of-the-year/",
     "d": "30 Dec 2026",
@@ -45,12 +51,6 @@
     "u": "https://www.privateequityinternational.com/lps-weigh-the-appeal-and-pitfalls-of-cvs-story-of-the-year/",
     "d": "23 Dec 2026",
     "s": "Investor demand for continuation vehicles keeps rising, yet LPs still question GP alignment and how sponsors deploy these structures."
-   },
-   {
-    "t": "Defense investment marches on: Story of the Year",
-    "u": "https://www.privateequityinternational.com/defense-investment-marches-on-story-of-the-year/",
-    "d": "22 Dec 2026",
-    "s": "Defence-focused funds proliferated in 2026 and sector deal volume set a record, though investors acknowledge the area's particular difficulties."
    }
   ]
  },
@@ -115,6 +115,12 @@
   "url": "https://www.secondariesinvestor.com/",
   "items": [
    {
+    "t": "Secondaries fuels private markets consolidation in 2026",
+    "u": "https://www.pei-secondariesinvestor.com/secondaries-fuels-private-markets-consolidation-story-of-the-year/",
+    "d": "30 Dec 2026",
+    "s": "Secondaries Investor's year-end piece: several of 2026's biggest manager tie-ups were about buying into, or bulking up, a secondaries capability."
+   },
+   {
     "t": "LPs weigh the appeal and pitfalls of CVs across 2026",
     "u": "https://www.pei-secondariesinvestor.com/lps-weigh-the-appeal-and-pitfalls-of-cvs-story-of-the-year/",
     "d": "29 Dec 2026",
@@ -155,12 +161,6 @@
     "u": "https://www.pei-secondariesinvestor.com/hsbc-wealth-clients-warm-to-secondaries-drawn-by-consistency-in-returns/",
     "d": "22 Dec 2026",
     "s": "HSBC reports that its private-wealth clients are increasingly interested in secondaries, citing steadier returns as the draw."
-   },
-   {
-    "t": "Investor Perspectives 2027: Caution remains around evergreens",
-    "u": "https://www.pei-secondariesinvestor.com/caution-remains-around-evergreens/",
-    "d": "22 Dec 2026",
-    "s": "Outlook piece finding LPs still wary of evergreen fund structures heading into 2027."
    }
   ]
  },
@@ -280,6 +280,18 @@
   "url": "https://www.cssf.lu/en/news/",
   "items": [
    {
+    "t": "Circular CSSF-CPDI 26/53",
+    "u": "https://www.cssf.lu/en/Document/circular-cssf-cpdi-26-53/",
+    "d": "30 Dec 2026",
+    "s": "Asks credit institutions to report the covered deposits they held at 31 December 2026."
+   },
+   {
+    "t": "CSSF Regulation No 26-06 of 30 December 2026 (only in French)",
+    "u": "https://www.cssf.lu/en/Document/cssf-regulation-no-26-06-of-30-december-2026/",
+    "d": "30 Dec 2026",
+    "s": "Sets the countercyclical capital buffer rate that applies in Luxembourg for Q1 2027; French text only."
+   },
+   {
     "t": "CSSF Newsletter No 311 – December 2026",
     "u": "https://www.cssf.lu/en/Document/cssf-newsletter-no-311-december-2026/",
     "d": "29 Dec 2026",
@@ -314,18 +326,6 @@
     "u": "https://www.cssf.lu/en/Document/law-of-18-december-2026/",
     "d": "21 Dec 2026",
     "s": "CSSF posts a newly enacted Luxembourg law dated 18 December 2026 (French text only)."
-   },
-   {
-    "t": "List of companies compliant with the provisions of the Law of 19 December 2025 setting a quantitative objective with respect to gender balance among directors of listed companies",
-    "u": "https://www.cssf.lu/en/2026/12/list-of-companies-compliant-with-the-provisions-of-the-law-of-19-december-2025-setting-a-quantitative-objective-with-respect-to-gender-balance-among-directors-of-listed-companies/",
-    "d": "21 Dec 2026",
-    "s": "CSSF publishes the list of listed companies meeting the 2025 law's target for gender balance on their boards of directors."
-   },
-   {
-    "t": "Circular CSSF 26/919",
-    "u": "https://www.cssf.lu/en/Document/circular-cssf-26-919/",
-    "d": "21 Dec 2026",
-    "s": "Applies revised ESMA guidelines on CSDR settlement procedures and messaging for T+1, replacing Circular CSSF 22/820; aimed at banks and investment firms."
    }
   ]
  },
