@@ -1,5 +1,5 @@
 {
- "asof": "31 December 2026",
+ "asof": "1 January 2027",
  "sources": [
   {
    "id": "credit",
@@ -7,6 +7,11 @@
    "tag": "Private credit",
    "url": "https://www.pei-privatecredit.com/news-analysis/",
    "items": [
+    {
+     "t": "LPs put private credit under the miscroscope",
+     "u": "https://www.pei-privatecredit.com/lps-put-private-credit-under-the-miscroscope/",
+     "d": "30 Dec 2026"
+    },
     {
      "t": "Private credit weathers the storm in 2026",
      "u": "https://www.pei-privatecredit.com/private-credit-weathers-the-storm-in-2026/",
@@ -40,11 +45,6 @@
     {
      "t": "LPs look for another edge with AI",
      "u": "https://www.pei-privatecredit.com/lps-look-for-another-edge-with-ai/",
-     "d": "21 Dec 2026"
-    },
-    {
-     "t": "Loan Note: Investors dig into portfolios; Australia concern over AI",
-     "u": "https://www.pei-privatecredit.com/loan-note-investors-dig-into-portfolios-australia-concern-over-ai/",
      "d": "21 Dec 2026"
     }
    ]
@@ -152,6 +152,16 @@
    "url": "https://www.privateequityinternational.com/",
    "items": [
     {
+     "t": "PE puts restaurant deals on back burner as exits stall",
+     "u": "https://www.privateequityinternational.com/pe-puts-restaurant-deals-on-back-burner-as-exits-stall/",
+     "d": "31 Dec 2026"
+    },
+    {
+     "t": "Scale, AI and recession resilience: What draws PE to franchises",
+     "u": "https://www.privateequityinternational.com/scale-ai-and-recession-resilience-what-draws-pe-to-franchises/",
+     "d": "30 Dec 2026"
+    },
+    {
      "t": "In 2026, DPI was (almost) everything: Story of the Year",
      "u": "https://www.privateequityinternational.com/in-2026-dpi-was-almost-everything-story-of-the-year/",
      "d": "30 Dec 2026"
@@ -181,16 +191,6 @@
      "t": "Evergreen space continues to grow despite redemptions turbulence: Story of the Year",
      "u": "https://www.privateequityinternational.com/evergreen-space-continues-to-grow-despite-redemptions-turbulence-story-of-the-year/",
      "d": "24 Dec 2026"
-    },
-    {
-     "t": "Side Letter: CV orange flags",
-     "u": "https://www.privateequityinternational.com/side-letter-cv-orange-flags/",
-     "d": "23 Dec 2026"
-    },
-    {
-     "t": "LPs weigh the appeal and pitfalls of CVs: Story of the Year",
-     "u": "https://www.privateequityinternational.com/lps-weigh-the-appeal-and-pitfalls-of-cvs-story-of-the-year/",
-     "d": "23 Dec 2026"
     }
    ]
   },
